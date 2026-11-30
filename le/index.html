@@ -103,6 +103,19 @@
   .chip.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
   #dt{font-weight:700}
   #dt.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+  #newOnly.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+  .newtag{display:inline-block;margin-left:5px;padding:0 5px;border-radius:4px;font-size:10px;font-weight:700;
+    letter-spacing:.04em;background:var(--accent);color:var(--on-accent);vertical-align:1px}
+  .opt{font-size:12px}
+  .opt.Yes{color:var(--long)} .opt.No{color:var(--muted)} .opt.Unknown{color:var(--muted);font-style:italic;opacity:.75}
+  .closedbox{margin-top:16px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .closedbox h2{margin:0;padding:12px 14px;font-size:15px;background:var(--panel2);border-bottom:1px solid var(--line)}
+  .closedbox h2 span{color:var(--muted);font-weight:400;font-size:13px}
+  .closedbox .cwrap{max-height:360px;overflow:auto}
+  .closedbox table{min-width:700px}
+  .closedbox .what{color:var(--inv)} .closedbox .what.ren{color:var(--accent)}
+  .closedbox .none{padding:18px 14px;color:var(--muted)}
+  .jump{color:var(--accent);cursor:pointer;text-decoration:underline;background:none;border:0;padding:0;font:inherit}
   .dtnote{color:var(--muted);font-size:12px;margin:2px 0 4px}
   .liq{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600}
   .liq.High{color:var(--liq-high);background:color-mix(in srgb,var(--liq-high) 13%,transparent)}
@@ -341,6 +354,8 @@ window.BRANDS = {
         <dl>
           <dt>&#9889; Day Trade</dt><dd>Only funds with average dollar volume of $25M+, price $5+ and an average daily range of 4%+ (20-day averages). Turns on biggest-volume-first sorting.</dd>
           <dt>&#9734; Favorites</dt><dd>Star any fund, then use this to show only your starred funds.</dd>
+          <dt>&#10022; New &amp; closed</dt><dd>Shows funds launched in the last 90 days, newest first, and below the table a list of funds that closed or changed ticker in the last 180 days. New funds also get a <b>NEW</b> tag everywhere. Click a ticker in the closed list to see what else tracks the same stock.</dd>
+          <dt>Options</dt><dd>Show only funds that have listed options, that don't, or that aren't confirmed yet.</dd>
           <dt>Direction &amp; Leverage</dt><dd>Long or Inverse, and pick one or more multiples (2x, 3x...).</dd>
           <dt>Type, Sector, Industry, Issuer</dt><dd>Industry list follows the sector you pick.</dd>
           <dt>Avg vol / ADR</dt><dd>Set a minimum share volume or daily range.</dd>
@@ -352,6 +367,7 @@ window.BRANDS = {
         <dl>
           <dt>Avg Vol / Avg $ Vol</dt><dd>Average shares and dollars traded per day over the last 20 trading days.</dd>
           <dt>Liquidity</dt><dd><b>High</b> $100M+ a day, <b>Good</b> $20M+, <b>Thin</b> $2M+, <b>Illiquid</b> under $2M.</dd>
+          <dt>Options</dt><dd><b>Yes</b> means listed options trade on the fund (from Cboe's list of optionable symbols). <b>No</b> means we checked and found no option contracts. <b>Unknown</b> means it hasn't been confirmed either way yet; those get checked a few dozen a night.</dd>
           <dt>Reset</dt><dd>How often the fund rebalances back to its stated multiple. Almost all reset <b>Daily</b>. Weekly, monthly and quarterly funds are highlighted; they track the multiple over that period instead of each day. <b>Active</b> means a managed short fund with no fixed multiple.</dd>
           <dt>ETF ADR % / Und ADR %</dt><dd>Average daily range, high vs low, over 20 days, for the fund and for the stock or index ETF it tracks. Side by side they show how much the leverage adds to the daily swing.</dd>
           <dt>AUM / Since</dt><dd>Fund size (assets under management) and launch date. AUM is an estimate: shares outstanding times the last close, with shares refreshed every two weeks. It can be off for a fund that recently did a reverse split. Small funds, roughly under $10M, are the ones most likely to close.</dd>
@@ -444,6 +460,7 @@ window.BRANDS = {
   <div class="filters">
     <button id="dt" title="Avg dollar volume $25M+, price $5+, average daily range 4%+">&#9889; Day Trade</button>
     <button id="favOnly" title="Show only the funds you starred">&#9734; Favorites</button>
+    <button id="newOnly" title="Funds launched recently, plus funds that closed or changed ticker">&#10022; New &amp; closed</button>
     <button id="favClear" class="linkish" hidden title="Remove the star from every fund">Clear favorites</button>
     <div class="seg" id="dirSeg" role="group" aria-label="Direction">
       <button data-v="" class="on">All</button>
@@ -472,10 +489,17 @@ window.BRANDS = {
       <option value="8">ADR 8%+</option>
       <option value="12">ADR 12%+</option>
     </select>
+    <select id="opt" aria-label="Options available">
+      <option value="">Any options</option>
+      <option value="Yes">Has options</option>
+      <option value="No">No options</option>
+      <option value="Unknown">Options unknown</option>
+    </select>
     <button id="reset">Reset</button>
     <button id="saveDef" title="Open Leverage Scout with these filters and sort every time">&#9733; Save as my default</button>
     <button id="clearDef" class="linkish" hidden title="Forget your saved default view">Clear default</button>
   </div>
+  <div class="dtnote" id="nwnote" hidden></div>
   <div class="dtnote" id="dtnote" hidden>Day Trade: avg dollar volume $25M+, price $5+, average daily range 4%+ (20-day averages).</div>
 
   <div class="summary">
@@ -497,6 +521,10 @@ window.BRANDS = {
       </div>
     </div>
   </div>
+  <section class="closedbox" id="closedBox" hidden>
+    <h2>Closed or changed ticker <span id="closedSub"></span></h2>
+    <div class="cwrap" id="closedWrap"></div>
+  </section>
 
   <p class="note">Click the &#9734; on any fund to add it to your favorites. Click an underlying ticker to see every fund on it.
     Volume, $ volume and ADR are 20-trading-day averages. Most leveraged and inverse funds reset daily (see the Reset column), so returns over longer periods drift from the stated multiple.
@@ -529,6 +557,9 @@ window.BRANDS = {
   const LIQ_RANK = {High:4, Good:3, Thin:2, Illiquid:1, None:0};
   const CLIP = {un:1, sec:1, ind:1};   // long text columns shrink with "..." so the numbers stay on screen
   const RST_RANK = {Daily:1, Weekly:2, Monthly:3, Quarterly:4, Active:5};
+  const OPT_RANK = {Yes:1, No:2, Unknown:3};
+  const CLOSED = Array.isArray(DATA.closed) ? DATA.closed : [];
+  const NEW_DAYS = DATA.newDays || 90, CLOSED_DAYS = DATA.closedDays || 180;
   const COLS = [
     {k:"fav", label:"&#9733;"},
     {k:"t",   label:"ETF"},
@@ -543,6 +574,7 @@ window.BRANDS = {
     {k:"av",  label:"Avg Vol", num:true, show:has("av")},
     {k:"adv", label:"Avg $ Vol", num:true, show:has("adv")},
     {k:"liq", label:"Liquidity", show:HAS_VOL},
+    {k:"opt", label:"Options", show:has("opt"), tip:"Yes = listed options trade on it. No = confirmed none. Unknown = not confirmed yet"},
     {k:"adr", label:"ETF ADR %", num:true, show:has("adr"), tip:"The fund's own average daily range"},
     {k:"uadr", label:"Und ADR %", num:true, show:has("uadr"), tip:"Average daily range of the underlying stock or index ETF"},
     {k:"iss", label:"Issuer"},
@@ -552,8 +584,9 @@ window.BRANDS = {
   ].filter(c => c.show !== false);
 
   const $ = id => document.getElementById(id);
-  const KEYS = ["q","dir","levs","kind","sec","ind","iss","mv","madr","dt"];
-  const blank = () => ({q:"", dir:"", levs:[], kind:"", sec:"", ind:"", iss:"", mv:"", madr:"", dt:false, fav:false});
+  const KEYS = ["q","dir","levs","kind","sec","ind","iss","mv","madr","opt","dt","nw"];
+  const BOOL_KEYS = ["dt","nw"];
+  const blank = () => ({q:"", dir:"", levs:[], kind:"", sec:"", ind:"", iss:"", mv:"", madr:"", opt:"", dt:false, fav:false, nw:false});
 
   // ---------- favorites (stored in this browser only) ----------
   const FAV_STORE = "leverageScout.favorites.v1";
@@ -628,6 +661,7 @@ window.BRANDS = {
     fillSelect($("iss"), uniq(ALL.map(r => r.iss)).sort(), "All issuers");
     refreshIndustries();
     if (!HAS_VOL) { ["dt","mv","madr"].forEach(id => $(id).hidden = true); }
+    if (!has("opt")) $("opt").hidden = true;
   }
   function refreshIndustries(){
     const pool = state.sec ? ALL.filter(r => r.sec === state.sec) : ALL;
@@ -650,6 +684,8 @@ window.BRANDS = {
       (!madr || (r.adr ?? 0) >= madr) &&
       (!state.dt || dayTradeOk(r)) &&
       (!state.fav || favs.has(r.t)) &&
+      (!state.nw  || r.new) &&
+      (!state.opt || r.opt === state.opt) &&
       terms.every(t => r._hay.includes(t))
     );
     const k = state.sortK, dir = state.sortAsc ? 1 : -1;
@@ -658,6 +694,7 @@ window.BRANDS = {
       if (k === "liq") return r.adv ?? null;
       if (k === "fav") return favs.has(r.t) ? 0 : 1;
       if (k === "rst") return RST_RANK[r.rst] ?? null;
+      if (k === "opt") return OPT_RANK[r.opt] ?? null;
       const v = r[k];
       return (v == null || v === "") ? null : (typeof v === "string" ? v.toLowerCase() : v);
     };
@@ -681,6 +718,8 @@ window.BRANDS = {
     const f = [];
     if (state.dt) f.push("Day Trade is on");
     if (state.fav) f.push("Favorites only");
+    if (state.nw) f.push("New funds only");
+    if (state.opt) f.push(`Options: ${state.opt}`);
     if (state.kind) f.push(`Type: ${state.kind}`);
     if (state.dir) f.push(`Direction: ${state.dir}`);
     if (state.levs.length) f.push(`Leverage: ${state.levs.map(v => v + "x").join("/")}`);
@@ -697,7 +736,7 @@ window.BRANDS = {
     switch (c.k){
       case "fav": { const on = favs.has(r.t);
         return `<td class="favcol"><button class="star${on ? " on" : ""}" data-t="${esc(r.t)}" title="${on ? "Remove from" : "Add to"} favorites" aria-label="Favorite ${esc(r.t)}">${on ? "&#9733;" : "&#9734;"}</button></td>`; }
-      case "t":   return `<td><a class="tk" title="${esc(r.n)}" href="${tickerUrl(r)}" target="_blank" rel="noopener">${hl(r.t, terms)}</a>${r.type === "ETN" ? ' <span class="kind">ETN</span>' : ""}</td>`;
+      case "t":   return `<td><a class="tk" title="${esc(r.n)}" href="${tickerUrl(r)}" target="_blank" rel="noopener">${hl(r.t, terms)}</a>${r.type === "ETN" ? ' <span class="kind">ETN</span>' : ""}${r.new ? `<span class="newtag" title="Launched ${esc(r.new)}">NEW</span>` : ""}</td>`;
       case "dir": return `<td><span class="pill ${r.dir}">${r.dir}</span></td>`;
       case "lev": return `<td class="num lev">${r.dir === "Inverse" ? "-" : ""}${r.lev}x</td>`;
       case "u":   return `<td>${r.u ? `<span class="u" data-u="${esc(r.u)}" title="Show all funds on ${esc(r.u)}">${hl(r.u, terms)}</span>` : `<span class="kind">${esc(r.kind || "")}</span>`}</td>`;
@@ -707,6 +746,7 @@ window.BRANDS = {
       case "liq": return `<td><span class="liq ${r.liq}">${r.liq === "None" ? "No data" : r.liq}</span></td>`;
       case "adr": return `<td class="num">${fmtAdr(r.adr)}</td>`;
       case "uadr": return `<td class="num">${fmtAdr(r.uadr)}</td>`;
+      case "opt": return `<td><span class="opt ${esc(r.opt || "Unknown")}">${esc(r.opt || "Unknown")}</span></td>`;
       case "rst": return `<td><span class="rst${r.rst && r.rst !== "Daily" ? " odd" : ""}">${esc(r.rst || "")}</span></td>`;
       case "er":  return `<td class="num">${fmtEr(r.er)}</td>`;
       case "aum": return `<td class="num">${big(r.aum, true)}</td>`;
@@ -748,10 +788,31 @@ window.BRANDS = {
     $("hiddenHint").hidden = !hiddenCount;
     $("emptyMsg").classList.toggle("warn", !!hiddenCount);
     $("dtnote").hidden = !state.dt;
+    $("newOnly").classList.toggle("on", state.nw);
+    $("nwnote").hidden = !state.nw;
+    if (state.nw) {
+      $("nwnote").innerHTML = `Funds launched in the last ${NEW_DAYS} days, newest first. ` +
+        `<button class="jump" id="toClosed">${CLOSED.length} closed or changed ticker in the last ${CLOSED_DAYS} days &darr;</button>`;
+    }
+    renderClosed();
     document.querySelectorAll("#levChips .chip").forEach(b => b.classList.toggle("on", state.levs.includes(b.dataset.v)));
     renderHead();
     writeHash();
     updateDefaultButtons();
+  }
+
+  function renderClosed(){
+    $("closedBox").hidden = !state.nw;
+    if (!state.nw) return;
+    $("closedSub").textContent = `last ${CLOSED_DAYS} days \u00b7 ${CLOSED.length}`;
+    if (!CLOSED.length) { $("closedWrap").innerHTML = `<div class="none">None in the last ${CLOSED_DAYS} days.</div>`; return; }
+    $("closedWrap").innerHTML = `<table><thead><tr><th>Date</th><th>ETF</th><th>Fund</th><th>Direction</th><th class="num">Lev</th><th>Underlying</th><th>Issuer</th><th>What happened</th></tr></thead><tbody>` +
+      CLOSED.map(c => `<tr><td>${esc(c.date)}</td><td><b>${esc(c.t)}</b></td><td class="clip" style="max-width:340px" title="${esc(c.n)}">${esc(c.n)}</td>` +
+        `<td>${c.dir ? `<span class="pill ${esc(c.dir)}">${esc(c.dir)}</span>` : ""}</td>` +
+        `<td class="num lev">${c.lev != null ? (c.dir === "Inverse" ? "-" : "") + esc(c.lev) + "x" : ""}</td>` +
+        `<td>${c.u ? `<span class="u" data-u="${esc(c.u)}">${esc(c.u)}</span>` : ""}</td><td>${esc(c.iss || "")}</td>` +
+        `<td>${c.to ? `<span class="what ren">Now trades as <span class="u" data-u="${esc(c.to)}">${esc(c.to)}</span></span>` : `<span class="what">Closed / delisted</span>`}</td></tr>`).join("") +
+      `</tbody></table>`;
   }
 
   // ---------- URL hash so a search can be shared ----------
@@ -770,7 +831,7 @@ window.BRANDS = {
     KEYS.forEach(k => {
       const v = p.get(k); if (!v) return;
       found = true;
-      state[k] = k === "levs" ? v.split(",") : (k === "dt" ? true : v);
+      state[k] = k === "levs" ? v.split(",") : (BOOL_KEYS.includes(k) ? true : v);
     });
     return found;
   }
@@ -779,8 +840,8 @@ window.BRANDS = {
   const STORE = "leverageScout.defaultView.v1";
   const snapshot = () => JSON.stringify({
     q: state.q, dir: state.dir, levs: [...state.levs].sort(), kind: state.kind, sec: state.sec,
-    ind: state.ind, iss: state.iss, mv: state.mv, madr: state.madr, dt: state.dt,
-    fav: state.fav, sortK: state.sortK, sortAsc: state.sortAsc
+    ind: state.ind, iss: state.iss, mv: state.mv, madr: state.madr, opt: state.opt, dt: state.dt,
+    fav: state.fav, nw: state.nw, sortK: state.sortK, sortAsc: state.sortAsc
   });
   function getDefault(){
     try { return localStorage.getItem(STORE); } catch (e) { return null; }
@@ -802,7 +863,7 @@ window.BRANDS = {
   }
   function syncControls(){
     $("q").value = state.q;
-    ["kind","sec","iss","mv","madr"].forEach(k => $(k).value = state[k]);
+    ["kind","sec","iss","mv","madr","opt"].forEach(k => $(k).value = state[k]);
     refreshIndustries();
     $("ind").value = state.ind; state.ind = $("ind").value;
     document.querySelectorAll("#dirSeg button").forEach(b => b.classList.toggle("on", b.dataset.v === state.dir));
@@ -831,12 +892,12 @@ window.BRANDS = {
   // ---------- CSV ----------
   function exportCsv(){
     const {rows} = filtered();
-    const head = ["ETF","Fund Name","Direction","Leverage","Reset","Underlying","Company/Index","Sector","Industry","Price","Avg Volume","Avg Dollar Volume","Liquidity","ETF ADR %","Underlying ADR %","Issuer","Expense %","AUM","Inception","Type"];
+    const head = ["ETF","Fund Name","Direction","Leverage","Reset","Underlying","Company/Index","Sector","Industry","Price","Avg Volume","Avg Dollar Volume","Liquidity","Options","ETF ADR %","Underlying ADR %","Issuer","Expense %","AUM","Inception","Type","New"];
     const q = v => `"${String(v ?? "").replace(/"/g,'""')}"`;
     const lines = [head.join(",")].concat(rows.map(r => [
       r.t, r.n, r.dir, (r.dir === "Inverse" ? "-" : "") + r.lev + "x", r.rst ?? "", r.u, r.un, r.sec, r.ind,
-      r.px ?? "", r.av ?? "", r.adv ?? "", r.liq === "None" ? "" : r.liq, r.adr ?? "", r.uadr ?? "",
-      r.iss, fmtEr(r.er), r.aum ?? "", r.inc, r.type
+      r.px ?? "", r.av ?? "", r.adv ?? "", r.liq === "None" ? "" : r.liq, r.opt ?? "", r.adr ?? "", r.uadr ?? "",
+      r.iss, fmtEr(r.er), r.aum ?? "", r.inc, r.type, r.new ? "Yes" : ""
     ].map(q).join(",")));
     const blob = new Blob([lines.join("\n")], {type:"text/csv"});
     const a = document.createElement("a");
@@ -849,7 +910,7 @@ window.BRANDS = {
   // ---------- events ----------
   let t;
   $("q").addEventListener("input", e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; render(); }, 120); });
-  ["kind","iss","ind","mv","madr"].forEach(k => $(k).addEventListener("change", e => { state[k] = e.target.value; render(); }));
+  ["kind","iss","ind","mv","madr","opt"].forEach(k => $(k).addEventListener("change", e => { state[k] = e.target.value; render(); }));
   $("sec").addEventListener("change", e => { state.sec = e.target.value; refreshIndustries(); render(); });
   $("dirSeg").addEventListener("click", e => {
     const b = e.target.closest("button"); if (!b) return;
@@ -894,6 +955,23 @@ window.BRANDS = {
   $("csv").addEventListener("click", exportCsv);
   $("tv").addEventListener("click", exportTradingView);
   $("favOnly").addEventListener("click", () => { state.fav = !state.fav; render(); });
+  let preNewSort = null;
+  $("newOnly").addEventListener("click", () => {
+    state.nw = !state.nw;
+    if (state.nw) {   // newest launches first
+      preNewSort = {sortK: state.sortK, sortAsc: state.sortAsc};
+      if (visibleCols().some(c => c.k === "inc")) { state.sortK = "inc"; state.sortAsc = false; }
+    } else if (preNewSort) { Object.assign(state, preNewSort); preNewSort = null; }
+    render();
+  });
+  $("nwnote").addEventListener("click", e => {
+    if (e.target.id === "toClosed") $("closedBox").scrollIntoView({behavior:"smooth", block:"start"});
+  });
+  $("closedBox").addEventListener("click", e => {
+    const u = e.target.closest(".u"); if (!u) return;
+    state.nw = false; state.q = u.dataset.u; $("q").value = state.q; render();
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
   $("showHidden").addEventListener("click", () => {
     const q = state.q;
     Object.assign(state, blank(), {q});

@@ -20,6 +20,8 @@ or from a .env file in the project root (never commit that file).
 Only the Python standard library is used, so there is nothing to pip install.
 """
 
+import csv
+import io
 import json
 import os
 import re
@@ -46,6 +48,13 @@ FMP_DELAY = 0.4
 FMP_BUDGET = int(os.environ.get("FMP_BUDGET", "200"))   # free plan is 250/day
 CACHE_DAYS = 30             # refetch profiles/ETF info after this many days
 FUND_CACHE_DAYS = 14        # refetch each fund's size (for AUM) after this many days
+NEW_DAYS = 90               # a fund counts as "new" for this many days after launch
+CLOSED_DAYS = 180           # closed / renamed funds stay listed this long
+CLOSE_GUARD = 25            # more disappearances than this in one night = bad download, not closures
+OPT_CHECKS = int(os.environ.get("OPT_CHECKS", "40"))   # Massive option lookups per night
+OPT_RECHECK_DAYS = 14       # re-ask about a "no options" fund after this many days
+CBOE_STALE_DAYS = 7         # keep using the last good Cboe list this long if a download fails
+CBOE_URL = "https://www.cboe.com/us/options/symboldir/equity_index_options/?download=csv"
 
 
 # --------------------------------------------------------------------------
@@ -225,6 +234,212 @@ def massive_ticker(symbol, key):
     finally:
         time.sleep(MASSIVE_DELAY)
     return data.get("results") or None
+
+
+# --------------------------------------------------------------------------
+# Options available
+# --------------------------------------------------------------------------
+
+def cboe_optionable():
+    """Cboe's symbol directory: every stock and ETF with listed options (no key needed).
+    Returns a set of tickers, or None if it can't be read or looks wrong."""
+    req = urllib.request.Request(CBOE_URL, headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) LeverageScout/1.0",
+        "Accept": "text/csv,*/*"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            raw = r.read()
+    except (urllib.error.HTTPError, urllib.error.URLError) as e:
+        log(f"  WARNING: couldn't download the Cboe options list ({e})")
+        return None
+    if raw[:2] in (b"\xff\xfe", b"\xfe\xff"):
+        text = raw.decode("utf-16", "ignore")
+    else:
+        text = raw.decode("utf-8-sig", "ignore")
+    rows = list(csv.reader(io.StringIO(text)))
+    col = start = None
+    for i, row in enumerate(rows[:10]):
+        for j, cell in enumerate(row):
+            if "symbol" in cell.strip().lower():
+                col, start = j, i + 1
+                break
+        if col is not None:
+            break
+    if col is None:
+        log(f"  WARNING: Cboe options list has no symbol column; first line: {text[:150]!r}")
+        return None
+    syms = {norm_ticker(r[col]) for r in rows[start:] if len(r) > col and r[col].strip()}
+    if len(syms) < 1000 or not {"SPY", "QQQ"} <= syms:
+        log(f"  WARNING: Cboe options list looks wrong ({len(syms)} symbols); not using it")
+        return None
+    log(f"  Cboe options list: {len(syms)} optionable symbols")
+    return syms
+
+
+def massive_has_options(symbol, key):
+    """True/False from Massive's options contracts list, or None if the lookup failed."""
+    url = f"{MASSIVE_BASE}/v3/reference/options/contracts?" + urllib.parse.urlencode(
+        {"underlying_ticker": symbol, "expired": "false", "limit": "1", "apiKey": key})
+    try:
+        data = http_json(url)
+    except HttpError as e:
+        log(f"  options lookup {symbol}: {e}")
+        return None
+    finally:
+        time.sleep(MASSIVE_DELAY)
+    return bool(data.get("results"))
+
+
+def options_status(rows, cache, key):
+    """Yes = Cboe lists options on it (or Massive found contracts).
+    No = Massive confirmed there are none. Anything we couldn't confirm = Unknown."""
+    cb = cboe_optionable()
+    if cb is not None:
+        cache["cboe_options"] = {"syms": sorted(cb), "_fetched": now_iso()}
+    else:
+        saved = cache.get("cboe_options") or {}
+        if saved.get("syms") and is_fresh(saved, CBOE_STALE_DAYS):
+            cb = set(saved["syms"])
+            log(f"  using the Cboe list saved {saved['_fetched'][:10]}")
+    checks = cache.setdefault("options", {})
+    need = [r for r in rows if not (cb and norm_ticker(r["t"]) in cb)
+            and not (r["t"] in checks and is_fresh(checks[r["t"]], OPT_RECHECK_DAYS))]
+    need.sort(key=lambda r: (r["t"] in checks, -(r.get("adv") or 0)))
+    done = 0
+    for r in need[:OPT_CHECKS]:
+        has = massive_has_options(r["t"], key)
+        if has is None:
+            if done == 0:
+                log("  Massive options lookups aren't working; leaving these as Unknown")
+                break
+            continue
+        checks[r["t"]] = {"has": has, "_fetched": now_iso()}
+        done += 1
+    for r in rows:
+        c = checks.get(r["t"]) or {}
+        if cb and norm_ticker(r["t"]) in cb:
+            r["opt"] = "Yes"
+        elif c and is_fresh(c, OPT_RECHECK_DAYS * 2):
+            r["opt"] = "Yes" if c["has"] else "No"
+        else:
+            r["opt"] = "Unknown"
+    tally = {k: sum(1 for r in rows if r["opt"] == k) for k in ("Yes", "No", "Unknown")}
+    log(f"  options: {done} checked with Massive this run; "
+        f"Yes {tally['Yes']}, No {tally['No']}, Unknown {tally['Unknown']}")
+
+
+# --------------------------------------------------------------------------
+# New and closed funds
+# --------------------------------------------------------------------------
+
+def massive_recent_delisted(kind, key):
+    """Most recently delisted tickers of one type (one page, newest first)."""
+    params = {"market": "stocks", "type": kind, "active": "false", "sort": "delisted_utc",
+              "order": "desc", "limit": "1000", "apiKey": key}
+    url = f"{MASSIVE_BASE}/v3/reference/tickers?" + urllib.parse.urlencode(params)
+    try:
+        data = http_json(url)
+    except HttpError as e:
+        log(f"  delisted {kind}: skipped ({e})")
+        return []
+    finally:
+        time.sleep(MASSIVE_DELAY)
+    return data.get("results", []) or []
+
+
+def name_key(name):
+    return re.sub(r"[^a-z0-9]", "", (name or "").lower())
+
+
+def track_history(rows, funds, listed, key, cache, stock_syms, etf_syms, aliases):
+    """Remember when each fund first showed up and when funds go away.
+    `listed` = every fund ticker either source says is trading tonight (None if unsure)."""
+    hist = cache.setdefault("history", {})
+    known = hist.setdefault("known", {})
+    closed = hist.setdefault("closed", {})
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    seeding = not known
+    cur = {r["t"]: r for r in rows}
+    figi_now = {f.get("composite_figi"): f["ticker"] for f in funds if f.get("composite_figi")}
+    name_now = {name_key(r["n"]): r["t"] for r in rows}
+
+    def renamed_to(old_t, figi, name):
+        new_t = figi_now.get(figi) if figi else None
+        if not new_t or new_t == old_t:
+            new_t = name_now.get(name_key(name))
+        return new_t if new_t and new_t != old_t and new_t in cur else None
+
+    def record(t, info, date):
+        to = renamed_to(t, info.get("figi"), info.get("n"))
+        closed[t] = {"t": t, "n": info.get("n", ""), "dir": info.get("dir", ""),
+                     "lev": info.get("lev"), "u": info.get("u", ""), "iss": info.get("iss", ""),
+                     "date": date, "to": to or ""}
+        if to:
+            known.setdefault(to, {})["from"] = t
+
+    # 1. Massive's own delisting dates (exact dates, and covers closures before tracking began)
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=CLOSED_DAYS)).strftime("%Y-%m-%d")
+    found = 0
+    for kind in ("ETF", "ETN"):
+        for f in massive_recent_delisted(kind, key):
+            t, name = f.get("ticker", ""), f.get("name", "") or ""
+            date = (f.get("delisted_utc") or "")[:10]
+            if not t or not date or date < cutoff or t in cur:
+                continue
+            lev = parse_leverage(name)
+            if lev is None or is_excluded(name):
+                continue
+            u = find_underlying(name, t, stock_syms, etf_syms, aliases).get("u", "")
+            record(t, {"n": name, "dir": lev[1], "lev": fmt_lev(lev[0]), "u": u,
+                       "iss": issuer_of(name), "figi": f.get("composite_figi")}, date)
+            found += 1
+    log(f"  {found} leveraged/inverse funds delisted in the last {CLOSED_DAYS} days (Massive)")
+
+    # 2. Our own night-to-night comparison, for anything Massive hasn't caught up on
+    gone = [t for t in known if t not in cur]
+    if listed is None:
+        log("  skipping closure check: a ticker source failed tonight")
+    else:
+        really_gone = [t for t in gone if norm_ticker(t) not in listed]
+        if len(really_gone) > CLOSE_GUARD:
+            log(f"  WARNING: {len(really_gone)} funds vanished at once; treating it as a bad "
+                f"download and not marking any as closed")
+        else:
+            for t in really_gone:
+                if t not in closed:
+                    record(t, known[t], today)
+                    log(f"  closed or renamed: {t} {known[t].get('n', '')}")
+                known.pop(t, None)
+        for t in gone:   # still trading, just no longer counted as leveraged: forget quietly
+            if t in known and norm_ticker(t) in listed:
+                known.pop(t)
+    for t in list(closed):
+        if t in cur or closed[t]["date"] < (datetime.now(timezone.utc) - timedelta(days=365)).strftime("%Y-%m-%d"):
+            closed.pop(t)
+
+    figi_of = {f["ticker"]: f.get("composite_figi") for f in funds}
+    for t, r in cur.items():
+        k = known.setdefault(t, {"first": "" if seeding else today})
+        k.setdefault("first", "" if seeding else today)
+        k.update({"n": r["n"], "dir": r["dir"], "lev": r["lev"], "u": r.get("u", ""),
+                  "iss": r["iss"], "figi": figi_of.get(t) or k.get("figi")})
+    if seeding:
+        log(f"  started tracking {len(cur)} funds (new launches are dated from tonight on)")
+    return [v for v in sorted(closed.values(), key=lambda c: c["date"], reverse=True)
+            if v["date"] >= cutoff]
+
+
+def mark_new(rows, cache):
+    """r['new'] = launch date when the fund launched in the last NEW_DAYS days."""
+    known = cache.get("history", {}).get("known", {})
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=NEW_DAYS)).strftime("%Y-%m-%d")
+    for r in rows:
+        k = known.get(r["t"], {})
+        if k.get("from"):
+            continue   # a renamed fund isn't a new one
+        d = r.get("inc") or k.get("first") or ""
+        if d >= cutoff:
+            r["new"] = d
 
 
 # --------------------------------------------------------------------------
@@ -757,6 +972,8 @@ def main():
         if r["aum"] is None and fp.get("shares"):
             # share count from the last lookup x tonight's close
             r["aum"] = int(fp["shares"] * r["px"]) if r.get("px") else (int(fp["mcap"]) if fp.get("mcap") else None)
+            if r["aum"] is not None and r["aum"] < 250_000:
+                r["aum"] = None   # brand-new funds often show a placeholder share count; no real fund is this small
         if not r["inc"] and fp.get("ipo"):
             r["inc"] = fp["ipo"]
         if r.get("u"):
@@ -765,9 +982,22 @@ def main():
             r["uadv"] = us.get("adv")
         r.update(fixes.get(r["t"], {}))   # manual fixes always win
 
+    log("Checking which funds have options...")
+    options_status(rows, cache, massive_key)
+
+    log("Tracking new and closed funds...")
+    listed = None
+    if nasdaq:   # only trust a disappearance when both sources were read tonight
+        listed = {norm_ticker(t) for t in massive_seen} | nasdaq_seen
+    closed = track_history(rows, funds, listed, massive_key, cache, stock_syms, etf_syms, aliases)
+    mark_new(rows, cache)
+    log(f"  {sum(1 for r in rows if r.get('new'))} funds launched in the last {NEW_DAYS} days, "
+        f"{len(closed)} closed or renamed in the last {CLOSED_DAYS}")
+
     rows.sort(key=lambda r: -(r.get("adv") or 0))
     payload = {"updated": now_iso(), "source": "Massive + Financial Modeling Prep",
-               "count": len(rows), "etfs": rows}
+               "count": len(rows), "etfs": rows, "closed": closed,
+               "newDays": NEW_DAYS, "closedDays": CLOSED_DAYS}
 
     OUT_JSON.write_text(json.dumps(payload, indent=1), encoding="utf-8")
     OUT_JS.write_text("window.LEVERAGE_SCOUT = " + json.dumps(payload) + ";\n", encoding="utf-8")

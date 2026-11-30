@@ -45,6 +45,7 @@ MASSIVE_DELAY = 13          # free plan allows 5 calls per minute
 FMP_DELAY = 0.4
 FMP_BUDGET = int(os.environ.get("FMP_BUDGET", "200"))   # free plan is 250/day
 CACHE_DAYS = 30             # refetch profiles/ETF info after this many days
+FUND_CACHE_DAYS = 14        # refetch each fund's size (for AUM) after this many days
 
 
 # --------------------------------------------------------------------------
@@ -101,10 +102,10 @@ def load_json(path, default):
         return default
 
 
-def is_fresh(entry):
+def is_fresh(entry, days=CACHE_DAYS):
     try:
         ts = datetime.fromisoformat(entry["_fetched"])
-        return datetime.now(timezone.utc) - ts < timedelta(days=CACHE_DAYS)
+        return datetime.now(timezone.utc) - ts < timedelta(days=days)
     except (KeyError, TypeError, ValueError):
         return False
 
@@ -238,6 +239,7 @@ EXCLUDE_PHRASES = [
     "short treasury", "short-dated", "option income", "covered call",
     "buffer", "premium income", "yieldmax", "income strategy",
     "short high yield", "short-duration",
+    "ultrashort fixed", "ultrashort tax", "ultrashort muni",
 ]
 
 ISSUERS = [
@@ -362,6 +364,25 @@ def parse_leverage(name):
     return None
 
 
+# Actively managed short funds: no fixed multiple, so no leverage reset at all
+ACTIVE_FUNDS = {"HDGE", "QBER"}
+
+
+def reset_of(name, ticker):
+    """How often the fund resets its leverage. Almost all reset daily; a few say
+    otherwise in their name. ETRACS 'Monthly Pay' / 'Quarterly Pay' describes the
+    coupon, not the reset: their 1.5x notes reset quarterly and 2x notes monthly."""
+    if ticker in ACTIVE_FUNDS:
+        return "Active"
+    low = name.lower()
+    if "etracs" in low:
+        return "Quarterly" if re.search(r"\b1\.5\s*x", low) else "Monthly"
+    for word, label in (("weekly", "Weekly"), ("monthly", "Monthly"), ("quarterly", "Quarterly")):
+        if word in low:
+            return label
+    return "Daily"
+
+
 def is_excluded(name):
     low = name.lower()
     if re.search(r"\bvix\b", low):
@@ -426,6 +447,7 @@ class FMP:
         self.key = key
         self.cache = cache
         self.calls = 0
+        self.fund_profile_ok = True
         self.etf_info_ok = not cache.get("etf_info_blocked_until") or \
             cache["etf_info_blocked_until"] < now_iso()
 
@@ -456,6 +478,34 @@ class FMP:
             return store.get(symbol)
         store[symbol] = {"name": p.get("companyName", ""), "sec": p.get("sector", ""),
                          "ind": p.get("industry", ""), "_fetched": now_iso()}
+        return store[symbol]
+
+    def fund_profile(self, symbol):
+        """The free profile endpoint works for US funds too. Its market cap for a fund
+        is shares outstanding x price, which is the fund's size (AUM). We keep the
+        share count implied by it so AUM can follow each night's closing price."""
+        store = self.cache.setdefault("fund_profiles", {})
+        if symbol in store and is_fresh(store[symbol], FUND_CACHE_DAYS):
+            return store[symbol]
+        if not self.fund_profile_ok:
+            return store.get(symbol)
+        try:
+            p = self._get("profile", symbol)
+        except HttpError as e:
+            log(f"  FMP fund profile {symbol}: {e}")
+            if e.code in (401, 402, 403):
+                self.fund_profile_ok = False
+            return store.get(symbol)
+        if p is None:
+            return store.get(symbol)
+        mcap = p.get("marketCap") or p.get("mktCap")
+        price = p.get("price")
+        store[symbol] = {
+            "shares": (mcap / price) if mcap and price else None,
+            "mcap": mcap,
+            "ipo": (p.get("ipoDate") or "")[:10],
+            "_fetched": now_iso(),
+        }
         return store[symbol]
 
     def etf_info(self, symbol):
@@ -633,6 +683,7 @@ def main():
             "dir": lev[1], "lev": fmt_lev(lev[0]),
             "type": "ETN" if f.get("type") == "ETN" else "ETF",
             "ex": TV_EXCHANGE.get(f.get("primary_exchange", ""), ""),
+            "rst": reset_of(name, t),
         }
         fix = fixes.get(t, {})
         if fix.get("u") and fix.get("kind", "Single Stock") == "Single Stock":
@@ -673,6 +724,18 @@ def main():
             fmp.profile(sym)
         for r in rows:
             fmp.etf_info(r["t"])
+        # Fund size for AUM: funds never looked up come first, busiest first, then the
+        # oldest lookups. The daily budget fills the rest over a few nights.
+        fp = cache.get("fund_profiles", {})
+        order = sorted(rows, key=lambda r: (r["t"] in fp, fp.get(r["t"], {}).get("_fetched", ""),
+                                            -(volume_stats(cache, r["t"]).get("adv") or 0)))
+        before = fmp.calls
+        for r in order:
+            if fmp.calls >= FMP_BUDGET:
+                break
+            fmp.fund_profile(r["t"])
+        have = sum(1 for r in rows if (cache.get("fund_profiles", {}).get(r["t"]) or {}).get("shares"))
+        log(f"  fund sizes: {fmp.calls - before} looked up this run, {have}/{len(rows)} funds have AUM")
         log(f"  used {fmp.calls} FMP calls")
 
     profiles = cache.get("profiles", {})
@@ -690,6 +753,12 @@ def main():
         r["aum"] = i.get("aum")
         r["inc"] = i.get("inc") or ""
         r.update(volume_stats(cache, r["t"]))
+        fp = cache.get("fund_profiles", {}).get(r["t"]) or {}
+        if r["aum"] is None and fp.get("shares"):
+            # share count from the last lookup x tonight's close
+            r["aum"] = int(fp["shares"] * r["px"]) if r.get("px") else (int(fp["mcap"]) if fp.get("mcap") else None)
+        if not r["inc"] and fp.get("ipo"):
+            r["inc"] = fp["ipo"]
         if r.get("u"):
             us = volume_stats(cache, r["u"])
             r["uadr"] = us.get("adr")

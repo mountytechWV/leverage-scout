@@ -17,6 +17,10 @@
     "super micro": "SMCI",
     "supermicro": "SMCI",
     "taiwan semiconductor": "TSM",
+    "sk hynix": "SKHY",
+    "hynix": "SKHY",
+    "spacex": "SPCX",
+    "anthropic": "ANT",
     "eli lilly": "LLY",
     "lilly": "LLY",
     "robinhood": "HOOD",
@@ -68,7 +72,10 @@
     "ford": "F",
     "at&t": "T"
   },
-  "include": [],
+  "include": [
+    "SKHU",
+    "SPCF"
+  ],
   "exclude": [],
   "etfs": {
     "UVXY": {
@@ -86,6 +93,38 @@
     },
     "SVIX": {
       "iss": "Volatility Shares"
+    },
+    "ONG": {
+      "u": "ON",
+      "kind": "Single Stock"
+    },
+    "ONX": {
+      "u": "ON",
+      "kind": "Single Stock"
+    },
+    "ETNG": {
+      "u": "ETN",
+      "kind": "Single Stock"
+    },
+    "UNX": {
+      "u": "U",
+      "kind": "Single Stock"
+    },
+    "PUL": {
+      "u": "P",
+      "kind": "Single Stock"
+    },
+    "BRKU": {
+      "u": "BRK.B",
+      "kind": "Single Stock"
+    },
+    "BRKL": {
+      "u": "BRK.B",
+      "kind": "Single Stock"
+    },
+    "BULG": {
+      "u": "BULL",
+      "kind": "Single Stock"
     }
   }
 }

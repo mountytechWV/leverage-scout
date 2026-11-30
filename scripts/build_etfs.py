@@ -7,6 +7,9 @@ each one tracks, and writes data/etfs.json and data/etfs.js for the web page.
 
 Sources
   Massive (formerly Polygon)  - full list of active ETFs, ETNs and stocks
+  Nasdaq Trader               - the exchange's symbol directory (free, no key),
+                                merged with Massive's list by ticker to catch
+                                funds Massive misses or lists late
   Financial Modeling Prep     - company name, sector and industry for each
                                 underlying stock, plus ETF expense ratio,
                                 AUM and inception date when available
@@ -132,6 +135,95 @@ def massive_list(ticker_type, key):
     log(f"  {ticker_type}: {len(out)} tickers")
     time.sleep(MASSIVE_DELAY)
     return out
+
+
+def massive_list_safe(ticker_type, key):
+    """Like massive_list, but a type Massive doesn't recognise just returns nothing."""
+    try:
+        return massive_list(ticker_type, key)
+    except HttpError as e:
+        log(f"  {ticker_type}: skipped ({e})")
+        return []
+
+
+NASDAQ_DIR = "https://www.nasdaqtrader.com/dynamic/SymDir/"
+# otherlisted.txt exchange letters -> the same MIC codes Massive uses
+NASDAQ_EXCHANGE = {"A": "XASE", "N": "XNYS", "P": "ARCX", "Z": "BATS", "V": "IEXG"}
+
+
+def http_text(url, retries=3):
+    for attempt in range(retries):
+        req = urllib.request.Request(url, headers={"User-Agent": "LeverageScout/1.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read().decode("utf-8", "ignore")
+        except (urllib.error.HTTPError, urllib.error.URLError) as e:
+            if attempt < retries - 1:
+                time.sleep(5)
+                continue
+            raise HttpError(getattr(e, "code", 0), str(e))
+
+
+def norm_ticker(sym):
+    """One spelling for class shares: BRK.B, BRK-B, BRK/B and 'BRK B' all become BRK.B."""
+    return re.sub(r"[-/ ]", ".", (sym or "").strip().upper())
+
+
+def nasdaq_symbols():
+    """Read Nasdaq Trader's symbol directory (every US-listed security, no key needed).
+    Returns (funds, stocks) as lists of Massive-style dicts, or None if it can't be read."""
+    funds, stocks = [], []
+    try:
+        for fname, sym_col, ex_col in (("nasdaqlisted.txt", "Symbol", None),
+                                       ("otherlisted.txt", "ACT Symbol", "Exchange")):
+            lines = http_text(NASDAQ_DIR + fname).splitlines()
+            header = lines[0].split("|")
+            count = 0
+            for line in lines[1:]:
+                if line.startswith("File Creation Time") or "|" not in line:
+                    continue
+                r = dict(zip(header, line.split("|")))
+                sym = norm_ticker(r.get(sym_col))
+                if not sym or r.get("Test Issue") == "Y" or "$" in sym:
+                    continue
+                name = (r.get("Security Name") or "").strip()
+                mic = NASDAQ_EXCHANGE.get(r.get(ex_col, ""), "") if ex_col else "XNAS"
+                if r.get("ETF") == "Y":
+                    etn = re.search(r"\bETNs?\b|exchange traded notes?", name, re.I)
+                    funds.append({"ticker": sym, "name": name, "primary_exchange": mic,
+                                  "type": "ETN" if etn else "ETF"})
+                    count += 1
+                elif re.search(r"common stock|ordinary shares|american depositary|class [a-c] ",
+                               name, re.I):
+                    # "SK hynix Inc. - American Depositary Shares" -> "SK hynix Inc."
+                    stocks.append({"ticker": sym, "name": name.split(" - ")[0].strip()})
+            log(f"  {fname}: {count} funds")
+    except HttpError as e:
+        log(f"  WARNING: couldn't read Nasdaq Trader ({e}); continuing with Massive only")
+        return None
+    return funds, stocks
+
+
+def write_summary(text):
+    """Add a section to the GitHub Actions run page (does nothing when run locally)."""
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a", encoding="utf-8") as fh:
+            fh.write(text + "\n")
+
+
+def massive_ticker(symbol, key):
+    """Look up one ticker, for funds in overrides 'include' that the lists missed."""
+    url = f"{MASSIVE_BASE}/v3/reference/tickers/{urllib.parse.quote(symbol)}?" + \
+        urllib.parse.urlencode({"apiKey": key})
+    try:
+        data = http_json(url)
+    except HttpError as e:
+        log(f"  {symbol}: lookup failed ({e})")
+        return None
+    finally:
+        time.sleep(MASSIVE_DELAY)
+    return data.get("results") or None
 
 
 # --------------------------------------------------------------------------
@@ -355,7 +447,8 @@ class FMP:
         if symbol in store and is_fresh(store[symbol]):
             return store[symbol]
         try:
-            p = self._get("profile", symbol)
+            # FMP writes class shares with a dash (BRK-B); Massive uses a dot (BRK.B)
+            p = self._get("profile", symbol.replace(".", "-"))
         except HttpError as e:
             log(f"  FMP profile {symbol}: {e}")
             return store.get(symbol)
@@ -483,9 +576,44 @@ def main():
     fixes = overrides.get("etfs", {})
 
     log("Downloading ticker lists from Massive (about 4 minutes on the free plan)...")
-    funds = massive_list("ETF", massive_key) + massive_list("ETN", massive_key)
+    # ETS = single-security ETFs and ETV = exchange-traded vehicles; some newer
+    # single-stock funds (ProShares Ultra SK hynix, Ultra SpaceX...) are filed there
+    funds, seen = [], set()
+    for kind in ("ETF", "ETN", "ETS", "ETV"):
+        lst = massive_list(kind, massive_key) if kind in ("ETF", "ETN") \
+            else massive_list_safe(kind, massive_key)
+        for f in lst:
+            if f.get("ticker") and f["ticker"] not in seen:
+                seen.add(f["ticker"])
+                funds.append(f)
+    massive_seen = set(seen)
+
+    # Second source: the exchange's own symbol directory. Same ticker = same fund,
+    # so anything Massive already has is skipped and Massive's name is kept.
+    log("Downloading the Nasdaq Trader symbol directory (no key needed)...")
+    nasdaq = nasdaq_symbols()
+    nasdaq_seen, nasdaq_stocks = set(), []
+    if nasdaq:
+        nasdaq_funds, nasdaq_stocks = nasdaq
+        massive_norm = {norm_ticker(t) for t in massive_seen}
+        for f in nasdaq_funds:
+            nasdaq_seen.add(f["ticker"])
+            if f["ticker"] not in massive_norm and f["ticker"] not in seen:
+                seen.add(f["ticker"])
+                funds.append(f)
+    for sym in sorted(force_include - seen):
+        f = massive_ticker(sym, massive_key)
+        if f:
+            log(f"  added {sym} from overrides 'include': {f.get('name', '')}")
+            seen.add(sym)
+            funds.append(f)
     stocks = massive_list("CS", massive_key) + massive_list("ADRC", massive_key)
     stock_syms = {s["ticker"]: s.get("name", "") for s in stocks}
+    # brand-new listings Massive hasn't picked up yet
+    massive_stock_norm = {norm_ticker(t) for t in stock_syms}
+    for s in nasdaq_stocks:
+        if s["ticker"] not in massive_stock_norm:
+            stock_syms[s["ticker"]] = s["name"]
     etf_syms = {f["ticker"]: f.get("name", "") for f in funds}
 
     log("Classifying funds...")
@@ -506,12 +634,32 @@ def main():
             "type": "ETN" if f.get("type") == "ETN" else "ETF",
             "ex": TV_EXCHANGE.get(f.get("primary_exchange", ""), ""),
         }
-        row.update(find_underlying(name, t, stock_syms, etf_syms, aliases))
+        fix = fixes.get(t, {})
+        if fix.get("u") and fix.get("kind", "Single Stock") == "Single Stock":
+            # hand-set stock underlying: skip name parsing so sector/industry come from FMP
+            row.update({"u": fix["u"], "kind": "Single Stock"})
+        else:
+            row.update(find_underlying(name, t, stock_syms, etf_syms, aliases))
         if row["kind"] == "Single Stock" and not row.get("un"):
             row["un"] = stock_syms.get(row["u"], "")
         row.update(fixes.get(t, {}))
         rows.append(row)
     log(f"  {len(rows)} leveraged/inverse funds found")
+
+    # Which source found what, so new launches and gaps stand out in the Actions log
+    if nasdaq:
+        massive_norm = {norm_ticker(t) for t in massive_seen}
+        only_nasdaq = sorted(r["t"] for r in rows if norm_ticker(r["t"]) not in massive_norm)
+        only_massive = sorted(r["t"] for r in rows if norm_ticker(r["t"]) not in nasdaq_seen)
+        log(f"  only in Nasdaq Trader ({len(only_nasdaq)}): {', '.join(only_nasdaq) or 'none'}")
+        log(f"  only in Massive ({len(only_massive)}): {', '.join(only_massive) or 'none'}")
+        write_summary(
+            f"### Leverage Scout sources\n\n{len(rows)} leveraged/inverse funds.\n\n"
+            f"**Only in Nasdaq Trader ({len(only_nasdaq)}):** {', '.join(only_nasdaq) or 'none'}\n\n"
+            f"**Only in Massive ({len(only_massive)}):** {', '.join(only_massive) or 'none'}\n")
+    else:
+        write_summary("### Leverage Scout sources\n\n"
+                      "Nasdaq Trader couldn't be read this run, so only Massive was used.\n")
 
     log("Downloading daily volume from Massive (first run about 5 minutes, then 1 call a day)...")
     wanted = {r["t"] for r in rows} | {r["u"] for r in rows if r.get("u")}

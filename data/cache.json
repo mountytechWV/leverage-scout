@@ -1277,6 +1277,72 @@
    "sec": "Technology",
    "ind": "Software - Infrastructure",
    "_fetched": "2026-11-24T11:11:18+00:00"
+  },
+  "BRK.B": {
+   "name": "Berkshire Hathaway Inc.",
+   "sec": "Financial Services",
+   "ind": "Insurance - Diversified",
+   "_fetched": "2026-11-30T18:57:38+00:00"
+  },
+  "BULL": {
+   "name": "Webull Corporation Class A Ordinary Shares",
+   "sec": "Technology",
+   "ind": "Software - Application",
+   "_fetched": "2026-11-30T18:57:38+00:00"
+  },
+  "ETN": {
+   "name": "Eaton Corporation plc",
+   "sec": "Industrials",
+   "ind": "Electrical Equipment & Parts",
+   "_fetched": "2026-11-30T18:57:39+00:00"
+  },
+  "MRNA": {
+   "name": "Moderna, Inc.",
+   "sec": "Healthcare",
+   "ind": "Biotechnology",
+   "_fetched": "2026-11-30T18:57:39+00:00"
+  },
+  "ON": {
+   "name": "ON Semiconductor Corporation",
+   "sec": "Technology",
+   "ind": "Semiconductors",
+   "_fetched": "2026-11-30T18:57:40+00:00"
+  },
+  "P": {
+   "name": "Everpure, Inc.",
+   "sec": "Technology",
+   "ind": "Computer Hardware",
+   "_fetched": "2026-11-30T18:57:41+00:00"
+  },
+  "QS": {
+   "name": "QuantumScape Corporation",
+   "sec": "Consumer Cyclical",
+   "ind": "Auto - Parts",
+   "_fetched": "2026-11-30T18:57:41+00:00"
+  },
+  "RIOT": {
+   "name": "Riot Platforms, Inc.",
+   "sec": "Financial Services",
+   "ind": "Financial - Capital Markets",
+   "_fetched": "2026-11-30T18:57:42+00:00"
+  },
+  "SKHY": {
+   "name": "SK hynix Inc.",
+   "sec": "Technology",
+   "ind": "Semiconductors",
+   "_fetched": "2026-11-30T18:57:42+00:00"
+  },
+  "TXN": {
+   "name": "Texas Instruments Incorporated",
+   "sec": "Technology",
+   "ind": "Semiconductors",
+   "_fetched": "2026-11-30T18:57:43+00:00"
+  },
+  "U": {
+   "name": "Unity Software Inc.",
+   "sec": "Technology",
+   "ind": "Software - Application",
+   "_fetched": "2026-11-30T18:57:43+00:00"
   }
  },
  "etf_info": {},

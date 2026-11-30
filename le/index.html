@@ -77,6 +77,8 @@
   .wrap{border:1px solid var(--line);border-radius:12px;overflow:auto;max-height:calc(100vh - 250px)}
   table{width:100%;border-collapse:collapse;min-width:900px}
   th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+  td.clip{overflow:hidden;text-overflow:ellipsis}
+  td.c-un{max-width:250px} td.c-ind{max-width:190px} td.c-sec{max-width:140px}
   th{position:sticky;top:0;background:var(--panel2);font-size:12px;text-transform:uppercase;
     letter-spacing:.5px;color:var(--muted);cursor:pointer;user-select:none;z-index:1}
   th:hover{color:var(--text)}
@@ -93,6 +95,8 @@
   .lev{font-family:var(--mono);font-weight:700}
   .num{text-align:right;font-family:var(--mono)}
   .kind{color:var(--muted);font-size:12px}
+  .rst{font-size:12px;color:var(--muted)}
+  .rst.odd{color:var(--accent);font-weight:700}
   .chips{display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap}
   .chips .lbl{color:var(--muted);font-size:12px;margin-right:2px}
   .chip{padding:6px 11px;border-radius:999px;font-family:var(--mono);font-weight:700}
@@ -348,8 +352,9 @@ window.BRANDS = {
         <dl>
           <dt>Avg Vol / Avg $ Vol</dt><dd>Average shares and dollars traded per day over the last 20 trading days.</dd>
           <dt>Liquidity</dt><dd><b>High</b> $100M+ a day, <b>Good</b> $20M+, <b>Thin</b> $2M+, <b>Illiquid</b> under $2M.</dd>
-          <dt>ADR %</dt><dd>Average daily range, high vs low, over 20 days. Higher means bigger intraday moves.</dd>
-          <dt>Exp % / AUM / Since</dt><dd>Expense ratio, assets under management and inception date, when available.</dd>
+          <dt>Reset</dt><dd>How often the fund rebalances back to its stated multiple. Almost all reset <b>Daily</b>. Weekly, monthly and quarterly funds are highlighted; they track the multiple over that period instead of each day. <b>Active</b> means a managed short fund with no fixed multiple.</dd>
+          <dt>ETF ADR % / Und ADR %</dt><dd>Average daily range, high vs low, over 20 days, for the fund and for the stock or index ETF it tracks. Side by side they show how much the leverage adds to the daily swing.</dd>
+          <dt>AUM / Since</dt><dd>Fund size (assets under management) and launch date. AUM is shares outstanding times the last close, with shares refreshed every two weeks. Small funds, roughly under $10M, are the ones most likely to close.</dd>
         </dl>
         <p style="margin-top:10px">Click any column header to sort. Click it again to flip the order.</p>
       </div>
@@ -494,7 +499,7 @@ window.BRANDS = {
   </div>
 
   <p class="note">Click the &#9734; on any fund to add it to your favorites. Click an underlying ticker to see every fund on it.
-    Volume, $ volume and ADR are 20-trading-day averages. Leveraged and inverse funds reset daily, so returns over longer periods drift from the stated multiple.
+    Volume, $ volume and ADR are 20-trading-day averages. Most leveraged and inverse funds reset daily (see the Reset column), so returns over longer periods drift from the stated multiple.
     Data is for education, not a recommendation.
     <button class="hint-gear" data-open="help">Help, column guide and install steps</button></p>
   <p class="credit" id="credit" hidden></p>
@@ -522,11 +527,14 @@ window.BRANDS = {
   const has = k => ALL.some(r => r[k] != null && r[k] !== "");
 
   const LIQ_RANK = {High:4, Good:3, Thin:2, Illiquid:1, None:0};
+  const CLIP = {un:1, sec:1, ind:1};   // long text columns shrink with "..." so the numbers stay on screen
+  const RST_RANK = {Daily:1, Weekly:2, Monthly:3, Quarterly:4, Active:5};
   const COLS = [
     {k:"fav", label:"&#9733;"},
     {k:"t",   label:"ETF"},
     {k:"dir", label:"Direction"},
     {k:"lev", label:"Lev", num:true},
+    {k:"rst", label:"Reset", show:has("rst"), tip:"How often the fund resets its leverage"},
     {k:"u",   label:"Underlying"},
     {k:"un",  label:"Company / Index"},
     {k:"sec", label:"Sector"},
@@ -535,7 +543,8 @@ window.BRANDS = {
     {k:"av",  label:"Avg Vol", num:true, show:has("av")},
     {k:"adv", label:"Avg $ Vol", num:true, show:has("adv")},
     {k:"liq", label:"Liquidity", show:HAS_VOL},
-    {k:"adr", label:"ADR %", num:true, show:has("adr")},
+    {k:"adr", label:"ETF ADR %", num:true, show:has("adr"), tip:"The fund's own average daily range"},
+    {k:"uadr", label:"Und ADR %", num:true, show:has("uadr"), tip:"Average daily range of the underlying stock or index ETF"},
     {k:"iss", label:"Issuer"},
     {k:"er",  label:"Exp %", num:true, show:has("er")},
     {k:"aum", label:"AUM", num:true, show:has("aum")},
@@ -648,6 +657,7 @@ window.BRANDS = {
       if (k === "u") return (r.u || r.un || "~").toLowerCase();
       if (k === "liq") return r.adv ?? null;
       if (k === "fav") return favs.has(r.t) ? 0 : 1;
+      if (k === "rst") return RST_RANK[r.rst] ?? null;
       const v = r[k];
       return (v == null || v === "") ? null : (typeof v === "string" ? v.toLowerCase() : v);
     };
@@ -696,16 +706,18 @@ window.BRANDS = {
       case "adv": return `<td class="num">${big(r.adv, true)}</td>`;
       case "liq": return `<td><span class="liq ${r.liq}">${r.liq === "None" ? "No data" : r.liq}</span></td>`;
       case "adr": return `<td class="num">${fmtAdr(r.adr)}</td>`;
+      case "uadr": return `<td class="num">${fmtAdr(r.uadr)}</td>`;
+      case "rst": return `<td><span class="rst${r.rst && r.rst !== "Daily" ? " odd" : ""}">${esc(r.rst || "")}</span></td>`;
       case "er":  return `<td class="num">${fmtEr(r.er)}</td>`;
       case "aum": return `<td class="num">${big(r.aum, true)}</td>`;
       case "inc": return `<td>${esc(r.inc || "")}</td>`;
-      default:    return `<td>${hl(r[c.k] || "", terms)}</td>`;
+      default:    return CLIP[c.k] ? `<td class="clip c-${c.k}" title="${esc(r[c.k] || "")}">${hl(r[c.k] || "", terms)}</td>` : `<td>${hl(r[c.k] || "", terms)}</td>`;
     }
   }
   function renderHead(){
     $("head").innerHTML = visibleCols().map(c => {
       const on = state.sortK === c.k;
-      return `<th data-k="${c.k}" class="${on ? "sorted" : ""}${c.num ? " num" : ""}${c.k === "fav" ? " favcol" : ""}" ${c.k === "fav" ? 'title="Sort favorites to the top"' : ""}>${c.label}${on ? (state.sortAsc ? " ▲" : " ▼") : ""}</th>`;
+      return `<th data-k="${c.k}" class="${on ? "sorted" : ""}${c.num ? " num" : ""}${c.k === "fav" ? " favcol" : ""}" ${c.k === "fav" ? 'title="Sort favorites to the top"' : (c.tip ? `title="${esc(c.tip)}"` : "")}>${c.label}${on ? (state.sortAsc ? " ▲" : " ▼") : ""}</th>`;
     }).join("");
   }
   function render(){
@@ -819,11 +831,11 @@ window.BRANDS = {
   // ---------- CSV ----------
   function exportCsv(){
     const {rows} = filtered();
-    const head = ["ETF","Fund Name","Direction","Leverage","Underlying","Company/Index","Sector","Industry","Price","Avg Volume","Avg Dollar Volume","Liquidity","ADR %","Issuer","Expense %","AUM","Inception","Type"];
+    const head = ["ETF","Fund Name","Direction","Leverage","Reset","Underlying","Company/Index","Sector","Industry","Price","Avg Volume","Avg Dollar Volume","Liquidity","ETF ADR %","Underlying ADR %","Issuer","Expense %","AUM","Inception","Type"];
     const q = v => `"${String(v ?? "").replace(/"/g,'""')}"`;
     const lines = [head.join(",")].concat(rows.map(r => [
-      r.t, r.n, r.dir, (r.dir === "Inverse" ? "-" : "") + r.lev + "x", r.u, r.un, r.sec, r.ind,
-      r.px ?? "", r.av ?? "", r.adv ?? "", r.liq === "None" ? "" : r.liq, r.adr ?? "",
+      r.t, r.n, r.dir, (r.dir === "Inverse" ? "-" : "") + r.lev + "x", r.rst ?? "", r.u, r.un, r.sec, r.ind,
+      r.px ?? "", r.av ?? "", r.adv ?? "", r.liq === "None" ? "" : r.liq, r.adr ?? "", r.uadr ?? "",
       r.iss, fmtEr(r.er), r.aum ?? "", r.inc, r.type
     ].map(q).join(",")));
     const blob = new Blob([lines.join("\n")], {type:"text/csv"});
@@ -860,7 +872,7 @@ window.BRANDS = {
     const th = e.target.closest("th"); if (!th) return;
     const k = th.dataset.k;
     if (state.sortK === k) state.sortAsc = !state.sortAsc;
-    else { state.sortK = k; state.sortAsc = !["lev","px","av","adv","liq","adr","aum"].includes(k); }
+    else { state.sortK = k; state.sortAsc = !["lev","px","av","adv","liq","adr","uadr","aum"].includes(k); }
     render();
   });
   $("rows").addEventListener("click", e => {

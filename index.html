@@ -352,7 +352,7 @@ window.BRANDS = {
           <dt>Liquidity</dt><dd><b>High</b> $100M+ a day, <b>Good</b> $20M+, <b>Thin</b> $2M+, <b>Illiquid</b> under $2M.</dd>
           <dt>Reset</dt><dd>How often the fund rebalances back to its stated multiple. Almost all reset <b>Daily</b>. Weekly, monthly and quarterly funds are highlighted; they track the multiple over that period instead of each day. <b>Active</b> means a managed short fund with no fixed multiple.</dd>
           <dt>ETF ADR % / Und ADR %</dt><dd>Average daily range, high vs low, over 20 days, for the fund and for the stock or index ETF it tracks. Side by side they show how much the leverage adds to the daily swing.</dd>
-          <dt>AUM / Since</dt><dd>Fund size (assets under management) and launch date. AUM is shares outstanding times the last close, with shares refreshed every two weeks. Small funds, roughly under $10M, are the ones most likely to close.</dd>
+          <dt>AUM / Since</dt><dd>Fund size (assets under management) and launch date. AUM is an estimate: shares outstanding times the last close, with shares refreshed every two weeks. It can be off for a fund that recently did a reverse split. Small funds, roughly under $10M, are the ones most likely to close.</dd>
         </dl>
         <p style="margin-top:10px">Click any column header to sort. Click it again to flip the order.</p>
       </div>
@@ -545,7 +545,7 @@ window.BRANDS = {
     {k:"uadr", label:"Und ADR %", num:true, show:has("uadr"), tip:"Average daily range of the underlying stock or index ETF"},
     {k:"iss", label:"Issuer"},
     {k:"er",  label:"Exp %", num:true, show:has("er")},
-    {k:"aum", label:"AUM", num:true, show:has("aum")},
+    {k:"aum", label:"AUM", num:true, show:has("aum"), tip:"Estimate: shares outstanding x last close. Can be off for a fund that just did a reverse split."},
     {k:"inc", label:"Since", show:has("inc")},
   ].filter(c => c.show !== false);
 

@@ -4,565 +4,565 @@
    "name": "American Airlines Group Inc.",
    "sec": "Industrials",
    "ind": "Airlines, Airports & Air Services",
-   "_fetched": "2026-11-13T16:26:15+00:00"
+   "_fetched": "2026-12-15T20:30:44+00:00"
   },
   "AAOI": {
    "name": "Applied Optoelectronics, Inc.",
    "sec": "Technology",
    "ind": "Communication Equipment",
-   "_fetched": "2026-11-13T16:26:15+00:00"
+   "_fetched": "2026-12-15T20:30:45+00:00"
   },
   "AAPL": {
    "name": "Apple Inc.",
    "sec": "Technology",
    "ind": "Consumer Electronics",
-   "_fetched": "2026-11-13T16:26:16+00:00"
+   "_fetched": "2026-12-15T20:30:45+00:00"
   },
   "ACHR": {
    "name": "Archer Aviation Inc.",
    "sec": "Industrials",
    "ind": "Aerospace & Defense",
-   "_fetched": "2026-11-13T16:26:17+00:00"
+   "_fetched": "2026-12-15T20:30:46+00:00"
   },
   "ACLS": {
    "name": "Axcelis Technologies, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:17+00:00"
+   "_fetched": "2026-12-15T20:30:47+00:00"
   },
   "ACMR": {
    "name": "ACM Research, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:18+00:00"
+   "_fetched": "2026-12-15T20:30:47+00:00"
   },
   "ADBE": {
    "name": "Adobe Inc.",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:26:18+00:00"
+   "_fetched": "2026-12-15T20:30:48+00:00"
   },
   "ADI": {
    "name": "Analog Devices, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:19+00:00"
+   "_fetched": "2026-12-15T20:30:49+00:00"
   },
   "AEHR": {
    "name": "Aehr Test Systems",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:19+00:00"
+   "_fetched": "2026-12-15T20:30:49+00:00"
   },
   "AKAM": {
    "name": "Akamai Technologies, Inc.",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:26:20+00:00"
+   "_fetched": "2026-12-15T20:30:50+00:00"
   },
   "ALAB": {
    "name": "Astera Labs, Inc. Common Stock",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:21+00:00"
+   "_fetched": "2026-12-15T20:30:51+00:00"
   },
   "AMAT": {
    "name": "Applied Materials, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:21+00:00"
+   "_fetched": "2026-12-15T20:30:51+00:00"
   },
   "AMD": {
    "name": "Advanced Micro Devices, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:22+00:00"
+   "_fetched": "2026-12-15T20:30:52+00:00"
   },
   "AMKR": {
    "name": "Amkor Technology, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:22+00:00"
+   "_fetched": "2026-12-15T20:30:53+00:00"
   },
   "AMPX": {
    "name": "Amprius Technologies, Inc.",
    "sec": "Industrials",
    "ind": "Electrical Equipment & Parts",
-   "_fetched": "2026-11-13T16:26:23+00:00"
+   "_fetched": "2026-12-15T20:30:53+00:00"
   },
   "AMZN": {
    "name": "Amazon.com, Inc.",
    "sec": "Consumer Cyclical",
    "ind": "Specialty Retail",
-   "_fetched": "2026-11-13T16:26:24+00:00"
+   "_fetched": "2026-12-15T20:30:54+00:00"
   },
   "ANET": {
    "name": "Arista Networks, Inc.",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:26:24+00:00"
+   "_fetched": "2026-12-15T20:30:54+00:00"
   },
   "APH": {
    "name": "Amphenol Corporation",
    "sec": "Technology",
    "ind": "Hardware, Equipment & Parts",
-   "_fetched": "2026-11-13T16:26:26+00:00"
+   "_fetched": "2026-12-15T20:30:55+00:00"
   },
   "APLD": {
    "name": "Applied Digital Corp.",
    "sec": "Technology",
    "ind": "Information Technology Services",
-   "_fetched": "2026-11-13T16:26:26+00:00"
+   "_fetched": "2026-12-15T20:30:56+00:00"
   },
   "APP": {
    "name": "AppLovin Corporation",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:26:27+00:00"
+   "_fetched": "2026-12-15T20:30:57+00:00"
   },
   "ARM": {
    "name": "Arm Holdings plc American Depositary Shares",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:27+00:00"
+   "_fetched": "2026-12-15T20:30:57+00:00"
   },
   "ASML": {
    "name": "ASML Holding N.V.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:28+00:00"
+   "_fetched": "2026-12-15T20:30:58+00:00"
   },
   "ASST": {
    "name": "Strive, Inc.",
    "sec": "Financial Services",
    "ind": "Asset Management",
-   "_fetched": "2026-11-13T16:26:29+00:00"
+   "_fetched": "2026-12-15T20:30:59+00:00"
   },
   "ASTS": {
    "name": "AST SpaceMobile, Inc.",
    "sec": "Communication Services",
    "ind": "Telecommunications Services",
-   "_fetched": "2026-11-13T16:26:29+00:00"
+   "_fetched": "2026-12-15T20:31:00+00:00"
   },
   "AVAV": {
    "name": "AeroVironment, Inc.",
    "sec": "Industrials",
    "ind": "Aerospace & Defense",
-   "_fetched": "2026-11-13T16:26:30+00:00"
+   "_fetched": "2026-12-15T20:31:01+00:00"
   },
   "AVGO": {
    "name": "Broadcom Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:30+00:00"
+   "_fetched": "2026-12-15T20:31:02+00:00"
   },
   "AXTI": {
    "name": "AXT, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:31+00:00"
+   "_fetched": "2026-12-15T20:31:02+00:00"
   },
   "BA": {
    "name": "The Boeing Company",
    "sec": "Industrials",
    "ind": "Aerospace & Defense",
-   "_fetched": "2026-11-13T16:26:31+00:00"
+   "_fetched": "2026-12-15T20:31:03+00:00"
   },
   "BABA": {
    "name": "Alibaba Group Holding Limited",
    "sec": "Consumer Cyclical",
    "ind": "Specialty Retail",
-   "_fetched": "2026-11-13T16:26:32+00:00"
+   "_fetched": "2026-12-15T20:31:04+00:00"
   },
   "BB": {
    "name": "BlackBerry Limited",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:26:33+00:00"
+   "_fetched": "2026-12-15T20:31:04+00:00"
   },
   "BBAI": {
    "name": "BigBear.ai Holdings, Inc.",
    "sec": "Technology",
    "ind": "Information Technology Services",
-   "_fetched": "2026-11-13T16:26:33+00:00"
+   "_fetched": "2026-12-15T20:31:05+00:00"
   },
   "BDC": {
    "name": "Belden Inc.",
    "sec": "Technology",
    "ind": "Communication Equipment",
-   "_fetched": "2026-11-13T16:26:34+00:00"
+   "_fetched": "2026-12-15T20:31:06+00:00"
   },
   "BE": {
    "name": "Bloom Energy Corporation",
    "sec": "Industrials",
    "ind": "Electrical Equipment & Parts",
-   "_fetched": "2026-11-13T16:26:34+00:00"
+   "_fetched": "2026-12-15T20:31:07+00:00"
   },
   "BIDU": {
    "name": "Baidu, Inc.",
    "sec": "Communication Services",
    "ind": "Internet Content & Information",
-   "_fetched": "2026-11-13T16:26:35+00:00"
+   "_fetched": "2026-12-15T20:31:07+00:00"
   },
   "BMNR": {
    "name": "Bitmine Immersion Technologies, Inc.",
    "sec": "Financial Services",
    "ind": "Financial - Capital Markets",
-   "_fetched": "2026-11-13T16:26:35+00:00"
+   "_fetched": "2026-12-15T20:31:08+00:00"
   },
   "BTDR": {
    "name": "Bitdeer Technologies Group",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:26:36+00:00"
+   "_fetched": "2026-12-15T20:31:09+00:00"
   },
   "CAMT": {
    "name": "Camtek Ltd.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:37+00:00"
+   "_fetched": "2026-12-15T20:31:09+00:00"
   },
   "CART": {
    "name": "Maplebear Inc.",
    "sec": "Technology",
    "ind": "Software - Services",
-   "_fetched": "2026-11-13T16:26:37+00:00"
+   "_fetched": "2026-12-15T20:31:10+00:00"
   },
   "CAT": {
    "name": "Caterpillar Inc.",
    "sec": "Industrials",
    "ind": "Agricultural - Machinery",
-   "_fetched": "2026-11-13T16:26:38+00:00"
+   "_fetched": "2026-12-15T20:31:11+00:00"
   },
   "CBRS": {
    "name": "Cerebras Systems Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:38+00:00"
+   "_fetched": "2026-12-15T20:31:11+00:00"
   },
   "CDNS": {
    "name": "Cadence Design Systems, Inc.",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:26:39+00:00"
+   "_fetched": "2026-12-15T20:31:12+00:00"
   },
   "CEG": {
    "name": "Constellation Energy Corporation",
    "sec": "Utilities",
    "ind": "Independent Power Producers",
-   "_fetched": "2026-11-13T16:26:39+00:00"
+   "_fetched": "2026-12-15T20:31:13+00:00"
   },
   "CIEN": {
    "name": "Ciena Corporation",
    "sec": "Technology",
    "ind": "Communication Equipment",
-   "_fetched": "2026-11-13T16:26:40+00:00"
+   "_fetched": "2026-12-15T20:31:14+00:00"
   },
   "CIFR": {
    "name": "Cipher Mining Inc.",
    "sec": "Technology",
    "ind": "Information Technology Services",
-   "_fetched": "2026-11-13T16:26:41+00:00"
+   "_fetched": "2026-12-15T20:31:15+00:00"
   },
   "CLS": {
    "name": "Celestica Inc.",
    "sec": "Technology",
    "ind": "Hardware, Equipment & Parts",
-   "_fetched": "2026-11-13T16:26:41+00:00"
+   "_fetched": "2026-12-15T20:31:15+00:00"
   },
   "CLSK": {
    "name": "CleanSpark, Inc.",
    "sec": "Financial Services",
    "ind": "Financial - Capital Markets",
-   "_fetched": "2026-11-13T16:26:42+00:00"
+   "_fetched": "2026-12-15T20:31:16+00:00"
   },
   "COHR": {
    "name": "Coherent, Inc.",
    "sec": "Technology",
    "ind": "Hardware, Equipment & Parts",
-   "_fetched": "2026-11-13T16:26:42+00:00"
+   "_fetched": "2026-12-15T20:31:16+00:00"
   },
   "COIN": {
    "name": "Coinbase Global, Inc.",
    "sec": "Financial Services",
    "ind": "Financial - Data & Stock Exchanges",
-   "_fetched": "2026-11-13T16:26:43+00:00"
+   "_fetched": "2026-12-15T20:31:17+00:00"
   },
   "CORZ": {
    "name": "Core Scientific, Inc.",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:26:43+00:00"
+   "_fetched": "2026-12-15T20:31:18+00:00"
   },
   "COST": {
    "name": "Costco Wholesale Corporation",
    "sec": "Consumer Defensive",
    "ind": "Discount Stores",
-   "_fetched": "2026-11-13T16:26:44+00:00"
+   "_fetched": "2026-12-15T20:31:18+00:00"
   },
   "CRCL": {
    "name": "Circle Internet Group",
    "sec": "Financial Services",
    "ind": "Financial - Capital Markets",
-   "_fetched": "2026-11-13T16:26:45+00:00"
+   "_fetched": "2026-12-15T20:31:19+00:00"
   },
   "CRDO": {
    "name": "Credo Technology Group Holding Ltd",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:45+00:00"
+   "_fetched": "2026-12-15T20:31:20+00:00"
   },
   "CRM": {
    "name": "Salesforce, Inc.",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:26:46+00:00"
+   "_fetched": "2026-12-15T20:31:20+00:00"
   },
   "CRML": {
    "name": "Critical Metals Corp.",
    "sec": "Basic Materials",
    "ind": "Industrial Materials",
-   "_fetched": "2026-11-13T16:26:46+00:00"
+   "_fetched": "2026-12-15T20:31:21+00:00"
   },
   "CRUS": {
    "name": "Cirrus Logic, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:47+00:00"
+   "_fetched": "2026-12-15T20:31:22+00:00"
   },
   "CRWD": {
    "name": "CrowdStrike Holdings, Inc.",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:26:47+00:00"
+   "_fetched": "2026-12-15T20:31:22+00:00"
   },
   "CRWV": {
    "name": "CoreWeave, Inc. Class A Common Stock",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:26:48+00:00"
+   "_fetched": "2026-12-15T20:31:23+00:00"
   },
   "CSCO": {
    "name": "Cisco Systems, Inc.",
    "sec": "Technology",
    "ind": "Communication Equipment",
-   "_fetched": "2026-11-13T16:26:49+00:00"
+   "_fetched": "2026-12-15T20:31:24+00:00"
   },
   "DELL": {
    "name": "Dell Technologies Inc.",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:26:49+00:00"
+   "_fetched": "2026-12-15T20:31:24+00:00"
   },
   "DJT": {
    "name": "Trump Media & Technology Group Corp.",
    "sec": "Communication Services",
    "ind": "Internet Content & Information",
-   "_fetched": "2026-11-13T16:26:50+00:00"
+   "_fetched": "2026-12-15T20:31:25+00:00"
   },
   "DOCN": {
    "name": "DigitalOcean Holdings, Inc.",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:26:50+00:00"
+   "_fetched": "2026-12-15T20:31:26+00:00"
   },
   "DUOL": {
    "name": "Duolingo, Inc.",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:26:51+00:00"
+   "_fetched": "2026-12-15T20:31:26+00:00"
   },
   "ECHO": {
    "name": "EchoStar Corporation",
    "sec": "Communication Services",
    "ind": "Telecommunications Services",
-   "_fetched": "2026-11-13T16:26:52+00:00"
+   "_fetched": "2026-12-15T20:31:27+00:00"
   },
   "ENTG": {
    "name": "Entegris, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:52+00:00"
+   "_fetched": "2026-12-15T20:31:28+00:00"
   },
   "EOSE": {
    "name": "Eos Energy Enterprises, Inc.",
    "sec": "Industrials",
    "ind": "Electrical Equipment & Parts",
-   "_fetched": "2026-11-13T16:26:53+00:00"
+   "_fetched": "2026-12-15T20:31:28+00:00"
   },
   "FIG": {
    "name": "Figma, Inc.",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:26:53+00:00"
+   "_fetched": "2026-12-15T20:31:29+00:00"
   },
   "FIGR": {
    "name": "Figure Technology Solutions, Inc. Class A Common Stock",
    "sec": "Financial Services",
    "ind": "Financial - Capital Markets",
-   "_fetched": "2026-11-13T16:26:54+00:00"
+   "_fetched": "2026-12-15T20:31:30+00:00"
   },
   "FIX": {
    "name": "Comfort Systems USA, Inc.",
    "sec": "Industrials",
    "ind": "Engineering & Construction",
-   "_fetched": "2026-11-13T16:26:54+00:00"
+   "_fetched": "2026-12-15T20:31:30+00:00"
   },
   "FLEX": {
    "name": "Flex Ltd.",
    "sec": "Technology",
    "ind": "Hardware, Equipment & Parts",
-   "_fetched": "2026-11-13T16:26:55+00:00"
+   "_fetched": "2026-12-15T20:31:31+00:00"
   },
   "FLY": {
    "name": "Firefly Aerospace Inc.",
    "sec": "Industrials",
    "ind": "Aerospace & Defense",
-   "_fetched": "2026-11-13T16:26:56+00:00"
+   "_fetched": "2026-12-15T20:31:32+00:00"
   },
   "FN": {
    "name": "Fabrinet",
    "sec": "Technology",
    "ind": "Hardware, Equipment & Parts",
-   "_fetched": "2026-11-13T16:26:56+00:00"
+   "_fetched": "2026-12-15T20:31:32+00:00"
   },
   "FORM": {
    "name": "FormFactor, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:26:57+00:00"
+   "_fetched": "2026-12-15T20:31:33+00:00"
   },
   "FPS": {
    "name": "Forgent Power Solutions, Inc.",
    "sec": "Industrials",
    "ind": "Electrical Equipment & Parts",
-   "_fetched": "2026-11-13T16:26:58+00:00"
+   "_fetched": "2026-12-15T20:31:35+00:00"
   },
   "FUTU": {
    "name": "Futu Holdings Limited",
    "sec": "Financial Services",
    "ind": "Financial - Capital Markets",
-   "_fetched": "2026-11-13T16:26:58+00:00"
+   "_fetched": "2026-12-15T20:31:35+00:00"
   },
   "GEV": {
    "name": "GE Vernova Inc.",
    "sec": "Industrials",
    "ind": "Industrial - Machinery",
-   "_fetched": "2026-11-13T16:26:59+00:00"
+   "_fetched": "2026-12-15T20:31:36+00:00"
   },
   "GFS": {
    "name": "GLOBALFOUNDRIES Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:00+00:00"
+   "_fetched": "2026-12-15T20:31:37+00:00"
   },
   "GLW": {
    "name": "Corning Inc",
    "sec": "Technology",
    "ind": "Hardware, Equipment & Parts",
-   "_fetched": "2026-11-13T16:27:00+00:00"
+   "_fetched": "2026-12-15T20:31:37+00:00"
   },
   "GLXY": {
    "name": "Galaxy Digital",
    "sec": "Financial Services",
    "ind": "Financial - Capital Markets",
-   "_fetched": "2026-11-13T16:27:01+00:00"
+   "_fetched": "2026-12-15T20:31:38+00:00"
   },
   "GME": {
    "name": "GameStop Corp.",
    "sec": "Consumer Cyclical",
    "ind": "Specialty Retail",
-   "_fetched": "2026-11-13T16:27:01+00:00"
+   "_fetched": "2026-12-15T20:31:39+00:00"
   },
   "GOLD": {
    "name": "Gold.com, Inc.",
    "sec": "Financial Services",
    "ind": "Financial - Capital Markets",
-   "_fetched": "2026-11-13T16:27:02+00:00"
+   "_fetched": "2026-12-15T20:31:39+00:00"
   },
   "GOOGL": {
    "name": "Alphabet Inc.",
    "sec": "Communication Services",
    "ind": "Internet Content & Information",
-   "_fetched": "2026-11-13T16:27:02+00:00"
+   "_fetched": "2026-12-15T20:31:40+00:00"
   },
   "GRAB": {
    "name": "Grab Holdings Limited",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:27:03+00:00"
+   "_fetched": "2026-12-15T20:31:41+00:00"
   },
   "HIMS": {
    "name": "Hims & Hers Health, Inc.",
    "sec": "Healthcare",
    "ind": "Medical - Care Facilities",
-   "_fetched": "2026-11-13T16:27:04+00:00"
+   "_fetched": "2026-12-15T20:31:41+00:00"
   },
   "HOOD": {
    "name": "Robinhood Markets, Inc.",
    "sec": "Financial Services",
    "ind": "Financial - Capital Markets",
-   "_fetched": "2026-11-13T16:27:04+00:00"
+   "_fetched": "2026-12-15T20:31:42+00:00"
   },
   "HPE": {
    "name": "Hewlett Packard Enterprise Company",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:27:05+00:00"
+   "_fetched": "2026-12-15T20:31:43+00:00"
   },
   "HUT": {
    "name": "Hut 8 Corp.",
    "sec": "Financial Services",
    "ind": "Financial - Capital Markets",
-   "_fetched": "2026-11-13T16:27:05+00:00"
+   "_fetched": "2026-12-15T20:31:43+00:00"
   },
   "IBM": {
    "name": "International Business Machines Corporation",
    "sec": "Technology",
    "ind": "Information Technology Services",
-   "_fetched": "2026-11-13T16:27:06+00:00"
+   "_fetched": "2026-12-15T20:31:44+00:00"
   },
   "INFQ": {
    "name": "Infleqtion Inc",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:27:07+00:00"
+   "_fetched": "2026-12-15T20:31:45+00:00"
   },
   "INTC": {
    "name": "Intel Corp.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:07+00:00"
+   "_fetched": "2026-12-15T20:31:45+00:00"
   },
   "IONQ": {
    "name": "IonQ, Inc.",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:27:08+00:00"
+   "_fetched": "2026-12-15T20:31:46+00:00"
   },
   "IREN": {
    "name": "IREN Limited",
    "sec": "Technology",
    "ind": "Software - Services",
-   "_fetched": "2026-11-13T16:27:08+00:00"
+   "_fetched": "2026-12-15T20:31:47+00:00"
   },
   "ISRG": {
    "name": "Intuitive Surgical, Inc.",
    "sec": "Healthcare",
    "ind": "Medical - Instruments & Supplies",
-   "_fetched": "2026-11-13T16:27:09+00:00"
+   "_fetched": "2026-12-15T20:31:47+00:00"
   },
   "JBL": {
    "name": "Jabil Inc.",
    "sec": "Technology",
    "ind": "Hardware, Equipment & Parts",
-   "_fetched": "2026-11-13T16:27:10+00:00"
+   "_fetched": "2026-12-15T20:31:48+00:00"
   },
   "JOBY": {
    "name": "Joby Aviation, Inc.",
    "sec": "Industrials",
    "ind": "Airlines, Airports & Air Services",
-   "_fetched": "2026-11-13T16:27:10+00:00"
+   "_fetched": "2026-12-15T20:31:48+00:00"
   },
   "KEEL": {
    "name": "Keel Infrastructure Corp.",
@@ -574,373 +574,373 @@
    "name": "Keysight Technologies, Inc.",
    "sec": "Technology",
    "ind": "Hardware, Equipment & Parts",
-   "_fetched": "2026-11-13T16:27:11+00:00"
+   "_fetched": "2026-12-15T20:31:49+00:00"
   },
   "KLAC": {
    "name": "KLA Corporation",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:12+00:00"
+   "_fetched": "2026-12-15T20:31:50+00:00"
   },
   "KTOS": {
    "name": "Kratos Defense & Security Solutions, Inc.",
    "sec": "Industrials",
    "ind": "Aerospace & Defense",
-   "_fetched": "2026-11-13T16:27:12+00:00"
+   "_fetched": "2026-12-15T20:31:50+00:00"
   },
   "LASR": {
    "name": "nLIGHT, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:13+00:00"
+   "_fetched": "2026-12-15T20:31:51+00:00"
   },
   "LEU": {
    "name": "Centrus Energy Corp.",
    "sec": "Energy",
    "ind": "Uranium",
-   "_fetched": "2026-11-13T16:27:14+00:00"
+   "_fetched": "2026-12-15T20:31:52+00:00"
   },
   "LITE": {
    "name": "Lumentum Holdings Inc.",
    "sec": "Technology",
    "ind": "Communication Equipment",
-   "_fetched": "2026-11-13T16:27:14+00:00"
+   "_fetched": "2026-12-15T20:31:52+00:00"
   },
   "LLY": {
    "name": "Eli Lilly and Company",
    "sec": "Healthcare",
    "ind": "Drug Manufacturers - General",
-   "_fetched": "2026-11-13T16:27:15+00:00"
+   "_fetched": "2026-12-15T20:31:53+00:00"
   },
   "LMT": {
    "name": "Lockheed Martin Corporation",
    "sec": "Industrials",
    "ind": "Aerospace & Defense",
-   "_fetched": "2026-11-13T16:27:15+00:00"
+   "_fetched": "2026-12-15T20:31:54+00:00"
   },
   "LRCX": {
    "name": "Lam Research Corporation",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:16+00:00"
+   "_fetched": "2026-12-15T20:31:54+00:00"
   },
   "LRN": {
    "name": "Stride, Inc.",
    "sec": "Consumer Defensive",
    "ind": "Education & Training Services",
-   "_fetched": "2026-11-13T16:27:16+00:00"
+   "_fetched": "2026-12-15T20:31:55+00:00"
   },
   "LULU": {
    "name": "Lululemon Athletica Inc.",
    "sec": "Consumer Cyclical",
    "ind": "Apparel - Retail",
-   "_fetched": "2026-11-13T16:27:17+00:00"
+   "_fetched": "2026-12-15T20:31:56+00:00"
   },
   "LUNR": {
    "name": "Intuitive Machines, Inc.",
    "sec": "Industrials",
    "ind": "Aerospace & Defense",
-   "_fetched": "2026-11-13T16:27:18+00:00"
+   "_fetched": "2026-12-15T20:31:56+00:00"
   },
   "LWLG": {
    "name": "Lightwave Logic, Inc.",
    "sec": "Basic Materials",
    "ind": "Chemicals - Specialty",
-   "_fetched": "2026-11-13T16:27:18+00:00"
+   "_fetched": "2026-12-15T20:31:57+00:00"
   },
   "MARA": {
    "name": "MARA Holdings, Inc.",
    "sec": "Financial Services",
    "ind": "Financial - Capital Markets",
-   "_fetched": "2026-11-13T16:27:19+00:00"
+   "_fetched": "2026-12-15T20:31:58+00:00"
   },
   "MCHP": {
    "name": "Microchip Technology Incorporated",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:19+00:00"
+   "_fetched": "2026-12-15T20:31:58+00:00"
   },
   "META": {
    "name": "Meta Platforms, Inc.",
    "sec": "Communication Services",
    "ind": "Internet Content & Information",
-   "_fetched": "2026-11-13T16:27:20+00:00"
+   "_fetched": "2026-12-15T20:31:59+00:00"
   },
   "MLP": {
    "name": "Maui Land & Pineapple Company, Inc.",
    "sec": "Real Estate",
    "ind": "Real Estate - Development",
-   "_fetched": "2026-11-13T16:27:21+00:00"
+   "_fetched": "2026-12-15T20:32:00+00:00"
   },
   "MNST": {
    "name": "Monster Beverage Corporation",
    "sec": "Consumer Defensive",
    "ind": "Beverages - Non-Alcoholic",
-   "_fetched": "2026-11-13T16:27:21+00:00"
+   "_fetched": "2026-12-15T20:32:01+00:00"
   },
   "MP": {
    "name": "MP Materials Corp.",
    "sec": "Basic Materials",
    "ind": "Industrial Materials",
-   "_fetched": "2026-11-13T16:27:22+00:00"
+   "_fetched": "2026-12-15T20:32:01+00:00"
   },
   "MPWR": {
    "name": "Monolithic Power Systems, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:23+00:00"
+   "_fetched": "2026-12-15T20:32:02+00:00"
   },
   "MRAM": {
    "name": "Everspin Technologies, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:23+00:00"
+   "_fetched": "2026-12-15T20:32:03+00:00"
   },
   "MRVL": {
    "name": "Marvell Technology, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:24+00:00"
+   "_fetched": "2026-12-15T20:32:03+00:00"
   },
   "MSFT": {
    "name": "Microsoft Corporation",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:27:24+00:00"
+   "_fetched": "2026-12-15T20:32:04+00:00"
   },
   "MSI": {
    "name": "Motorola Solutions, Inc.",
    "sec": "Technology",
    "ind": "Communication Equipment",
-   "_fetched": "2026-11-13T16:27:25+00:00"
+   "_fetched": "2026-12-15T20:32:05+00:00"
   },
   "MSTR": {
    "name": "Strategy Inc",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:27:26+00:00"
+   "_fetched": "2026-12-15T20:32:05+00:00"
   },
   "MTSI": {
    "name": "MACOM Technology Solutions Holdings, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:26+00:00"
+   "_fetched": "2026-12-15T20:32:06+00:00"
   },
   "MU": {
    "name": "Micron Technology, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:27+00:00"
+   "_fetched": "2026-12-15T20:32:07+00:00"
   },
   "MXL": {
    "name": "MaxLinear, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:27+00:00"
+   "_fetched": "2026-12-15T20:32:07+00:00"
   },
   "NBIS": {
    "name": "Nebius Group N.V.",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:27:28+00:00"
+   "_fetched": "2026-12-15T20:32:08+00:00"
   },
   "NET": {
    "name": "Cloudflare, Inc.",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:27:29+00:00"
+   "_fetched": "2026-12-15T20:32:09+00:00"
   },
   "NFLX": {
    "name": "Netflix, Inc.",
    "sec": "Communication Services",
    "ind": "Entertainment",
-   "_fetched": "2026-11-13T16:27:29+00:00"
+   "_fetched": "2026-12-15T20:32:09+00:00"
   },
   "NIO": {
    "name": "NIO Inc.",
    "sec": "Consumer Cyclical",
    "ind": "Auto - Manufacturers",
-   "_fetched": "2026-11-13T16:27:30+00:00"
+   "_fetched": "2026-12-15T20:32:10+00:00"
   },
   "NOK": {
    "name": "Nokia Oyj",
    "sec": "Technology",
    "ind": "Communication Equipment",
-   "_fetched": "2026-11-13T16:27:30+00:00"
+   "_fetched": "2026-12-15T20:32:11+00:00"
   },
   "NOW": {
    "name": "ServiceNow, Inc.",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:27:31+00:00"
+   "_fetched": "2026-12-15T20:32:11+00:00"
   },
   "NTAP": {
    "name": "NetApp, Inc.",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:27:32+00:00"
+   "_fetched": "2026-12-15T20:32:12+00:00"
   },
   "NVDA": {
    "name": "NVIDIA Corporation",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:32+00:00"
+   "_fetched": "2026-12-15T20:32:13+00:00"
   },
   "NVO": {
    "name": "Novo Nordisk A/S",
    "sec": "Healthcare",
    "ind": "Drug Manufacturers - General",
-   "_fetched": "2026-11-13T16:27:33+00:00"
+   "_fetched": "2026-12-15T20:32:14+00:00"
   },
   "NVTS": {
    "name": "Navitas Semiconductor Corp",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:33+00:00"
+   "_fetched": "2026-12-15T20:32:15+00:00"
   },
   "NXPI": {
    "name": "NXP Semiconductors N.V.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:34+00:00"
+   "_fetched": "2026-12-15T20:32:16+00:00"
   },
   "OKLO": {
    "name": "Oklo Inc.",
    "sec": "Utilities",
    "ind": "Independent Power Producers",
-   "_fetched": "2026-11-13T16:27:34+00:00"
+   "_fetched": "2026-12-15T20:32:16+00:00"
   },
   "OKTA": {
    "name": "Okta, Inc.",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:27:35+00:00"
+   "_fetched": "2026-12-15T20:32:17+00:00"
   },
   "ONDS": {
    "name": "Ondas Holdings Inc.",
    "sec": "Technology",
    "ind": "Communication Equipment",
-   "_fetched": "2026-11-13T16:27:36+00:00"
+   "_fetched": "2026-12-15T20:32:18+00:00"
   },
   "ONTO": {
    "name": "Onto Innovation Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:36+00:00"
+   "_fetched": "2026-12-15T20:32:19+00:00"
   },
   "OPEN": {
    "name": "Opendoor Technologies Inc.",
    "sec": "Real Estate",
    "ind": "Real Estate - Services",
-   "_fetched": "2026-11-13T16:27:37+00:00"
+   "_fetched": "2026-12-15T20:32:19+00:00"
   },
   "ORCL": {
    "name": "Oracle Corporation",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:27:37+00:00"
+   "_fetched": "2026-12-15T20:32:20+00:00"
   },
   "OSCR": {
    "name": "Oscar Health, Inc.",
    "sec": "Healthcare",
    "ind": "Medical - Healthcare Plans",
-   "_fetched": "2026-11-13T16:27:38+00:00"
+   "_fetched": "2026-12-15T20:32:21+00:00"
   },
   "OSS": {
    "name": "One Stop Systems, Inc.",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:27:38+00:00"
+   "_fetched": "2026-12-15T20:32:21+00:00"
   },
   "OUST": {
    "name": "Ouster, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:39+00:00"
+   "_fetched": "2026-12-15T20:32:22+00:00"
   },
   "PANW": {
    "name": "Palo Alto Networks, Inc.",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:27:40+00:00"
+   "_fetched": "2026-12-15T20:32:23+00:00"
   },
   "PATH": {
    "name": "UiPath Inc.",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:27:40+00:00"
+   "_fetched": "2026-12-15T20:32:23+00:00"
   },
   "PDD": {
    "name": "PDD Holdings Inc.",
    "sec": "Consumer Cyclical",
    "ind": "Specialty Retail",
-   "_fetched": "2026-11-13T16:27:41+00:00"
+   "_fetched": "2026-12-15T20:32:24+00:00"
   },
   "PENG": {
    "name": "Penguin Solutions, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:41+00:00"
+   "_fetched": "2026-12-15T20:32:25+00:00"
   },
   "PL": {
    "name": "Planet Labs PBC",
    "sec": "Industrials",
    "ind": "Aerospace & Defense",
-   "_fetched": "2026-11-13T16:27:42+00:00"
+   "_fetched": "2026-12-15T20:32:25+00:00"
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:27:43+00:00"
+   "_fetched": "2026-12-15T20:32:26+00:00"
   },
   "PLUG": {
    "name": "Plug Power Inc.",
    "sec": "Industrials",
    "ind": "Electrical Equipment & Parts",
-   "_fetched": "2026-11-13T16:27:43+00:00"
+   "_fetched": "2026-12-15T20:32:27+00:00"
   },
   "POET": {
    "name": "POET Technologies Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:44+00:00"
+   "_fetched": "2026-12-15T20:32:27+00:00"
   },
   "PURR": {
    "name": "Hyperliquid Strategies Inc Common Stock",
    "sec": "Financial Services",
    "ind": "Financial - Capital Markets",
-   "_fetched": "2026-11-13T16:27:44+00:00"
+   "_fetched": "2026-12-15T20:32:28+00:00"
   },
   "PYPL": {
    "name": "PayPal Holdings, Inc.",
    "sec": "Financial Services",
    "ind": "Financial - Credit Services",
-   "_fetched": "2026-11-13T16:27:45+00:00"
+   "_fetched": "2026-12-15T20:32:28+00:00"
   },
   "QBTS": {
    "name": "D-Wave Quantum Inc.",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:27:45+00:00"
+   "_fetched": "2026-12-15T20:32:29+00:00"
   },
   "QCOM": {
    "name": "QUALCOMM Incorporated",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:46+00:00"
+   "_fetched": "2026-12-15T20:32:30+00:00"
   },
   "QNT": {
    "name": "Quantinuum Inc. Class A Common Stock",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:27:46+00:00"
+   "_fetched": "2026-12-15T20:32:30+00:00"
   },
   "QUBT": {
    "name": "Quantum Computing, Inc.",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:27:47+00:00"
+   "_fetched": "2026-12-15T20:32:31+00:00"
   },
   "RBB": {
    "name": "RBB Bancorp",
@@ -952,7 +952,7 @@
    "name": "Roblox Corporation",
    "sec": "Technology",
    "ind": "Electronic Gaming & Multimedia",
-   "_fetched": "2026-11-13T16:27:48+00:00"
+   "_fetched": "2026-12-15T20:32:32+00:00"
   },
   "RCAT": {
    "name": "Red Cat Holdings, Inc.",
@@ -964,259 +964,259 @@
    "name": "Reddit, Inc.",
    "sec": "Communication Services",
    "ind": "Internet Content & Information",
-   "_fetched": "2026-11-13T16:27:49+00:00"
+   "_fetched": "2026-12-15T20:32:32+00:00"
   },
   "RDW": {
    "name": "Redwire Corp",
    "sec": "Industrials",
    "ind": "Aerospace & Defense",
-   "_fetched": "2026-11-13T16:27:50+00:00"
+   "_fetched": "2026-12-15T20:32:33+00:00"
   },
   "RGTI": {
    "name": "Rigetti Computing, Inc.",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:27:50+00:00"
+   "_fetched": "2026-12-15T20:32:34+00:00"
   },
   "RIVN": {
    "name": "Rivian Automotive, Inc.",
    "sec": "Consumer Cyclical",
    "ind": "Auto - Manufacturers",
-   "_fetched": "2026-11-13T16:27:51+00:00"
+   "_fetched": "2026-12-15T20:32:34+00:00"
   },
   "RKLB": {
    "name": "Rocket Lab USA, Inc.",
    "sec": "Industrials",
    "ind": "Aerospace & Defense",
-   "_fetched": "2026-11-13T16:27:52+00:00"
+   "_fetched": "2026-12-15T20:32:35+00:00"
   },
   "RMBS": {
    "name": "Rambus Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:52+00:00"
+   "_fetched": "2026-12-15T20:32:36+00:00"
   },
   "RTX": {
    "name": "RTX Corporation",
    "sec": "Industrials",
    "ind": "Aerospace & Defense",
-   "_fetched": "2026-11-13T16:27:53+00:00"
+   "_fetched": "2026-12-15T20:32:36+00:00"
   },
   "SHOP": {
    "name": "Shopify Inc.",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:27:53+00:00"
+   "_fetched": "2026-12-15T20:32:37+00:00"
   },
   "SIMO": {
    "name": "Silicon Motion Technology Corporation",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:54+00:00"
+   "_fetched": "2026-12-15T20:32:38+00:00"
   },
   "SITM": {
    "name": "SiTime Corporation",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:54+00:00"
+   "_fetched": "2026-12-15T20:32:38+00:00"
   },
   "SMCI": {
    "name": "Super Micro Computer, Inc.",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:27:55+00:00"
+   "_fetched": "2026-12-15T20:32:39+00:00"
   },
   "SMR": {
    "name": "NuScale Power Corporation",
    "sec": "Industrials",
    "ind": "Electrical Equipment & Parts",
-   "_fetched": "2026-11-13T16:27:56+00:00"
+   "_fetched": "2026-12-15T20:32:40+00:00"
   },
   "SMTC": {
    "name": "Semtech Corporation",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:27:56+00:00"
+   "_fetched": "2026-12-15T20:32:40+00:00"
   },
   "SNAP": {
    "name": "Snap Inc.",
    "sec": "Communication Services",
    "ind": "Internet Content & Information",
-   "_fetched": "2026-11-13T16:27:57+00:00"
+   "_fetched": "2026-12-15T20:32:41+00:00"
   },
   "SNDK": {
    "name": "Sandisk Corporation",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:27:57+00:00"
+   "_fetched": "2026-12-15T20:32:42+00:00"
   },
   "SNOW": {
    "name": "Snowflake Inc.",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:27:58+00:00"
+   "_fetched": "2026-12-15T20:32:42+00:00"
   },
   "SOFI": {
    "name": "SoFi Technologies, Inc.",
    "sec": "Financial Services",
    "ind": "Financial - Credit Services",
-   "_fetched": "2026-11-13T16:27:59+00:00"
+   "_fetched": "2026-12-15T20:32:43+00:00"
   },
   "SOUN": {
    "name": "SoundHound AI, Inc.",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:27:59+00:00"
+   "_fetched": "2026-12-15T20:32:44+00:00"
   },
   "SPCX": {
    "name": "Space Exploration Technologies Corp.",
    "sec": "Industrials",
    "ind": "Aerospace & Defense",
-   "_fetched": "2026-11-13T16:28:00+00:00"
+   "_fetched": "2026-12-15T20:32:44+00:00"
   },
   "SPOT": {
    "name": "Spotify Technology S.A.",
    "sec": "Communication Services",
    "ind": "Internet Content & Information",
-   "_fetched": "2026-11-13T16:28:00+00:00"
+   "_fetched": "2026-12-15T20:32:45+00:00"
   },
   "STM": {
    "name": "STMicroelectronics N.V.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:28:01+00:00"
+   "_fetched": "2026-12-15T20:32:46+00:00"
   },
   "STRL": {
    "name": "Sterling Infrastructure, Inc.",
    "sec": "Industrials",
    "ind": "Engineering & Construction",
-   "_fetched": "2026-11-13T16:28:01+00:00"
+   "_fetched": "2026-12-15T20:32:46+00:00"
   },
   "STX": {
    "name": "Seagate Technology Holdings plc",
    "sec": "Technology",
    "ind": "Computer Hardware",
-   "_fetched": "2026-11-13T16:28:02+00:00"
+   "_fetched": "2026-12-15T20:32:47+00:00"
   },
   "TDC": {
    "name": "Teradata Corporation",
    "sec": "Technology",
    "ind": "Software - Infrastructure",
-   "_fetched": "2026-11-13T16:28:03+00:00"
+   "_fetched": "2026-12-15T20:32:48+00:00"
   },
   "TEL": {
    "name": "TE Connectivity plc",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:28:03+00:00"
+   "_fetched": "2026-12-15T20:32:48+00:00"
   },
   "TEM": {
    "name": "Tempus AI, Inc.",
    "sec": "Healthcare",
    "ind": "Medical - Healthcare Information Services",
-   "_fetched": "2026-11-13T16:28:04+00:00"
+   "_fetched": "2026-12-15T20:32:49+00:00"
   },
   "TER": {
    "name": "Teradyne, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:28:04+00:00"
+   "_fetched": "2026-12-15T20:32:50+00:00"
   },
   "TPL": {
    "name": "Texas Pacific Land Corporation",
    "sec": "Energy",
    "ind": "Oil & Gas Exploration & Production",
-   "_fetched": "2026-11-13T16:28:05+00:00"
+   "_fetched": "2026-12-15T20:32:50+00:00"
   },
   "TSEM": {
    "name": "Tower Semiconductor Ltd.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:28:06+00:00"
+   "_fetched": "2026-12-15T20:32:51+00:00"
   },
   "TSLA": {
    "name": "Tesla, Inc.",
    "sec": "Consumer Cyclical",
    "ind": "Auto - Manufacturers",
-   "_fetched": "2026-11-13T16:28:06+00:00"
+   "_fetched": "2026-12-15T20:32:52+00:00"
   },
   "TSM": {
    "name": "Taiwan Semiconductor Manufacturing Company Limited",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:28:07+00:00"
+   "_fetched": "2026-12-15T20:32:52+00:00"
   },
   "TTD": {
    "name": "The Trade Desk, Inc.",
    "sec": "Communication Services",
    "ind": "Advertising Agencies",
-   "_fetched": "2026-11-13T16:28:07+00:00"
+   "_fetched": "2026-12-15T20:32:53+00:00"
   },
   "TTMI": {
    "name": "TTM Technologies, Inc.",
    "sec": "Technology",
    "ind": "Hardware, Equipment & Parts",
-   "_fetched": "2026-11-13T16:28:08+00:00"
+   "_fetched": "2026-12-15T20:32:54+00:00"
   },
   "UBER": {
    "name": "Uber Technologies, Inc.",
    "sec": "Technology",
    "ind": "Software - Application",
-   "_fetched": "2026-11-13T16:28:08+00:00"
+   "_fetched": "2026-12-15T20:32:54+00:00"
   },
   "UCTT": {
    "name": "Ultra Clean Holdings, Inc.",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:28:09+00:00"
+   "_fetched": "2026-12-15T20:32:55+00:00"
   },
   "UMAC": {
    "name": "Unusual Machines, Inc.",
    "sec": "Technology",
    "ind": "Hardware, Equipment & Parts",
-   "_fetched": "2026-11-13T16:28:10+00:00"
+   "_fetched": "2026-12-15T20:32:56+00:00"
   },
   "UMC": {
    "name": "United Microelectronics Corporation",
    "sec": "Technology",
    "ind": "Semiconductors",
-   "_fetched": "2026-11-13T16:28:10+00:00"
+   "_fetched": "2026-12-15T20:32:56+00:00"
   },
   "UNH": {
    "name": "UnitedHealth Group Incorporated",
    "sec": "Healthcare",
    "ind": "Medical - Healthcare Plans",
-   "_fetched": "2026-11-13T16:28:11+00:00"
+   "_fetched": "2026-12-15T20:32:57+00:00"
   },
   "UPST": {
    "name": "Upstart Holdings, Inc.",
    "sec": "Financial Services",
    "ind": "Financial - Credit Services",
-   "_fetched": "2026-11-13T16:28:12+00:00"
+   "_fetched": "2026-12-15T20:32:58+00:00"
   },
   "USAR": {
    "name": "USA Rare Earth Inc",
    "sec": "Basic Materials",
    "ind": "Industrial Materials",
-   "_fetched": "2026-11-13T16:28:12+00:00"
+   "_fetched": "2026-12-15T20:32:59+00:00"
   },
   "UUUU": {
    "name": "Energy Fuels Inc.",
    "sec": "Energy",
    "ind": "Uranium",
-   "_fetched": "2026-11-13T17:07:10+00:00"
+   "_fetched": "2026-12-15T20:32:59+00:00"
   },
   "VELO": {
    "name": "Velo3D, Inc.",
    "sec": "Industrials",
    "ind": "Industrial - Machinery",
-   "_fetched": "2026-11-13T17:07:10+00:00"
+   "_fetched": "2026-12-15T20:33:00+00:00"
   },
   "VIAV": {
    "name": "Viavi Solutions Inc.",
    "sec": "Technology",
    "ind": "Communication Equipment",
-   "_fetched": "2026-11-13T17:07:11+00:00"
+   "_fetched": "2026-12-15T20:33:01+00:00"
   },
   "VRT": {
    "name": "Vertiv Holdings Co",
@@ -1359,5708 +1359,6 @@
  },
  "etf_info": {},
  "daily": {
-  "2026-11-13": {
-   "XOM": [
-    11480103.618942,
-    171.71,
-    169.21,
-    170.59
-   ],
-   "MIDU": [
-    12084.759008,
-    63.21,
-    60.22,
-    62.29
-   ],
-   "TEM": [
-    5307582.486058,
-    75.83,
-    68.48,
-    71.6
-   ],
-   "RDDT": [
-    3272144.123727,
-    100.59,
-    97.98,
-    98.45
-   ],
-   "MDY": [
-    657824.294594,
-    676.475,
-    666.03,
-    672.7
-   ],
-   "SQQQ": [
-    53861899.417676,
-    43.935,
-    40.9,
-    42.46
-   ],
-   "LITX": [
-    3919377.711356,
-    11.0409,
-    9.14,
-    10.11
-   ],
-   "TBF": [
-    322510.511379,
-    26.36,
-    26.13,
-    26.23
-   ],
-   "RGTI": [
-    16906613.621362,
-    10.3,
-    9.4523,
-    9.62
-   ],
-   "XLU": [
-    14277468.832134,
-    44.1,
-    43.74,
-    44.04
-   ],
-   "URSP": [
-    21155.852978,
-    52.32,
-    51.14,
-    51.82
-   ],
-   "ASTS": [
-    14437461.55111,
-    34.5,
-    31.34,
-    32.6
-   ],
-   "ISRG": [
-    1604455.818285,
-    448.85,
-    441,
-    443.59
-   ],
-   "GDX": [
-    12083905.99766,
-    82.89,
-    79.87,
-    81.64
-   ],
-   "AVL": [
-    935743.633647,
-    35.01,
-    30.9424,
-    32.71
-   ],
-   "TBT": [
-    183910.757306,
-    40.67,
-    40.1501,
-    40.49
-   ],
-   "APLX": [
-    4890677.569508,
-    2.7,
-    2.13,
-    2.435
-   ],
-   "FLYT": [
-    311242.331537,
-    5.5,
-    4.42,
-    5.23
-   ],
-   "LITZ": [
-    233594.289658,
-    41.208,
-    35.29,
-    38.04
-   ],
-   "DRV": [
-    186675.9441,
-    18.39,
-    17.9,
-    18.16
-   ],
-   "BTDR": [
-    11113251.124521,
-    6.11,
-    5.32,
-    5.6
-   ],
-   "RIVN": [
-    28832325.501541,
-    12.8,
-    12.15,
-    12.18
-   ],
-   "MVLL": [
-    3644599.866259,
-    11.48,
-    9.44,
-    10.51
-   ],
-   "OKTA": [
-    2433038.375905,
-    186.5,
-    175,
-    182.87
-   ],
-   "APLD": [
-    25582674.720222,
-    16.795,
-    15.01,
-    15.97
-   ],
-   "AMPU": [
-    335923.89138,
-    1.3,
-    1.13,
-    1.17
-   ],
-   "NOWL": [
-    5116762.281819,
-    3.4299,
-    3.22,
-    3.38
-   ],
-   "AAPL": [
-    40027467.763977,
-    360.83,
-    355.75,
-    356.27
-   ],
-   "SVIX": [
-    4257469.095923,
-    24.15,
-    22.295,
-    23.25
-   ],
-   "USGG": [
-    717599.313769,
-    1.23,
-    1.07,
-    1.17
-   ],
-   "MARA": [
-    42328710.083241,
-    7.19,
-    6.65,
-    6.99
-   ],
-   "TECL": [
-    1037886.914394,
-    150.63,
-    134.75,
-    141.65
-   ],
-   "XNDU": [
-    7222840.298679,
-    2.56,
-    2.215,
-    2.29
-   ],
-   "AKAM": [
-    5113765.918513,
-    87.0899,
-    83.77,
-    85.4
-   ],
-   "SOLT": [
-    383152.408735,
-    34.4001,
-    32.105,
-    32.98
-   ],
-   "SOFX": [
-    919591.318378,
-    6.45,
-    5.91,
-    6.2
-   ],
-   "CURE": [
-    28950.089726,
-    177.7,
-    172.76,
-    177.38
-   ],
-   "FLEX": [
-    3344918.681132,
-    78.24,
-    72.04,
-    74.98
-   ],
-   "TSLZ": [
-    1840641.978848,
-    9.4226,
-    8.62,
-    9.23
-   ],
-   "JNUG": [
-    253184.680815,
-    111.36,
-    106.56,
-    106.9
-   ],
-   "LLY": [
-    2084331.676211,
-    1449.64,
-    1419.77,
-    1443.5
-   ],
-   "AMZD": [
-    17686453.7141,
-    8.19,
-    8.01,
-    8.1
-   ],
-   "COST": [
-    1875259.985695,
-    1109.5,
-    1092.64,
-    1106.21
-   ],
-   "DJTU": [
-    116819.490955,
-    2.74,
-    2.14,
-    2.25
-   ],
-   "FGRU": [
-    97809.603484,
-    5.55,
-    4.77,
-    5.135
-   ],
-   "RKLX": [
-    2195060.690882,
-    12.65,
-    10.8336,
-    11.5
-   ],
-   "WULF": [
-    41516379.669057,
-    12.88,
-    11.7601,
-    12.62
-   ],
-   "AMDL": [
-    7162366.514852,
-    59.5405,
-    48.6101,
-    51.66
-   ],
-   "SARK": [
-    89840.595867,
-    27.92,
-    26.9474,
-    27.47
-   ],
-   "GDXD": [
-    1682916.784648,
-    24.0637,
-    22.69,
-    23.76
-   ],
-   "EET": [
-    1455.862218,
-    88.12,
-    86.675,
-    88.12
-   ],
-   "ORCZ": [
-    126681.530633,
-    18.6016,
-    16.945,
-    17.59
-   ],
-   "SPAL": [
-    626216.471774,
-    14.15,
-    13.1,
-    13.54
-   ],
-   "SNXX": [
-    101454870.234311,
-    4.05,
-    3.27,
-    3.58
-   ],
-   "QNT": [
-    1968551.115695,
-    37.27,
-    34.57,
-    35.4
-   ],
-   "MU": [
-    27921006.888471,
-    796.18,
-    750.25,
-    778.31
-   ],
-   "CORD": [
-    30138281.15864,
-    4.64,
-    3.7201,
-    4.14
-   ],
-   "SSG": [
-    709692.500751,
-    16.7954,
-    14.99,
-    15.98
-   ],
-   "XPEV": [
-    6711684.684913,
-    9.39,
-    9.2014,
-    9.37
-   ],
-   "OSS": [
-    878988.752259,
-    4.7,
-    4.35,
-    4.51
-   ],
-   "ORCL": [
-    22590355.201488,
-    128,
-    121.76,
-    125.35
-   ],
-   "POET": [
-    6758325.772394,
-    5.23,
-    4.9599,
-    5.13
-   ],
-   "UYM": [
-    3038.077524,
-    31.27,
-    30.4,
-    30.4688
-   ],
-   "QPUX": [
-    566527.94802,
-    4.8001,
-    4.1,
-    4.28
-   ],
-   "LTL": [
-    1406.716727,
-    22.577,
-    21.97,
-    22.577
-   ],
-   "USD": [
-    1366119.547074,
-    59.15,
-    51.63,
-    54.89
-   ],
-   "CIEG": [
-    2496196.743147,
-    2.37,
-    1.9821,
-    2.13
-   ],
-   "IONZ": [
-    216754.782416,
-    28.97,
-    25.97,
-    27.93
-   ],
-   "SPXL": [
-    2699852.410468,
-    271.36,
-    258.36,
-    265.1
-   ],
-   "HIMS": [
-    10068633.291417,
-    20.16,
-    19.18,
-    19.73
-   ],
-   "UNH": [
-    3472017.674406,
-    408.51,
-    400.45,
-    407.46
-   ],
-   "AMUU": [
-    182551.555812,
-    211.63,
-    173.84,
-    183.87
-   ],
-   "DDM": [
-    50262.598976,
-    64.57,
-    63.3401,
-    64.17
-   ],
-   "MPWX": [
-    11874.7869,
-    15.75,
-    13.875,
-    14.33
-   ],
-   "TEL": [
-    1350114.038351,
-    219.38,
-    211.065,
-    216.34
-   ],
-   "IONX": [
-    1869545.665326,
-    10.9488,
-    9.46,
-    9.91
-   ],
-   "SPXU": [
-    7159655.029947,
-    36.7,
-    34.99,
-    35.79
-   ],
-   "UTSL": [
-    138773.944999,
-    39.77,
-    38.9182,
-    39.61
-   ],
-   "RETL": [
-    213397.00144,
-    9.32,
-    8.96,
-    9.28
-   ],
-   "OUST": [
-    2670692.921132,
-    36.51,
-    32.4,
-    33.48
-   ],
-   "RXD": [
-    16847.7745,
-    11.99,
-    11.7801,
-    11.8346
-   ],
-   "TPOR": [
-    4448.625215,
-    35.7723,
-    35.22,
-    35.31
-   ],
-   "AMZO": [
-    59066.363976,
-    12.54,
-    11.97,
-    12.31
-   ],
-   "TTD": [
-    14704124.415313,
-    16.095,
-    15.4536,
-    15.68
-   ],
-   "NVTS": [
-    10164283.417073,
-    9.45,
-    8.675,
-    8.95
-   ],
-   "TTMI": [
-    4146219.203993,
-    77.97,
-    71.17,
-    74.08
-   ],
-   "MVRL": [
-    8454.0736,
-    7.93,
-    7.77,
-    7.93
-   ],
-   "NBIG": [
-    21478966.114508,
-    3.93,
-    2.950871,
-    3.39
-   ],
-   "GLX": [
-    530.8935,
-    4.4,
-    3.9957,
-    3.9957
-   ],
-   "UPRO": [
-    2430541.593564,
-    141.76,
-    134.9607,
-    138.5
-   ],
-   "NOK": [
-    50752419.446634,
-    8.23,
-    7.92,
-    8.07
-   ],
-   "RWM": [
-    61991299.905862,
-    14.61,
-    14.375,
-    14.46
-   ],
-   "UPW": [
-    3051.341438,
-    22.04,
-    21.79,
-    21.93
-   ],
-   "SMCX": [
-    6802479.550076,
-    5.2799,
-    4.75,
-    5.13
-   ],
-   "MULL": [
-    4994081.295998,
-    12.4899,
-    11.06,
-    11.93
-   ],
-   "EZJ": [
-    1465.7071,
-    60.152,
-    59.45,
-    60.152
-   ],
-   "IREN": [
-    70064601.091375,
-    19.13,
-    17.39,
-    18.17
-   ],
-   "NFLX": [
-    36667882.015393,
-    63.95,
-    62.12,
-    62.15
-   ],
-   "SPOT": [
-    969048.930781,
-    616.5635,
-    598.345,
-    612.63
-   ],
-   "SPDN": [
-    109608696.149389,
-    8.69,
-    8.555,
-    8.63
-   ],
-   "RTXG": [
-    2929.878562,
-    23.63,
-    23.0881,
-    23.0881
-   ],
-   "GGLL": [
-    1399676.442507,
-    75.0499,
-    69.45,
-    70.58
-   ],
-   "GEV": [
-    3002010.279641,
-    838.9672,
-    787.3101,
-    803.13
-   ],
-   "XXRP": [
-    464092.362459,
-    15.75,
-    14.91,
-    15.34
-   ],
-   "LABU": [
-    342558.730977,
-    218,
-    204.73,
-    214.83
-   ],
-   "UBT": [
-    45514.162886,
-    13.9899,
-    13.81,
-    13.87
-   ],
-   "CORZ": [
-    20015642.468894,
-    14.62,
-    13.49,
-    14.52
-   ],
-   "CAMT": [
-    329101.795777,
-    105.02,
-    98.41,
-    101.73
-   ],
-   "USO": [
-    1981199.311031,
-    147.02,
-    144.535,
-    145.58
-   ],
-   "SMUP": [
-    123723.776452,
-    1.04,
-    0.9225,
-    0.9704
-   ],
-   "XBI": [
-    7648208.997515,
-    151.31,
-    148.17,
-    150.55
-   ],
-   "HPEL": [
-    58713.9067,
-    12.73,
-    10.96,
-    11.57
-   ],
-   "DRIP": [
-    394226.118153,
-    35.43,
-    34.34,
-    34.36
-   ],
-   "TNA": [
-    3870788.433637,
-    56.71,
-    53.99,
-    55.73
-   ],
-   "BNKU": [
-    3885.4178,
-    33,
-    32,
-    32.9888
-   ],
-   "TSEG": [
-    45916.614,
-    2.95,
-    2.28,
-    2.485
-   ],
-   "INDL": [
-    8984.573091,
-    47.46,
-    46.8701,
-    47.42
-   ],
-   "ONDS": [
-    49588118.23573,
-    5.325,
-    5.02,
-    5.16
-   ],
-   "XLV": [
-    5836249.9548,
-    189.13,
-    187.22,
-    188.85
-   ],
-   "NVDL": [
-    53085511.24222,
-    19.43,
-    16.835,
-    17.83
-   ],
-   "MSTZ": [
-    41684923.05174,
-    4.495,
-    4.15,
-    4.25
-   ],
-   "MSTX": [
-    7187044.263312,
-    8.9701,
-    8.21,
-    8.75
-   ],
-   "BIDU": [
-    3286772.290936,
-    78.2,
-    76.39,
-    78.14
-   ],
-   "FN": [
-    1185265.334545,
-    353.325,
-    319.0001,
-    327.98
-   ],
-   "TYO": [
-    14920.17271,
-    15.3,
-    15.1501,
-    15.28
-   ],
-   "ASMG": [
-    21557.794077,
-    32.54,
-    30.8,
-    32.0938
-   ],
-   "VSTL": [
-    42372.818185,
-    17.055,
-    15.88,
-    16.46
-   ],
-   "COHR": [
-    9761425.927858,
-    233.68,
-    207.69,
-    218.15
-   ],
-   "JDST": [
-    497767.770506,
-    30.21,
-    28.88,
-    30.06
-   ],
-   "AAOX": [
-    24965518.486348,
-    1.9801,
-    1.5301,
-    1.725
-   ],
-   "NXPI": [
-    4320996.341448,
-    267.435,
-    253.31,
-    265.09
-   ],
-   "BZQ": [
-    1932.408179,
-    22.06,
-    21.435,
-    21.5676
-   ],
-   "NUGT": [
-    458284.299495,
-    126.135,
-    121.5,
-    122.49
-   ],
-   "REW": [
-    47496.602964,
-    13.52,
-    12.6,
-    13.13
-   ],
-   "ECHO": [
-    5170797.922194,
-    100.77,
-    97.455,
-    100
-   ],
-   "MRVL": [
-    23816448.485105,
-    163.89,
-    149.17,
-    156.76
-   ],
-   "GEVX": [
-    251433.648669,
-    12.51,
-    11.0401,
-    11.53
-   ],
-   "RGTU": [
-    100312.203403,
-    3.95,
-    3.26,
-    3.39
-   ],
-   "NVDS": [
-    627948.520738,
-    29.235,
-    26.41,
-    28.13
-   ],
-   "FNG": [
-    67257.443,
-    3.08,
-    2.494,
-    2.61
-   ],
-   "GFSG": [
-    26250.9351,
-    2.74,
-    2.44,
-    2.555
-   ],
-   "SPCH": [
-    15966370.409443,
-    8.21,
-    7.58,
-    7.84
-   ],
-   "HIBS": [
-    234648.863066,
-    22.89,
-    20.7,
-    21.8
-   ],
-   "APPX": [
-    796615.40335,
-    19.25,
-    17.27,
-    18.87
-   ],
-   "RAMZ": [
-    414390.722847,
-    22.5315,
-    20.54,
-    21.27
-   ],
-   "QBTX": [
-    467269.486732,
-    6.92,
-    6.15,
-    6.54
-   ],
-   "CRWG": [
-    17761876.622478,
-    6.0698,
-    4.54,
-    5.37
-   ],
-   "SNDG": [
-    17807923.301607,
-    2.44,
-    1.97,
-    2.16
-   ],
-   "SBIT": [
-    2140751.09821,
-    44.39,
-    42.83,
-    43.5
-   ],
-   "UUUU": [
-    8144536.555711,
-    6.69,
-    6.39,
-    6.59
-   ],
-   "MEXX": [
-    2342.12305,
-    29.3199,
-    28.5322,
-    28.5322
-   ],
-   "CRCL": [
-    8009813.588702,
-    63.8324,
-    60.56,
-    62.2
-   ],
-   "NVDA": [
-    365796552.394448,
-    170,
-    158.39,
-    162.85
-   ],
-   "DOG": [
-    14910246.920402,
-    21.91,
-    21.69,
-    21.77
-   ],
-   "SNDQ": [
-    12588228.230125,
-    28.75,
-    24.1,
-    26.88
-   ],
-   "HIMZ": [
-    250626.368235,
-    10.6,
-    9.6,
-    10.14
-   ],
-   "GOOGL": [
-    30798617.132265,
-    304.9699,
-    293.44,
-    295.77
-   ],
-   "ROBN": [
-    766861.016796,
-    15.105,
-    13.8626,
-    14.37
-   ],
-   "WYFI": [
-    1364224.796025,
-    10.29,
-    8.91,
-    9.43
-   ],
-   "AAPU": [
-    420988.110475,
-    51.04,
-    49.65,
-    49.81
-   ],
-   "SSO": [
-    4561236.029055,
-    68.11,
-    65.925,
-    67.05
-   ],
-   "IONQ": [
-    21965754.3975,
-    30.3,
-    28.25,
-    28.88
-   ],
-   "TQQQ": [
-    81944241.396473,
-    59.97,
-    55.52,
-    57.68
-   ],
-   "ANET": [
-    8614504.870738,
-    212.155,
-    195.26,
-    197.29
-   ],
-   "PSQ": [
-    21519142.213912,
-    27.267,
-    26.61,
-    26.96
-   ],
-   "XNDX": [
-    389642.6267,
-    0.3621,
-    0.293,
-    0.2931
-   ],
-   "RKLB": [
-    13308689.491862,
-    64.46,
-    59.7602,
-    61.53
-   ],
-   "AVGX": [
-    428291.822103,
-    36.935,
-    32.65,
-    34.52
-   ],
-   "GRAB": [
-    60927977.664966,
-    3.28,
-    3.2,
-    3.24
-   ],
-   "METU": [
-    3159324.179235,
-    23.38,
-    22.05,
-    23.23
-   ],
-   "DXD": [
-    3961239.347907,
-    17.42,
-    17.07,
-    17.2
-   ],
-   "XHB": [
-    1489690.730811,
-    102.5,
-    100.89,
-    102.07
-   ],
-   "UNHG": [
-    250875.028794,
-    20.53,
-    19.74,
-    20.45
-   ],
-   "HOOD": [
-    18765206.478678,
-    79.96,
-    76.61,
-    77.86
-   ],
-   "FNGD": [
-    326158.521968,
-    32.16,
-    30.22,
-    31.17
-   ],
-   "WDCX": [
-    1469718.4286,
-    7.04,
-    5.9325,
-    6.31
-   ],
-   "SSPC": [
-    5916002.548716,
-    8.95,
-    8.275,
-    8.66
-   ],
-   "SK": [
-    381280.97199,
-    13.5,
-    12.2338,
-    12.76
-   ],
-   "UVIX": [
-    3147349.723363,
-    38.9,
-    33.62,
-    36.09
-   ],
-   "SNDC": [
-    1210716.985567,
-    2,
-    1.66,
-    1.81
-   ],
-   "CBRG": [
-    21738491.301751,
-    1.02,
-    0.7412,
-    0.8483
-   ],
-   "UWM": [
-    177243.930598,
-    56.4,
-    54.66,
-    55.82
-   ],
-   "NBIL": [
-    32955175.757569,
-    5.7,
-    4.29,
-    4.95
-   ],
-   "AAOZ": [
-    547830.802328,
-    31.83,
-    25.5914,
-    29.1
-   ],
-   "PANW": [
-    5309202.865457,
-    332,
-    314.86,
-    322.24
-   ],
-   "PURR": [
-    11057797.918099,
-    9.07,
-    8.58,
-    8.7
-   ],
-   "SMCI": [
-    45568121.34356,
-    27.3,
-    25.89,
-    26.865
-   ],
-   "BTCL": [
-    121718.53401,
-    13.2952,
-    12.75,
-    13.01
-   ],
-   "DELL": [
-    9623593.717503,
-    375.27,
-    330.4183,
-    344.53
-   ],
-   "XLI": [
-    6766915.865827,
-    170.725,
-    167.5,
-    168.78
-   ],
-   "RMBS": [
-    788812.462769,
-    85,
-    79.8,
-    82.23
-   ],
-   "RAM": [
-    16217171.547733,
-    6.17,
-    5.515,
-    5.91
-   ],
-   "SKUU": [
-    1651436.350804,
-    13.62,
-    12.31,
-    12.85
-   ],
-   "UMAC": [
-    2221043.440419,
-    12.0897,
-    11.07,
-    11.28
-   ],
-   "CBRX": [
-    8667228.636362,
-    3.0687,
-    2.25,
-    2.55
-   ],
-   "XOP": [
-    2221863.287769,
-    184.87,
-    181.87,
-    184.8
-   ],
-   "AXTI": [
-    10664841.88388,
-    44.395,
-    38.9,
-    41.84
-   ],
-   "LABD": [
-    28053131.146356,
-    7.76,
-    7.315,
-    7.42
-   ],
-   "SRS": [
-    15662.47799,
-    39.485,
-    38.98,
-    39.31
-   ],
-   "SMR": [
-    24262666.124754,
-    4.86,
-    4.535,
-    4.66
-   ],
-   "FLY": [
-    3401706.185052,
-    25.95,
-    23.27,
-    25.21
-   ],
-   "DRAL": [
-    95481.829041,
-    5.1334,
-    4.62,
-    4.91
-   ],
-   "ORCU": [
-    2207969.526069,
-    5.29,
-    4.785,
-    5.08
-   ],
-   "INT": [
-    203264.941654,
-    5.05,
-    4.4,
-    4.78
-   ],
-   "NVDQ": [
-    4978763.4992,
-    15.6,
-    13.64,
-    14.83
-   ],
-   "QBTS": [
-    11251564.854335,
-    9.83,
-    9.275,
-    9.56
-   ],
-   "CRWD": [
-    6575059.986317,
-    236.17,
-    219.3545,
-    226.61
-   ],
-   "TSEM": [
-    3336864.019274,
-    157,
-    140.9,
-    146.89
-   ],
-   "COIG": [
-    261661.1737,
-    2.53,
-    2.335,
-    2.43
-   ],
-   "NVDD": [
-    373786.531963,
-    40.665,
-    38,
-    39.61
-   ],
-   "ETHD": [
-    421543.812805,
-    43.5,
-    41.2001,
-    42.08
-   ],
-   "CRCG": [
-    1938279.660965,
-    6.57,
-    5.9196,
-    6.23
-   ],
-   "CRDU": [
-    4705549.702688,
-    3.9099,
-    3.12,
-    3.39
-   ],
-   "EWV": [
-    24847.208315,
-    18.045,
-    17.61,
-    17.7255
-   ],
-   "TSLA": [
-    32392965.443219,
-    404.4,
-    385.8302,
-    390.22
-   ],
-   "QCOM": [
-    10425341.948055,
-    177.53,
-    167.2,
-    172.47
-   ],
-   "UPSX": [
-    851512.0448,
-    5.97,
-    5.445,
-    5.77
-   ],
-   "CPXR": [
-    4039.608283,
-    27.13,
-    26.45,
-    26.4938
-   ],
-   "AVGO": [
-    31654183.92157,
-    358.47,
-    337.67,
-    347.01
-   ],
-   "TSXU": [
-    62755.495868,
-    39.19,
-    35.8,
-    37.54
-   ],
-   "SPCM": [
-    691073.49364,
-    14.36,
-    13.31,
-    13.78
-   ],
-   "CBRZ": [
-    895169.15206,
-    22.75,
-    13.3,
-    18.89
-   ],
-   "ORCX": [
-    1056854.26929,
-    14.75,
-    13.375,
-    14.18
-   ],
-   "COHH": [
-    3585632.27415,
-    3.015,
-    2.36,
-    2.63
-   ],
-   "SDOW": [
-    3133570.64259,
-    24.38,
-    23.65,
-    23.91
-   ],
-   "TMF": [
-    4979979.24326,
-    27.66,
-    27.115,
-    27.41
-   ],
-   "SMST": [
-    1224350.39898,
-    21.55,
-    19.905,
-    20.39
-   ],
-   "AMKR": [
-    2157149.165398,
-    37.09,
-    34.9,
-    36.11
-   ],
-   "QID": [
-    23072298.18937,
-    15.68,
-    14.94,
-    15.33
-   ],
-   "ASST": [
-    6417566.474928,
-    21.9,
-    19.97,
-    21.36
-   ],
-   "YANG": [
-    604152.894531,
-    34.09,
-    33.14,
-    33.18
-   ],
-   "AMPX": [
-    6088919.434544,
-    8.3,
-    7.78,
-    7.93
-   ],
-   "AMDG": [
-    132890.577627,
-    100.22,
-    82.84,
-    87.13
-   ],
-   "RDWU": [
-    394330.566318,
-    2.8,
-    2.4,
-    2.59
-   ],
-   "IREZ": [
-    374629.746509,
-    29.02,
-    24.985,
-    27.26
-   ],
-   "AEHG": [
-    4605884.261387,
-    2.5,
-    2.03,
-    2.16
-   ],
-   "NIO": [
-    62046369.534621,
-    3.02,
-    2.89,
-    2.9
-   ],
-   "QLD": [
-    6727967.471323,
-    81.39,
-    77.38,
-    79.3
-   ],
-   "OKLL": [
-    2105158.401617,
-    3.59,
-    3.05,
-    3.35
-   ],
-   "BITI": [
-    1682551.92387,
-    21.395,
-    21.01,
-    21.16
-   ],
-   "ACMR": [
-    879960.544441,
-    49.08,
-    45.68,
-    47.95
-   ],
-   "QQQU": [
-    16448.296924,
-    57.2,
-    55.29,
-    56.1
-   ],
-   "CSCO": [
-    28656483.311737,
-    100.75,
-    95.2601,
-    95.64
-   ],
-   "FIX": [
-    441603.942433,
-    1148.9295,
-    1085.6125,
-    1112.5
-   ],
-   "ERX": [
-    142279.024352,
-    110.368,
-    107.62,
-    109.98
-   ],
-   "LEU": [
-    669961.373491,
-    104.96,
-    97.67,
-    103.78
-   ],
-   "DRAM": [
-    31061669.198485,
-    43.32,
-    41.05,
-    42.4
-   ],
-   "AXTL": [
-    1514716.189549,
-    0.7858,
-    0.6019,
-    0.7
-   ],
-   "AMAU": [
-    465329.590376,
-    7.731,
-    6.61,
-    7.29
-   ],
-   "NEBX": [
-    13811358.397106,
-    5.83,
-    4.37,
-    5.05
-   ],
-   "MSFU": [
-    1701895.401504,
-    40.43,
-    38.54,
-    40.13
-   ],
-   "USLV": [
-    181451.320077,
-    8.9484,
-    8.51,
-    8.54
-   ],
-   "ADBE": [
-    2438446.110122,
-    243.78,
-    237.94,
-    243.08
-   ],
-   "SKHQ": [
-    18413.2951,
-    15.36,
-    14.295,
-    14.8898
-   ],
-   "COTG": [
-    179622.4828,
-    16.93,
-    16.41,
-    16.8388
-   ],
-   "AXTX": [
-    9162660.277176,
-    8.2,
-    6.23,
-    7.27
-   ],
-   "FAS": [
-    167134.031888,
-    182.015,
-    177.72,
-    181.54
-   ],
-   "NFXS": [
-    8200.6856,
-    24.07,
-    23.76,
-    24.0434
-   ],
-   "BEX": [
-    4384551.939115,
-    16.72,
-    13.3,
-    14.58
-   ],
-   "LUNL": [
-    1973475.735702,
-    2.43,
-    1.915,
-    2.25
-   ],
-   "WEBS": [
-    36743.7678,
-    17.29,
-    16.24,
-    16.88
-   ],
-   "IREG": [
-    4075315.078845,
-    1.31,
-    1.0743,
-    1.18
-   ],
-   "DRN": [
-    1370141.320445,
-    10.4388,
-    10.165,
-    10.31
-   ],
-   "QQQ": [
-    42098628.540416,
-    688.75,
-    671.681,
-    679.89
-   ],
-   "GMEU": [
-    877137.935649,
-    9.905,
-    9.32,
-    9.46
-   ],
-   "MTSI": [
-    1439945.855754,
-    246.5,
-    222.18,
-    232.06
-   ],
-   "INFQ": [
-    3607934.857621,
-    8.74,
-    8.2,
-    8.48
-   ],
-   "OSCR": [
-    4847426.957453,
-    32.4,
-    29.8204,
-    31.05
-   ],
-   "PANG": [
-    63468.182325,
-    25.05,
-    22.72,
-    23.6782
-   ],
-   "TZA": [
-    3655435.359503,
-    48.4,
-    46.14,
-    46.93
-   ],
-   "TDC": [
-    3857103.88741,
-    34.9,
-    34,
-    34.81
-   ],
-   "COIN": [
-    7964634.792299,
-    130.5999,
-    125.38,
-    127.645
-   ],
-   "TSLL": [
-    42430513.510192,
-    11.14,
-    10.14,
-    10.37
-   ],
-   "CEGX": [
-    30272.570138,
-    13.5,
-    12.77,
-    13.18
-   ],
-   "VELO": [
-    1367595.169471,
-    4.4399,
-    4.01,
-    4.15
-   ],
-   "FPSX": [
-    1480102.542023,
-    1.14,
-    0.9347,
-    1.075
-   ],
-   "BITU": [
-    5849683.417785,
-    10.1299,
-    9.7182,
-    9.97
-   ],
-   "PATH": [
-    17941098.177209,
-    13.42,
-    12.94,
-    13.27
-   ],
-   "CONL": [
-    19230423.100389,
-    2.6,
-    2.39,
-    2.47
-   ],
-   "CRWV": [
-    80146267.578821,
-    56.36,
-    49.24,
-    53.13
-   ],
-   "LITE": [
-    3662905.544519,
-    623.9999,
-    569,
-    596.62
-   ],
-   "CRWU": [
-    672444.621848,
-    11.81,
-    8.9077,
-    10.47
-   ],
-   "LRCX": [
-    11032470.770954,
-    233.75,
-    218.9,
-    225.92
-   ],
-   "UPST": [
-    5087034.997825,
-    19.905,
-    18.91,
-    19.56
-   ],
-   "ONDU": [
-    37764.480572,
-    6.18,
-    5.5001,
-    5.82
-   ],
-   "TEMT": [
-    206973.922127,
-    30,
-    24.14,
-    26.43
-   ],
-   "STRL": [
-    809704.259942,
-    310.725,
-    284.51,
-    292.39
-   ],
-   "TSXD": [
-    20123.8396,
-    6.89,
-    6.29,
-    6.62
-   ],
-   "AVAV": [
-    850540.619981,
-    120.9,
-    115.305,
-    117.52
-   ],
-   "BULG": [
-    2952.4096,
-    15.35,
-    14.1,
-    15.2342
-   ],
-   "UUUG": [
-    574928.137368,
-    0.89,
-    0.79,
-    0.8492
-   ],
-   "SNDK": [
-    12262007.053408,
-    939.53,
-    848.4983,
-    885.01
-   ],
-   "MP": [
-    7903693.565939,
-    39.795,
-    37.2,
-    38.76
-   ],
-   "OPEX": [
-    311497.031066,
-    0.867899,
-    0.7301,
-    0.7302
-   ],
-   "MUU": [
-    23895685.091967,
-    17.99,
-    15.91,
-    17.18
-   ],
-   "PLTU": [
-    251206.369565,
-    45.215,
-    41.56,
-    43.18
-   ],
-   "SMTC": [
-    2121696.189261,
-    119.6586,
-    108.45,
-    114.59
-   ],
-   "TMV": [
-    1012822.995577,
-    46.865,
-    45.98,
-    46.45
-   ],
-   "MUG": [
-    70328.673449,
-    9.1,
-    8.2,
-    8.7431
-   ],
-   "BEZ": [
-    4323382.212168,
-    7.18,
-    5.88,
-    6.69
-   ],
-   "BDCX": [
-    323.1571,
-    18.6899,
-    18.4,
-    18.6899
-   ],
-   "PLTG": [
-    14643.415258,
-    15.66,
-    14.5201,
-    14.9844
-   ],
-   "LRN": [
-    630121.833616,
-    76.885,
-    75.16,
-    75.82
-   ],
-   "TTXU": [
-    4117.5908,
-    29.91,
-    28.46,
-    29.13
-   ],
-   "NAIL": [
-    886114.305104,
-    33.4182,
-    32,
-    33.05
-   ],
-   "VST": [
-    3220293.106249,
-    135.42,
-    130.34,
-    133.01
-   ],
-   "ETHT": [
-    1378736.450777,
-    9.96,
-    9.36,
-    9.72
-   ],
-   "OUSL": [
-    101156.4436,
-    11.21,
-    8.29,
-    8.9001
-   ],
-   "AMZU": [
-    877187.231723,
-    38.77,
-    37.02,
-    37.77
-   ],
-   "XLRE": [
-    4561887.411852,
-    44.57,
-    44.165,
-    44.37
-   ],
-   "IREX": [
-    11140880.788422,
-    2.3,
-    1.88,
-    2.07
-   ],
-   "BTCU": [
-    93592.705041,
-    18.1,
-    17.4599,
-    17.845
-   ],
-   "UGE": [
-    39215.634024,
-    22.5,
-    21.94,
-    22.5
-   ],
-   "JOBY": [
-    16041884.601091,
-    5.34,
-    5.05,
-    5.08
-   ],
-   "MXLL": [
-    66021.730505,
-    6.94,
-    5.2965,
-    6.181
-   ],
-   "LUNR": [
-    11532329.078571,
-    13.47,
-    12,
-    13
-   ],
-   "NVDU": [
-    2090155.98275,
-    77.2,
-    66.93,
-    70.95
-   ],
-   "BMNR": [
-    24129790.446543,
-    18.35,
-    17.22,
-    17.58
-   ],
-   "AAOG": [
-    4920873.512474,
-    0.4375,
-    0.3377,
-    0.3806
-   ],
-   "STLL": [
-    402176.3104,
-    3.9199,
-    3.28,
-    3.4957
-   ],
-   "CWEB": [
-    791268.941207,
-    15.795,
-    15.37,
-    15.77
-   ],
-   "SPUU": [
-    29170.118134,
-    217.89,
-    211.371,
-    214.36
-   ],
-   "NTAP": [
-    1675879.62006,
-    186.76,
-    177.08,
-    181.37
-   ],
-   "AMAT": [
-    11950784.149151,
-    381.37,
-    352.23,
-    370.5
-   ],
-   "MNST": [
-    6827583.010821,
-    46.52,
-    45.45,
-    46.46
-   ],
-   "CEG": [
-    2307552.041314,
-    284.97,
-    275.485,
-    280.2
-   ],
-   "OPEN": [
-    30922454.380942,
-    1.27,
-    1.16,
-    1.19
-   ],
-   "NVDX": [
-    11841832.323243,
-    10.93,
-    9.4506,
-    10.01
-   ],
-   "OKLO": [
-    6548472.76936,
-    24.58,
-    22.85,
-    23.92
-   ],
-   "GDXU": [
-    1641971.989322,
-    74.8449,
-    70.53,
-    71.31
-   ],
-   "AMZN": [
-    31148510.624543,
-    270.05,
-    263.91,
-    266.66
-   ],
-   "SPXS": [
-    12070955.932405,
-    26.12,
-    24.9,
-    25.48
-   ],
-   "ERY": [
-    12662482.392502,
-    8.58,
-    8.38,
-    8.39
-   ],
-   "KLAC": [
-    12507104.386076,
-    156.46,
-    146.795,
-    152.32
-   ],
-   "DPST": [
-    136816.452705,
-    123.51,
-    118.865,
-    122.84
-   ],
-   "VELL": [
-    49487.100717,
-    0.3725,
-    0.3149,
-    0.32
-   ],
-   "ASML": [
-    1365713.147256,
-    1506.51,
-    1462.32,
-    1495.16
-   ],
-   "AEHR": [
-    2039097.272021,
-    61.38,
-    55.245,
-    56.98
-   ],
-   "URTY": [
-    287162.099172,
-    65.8,
-    62.67,
-    64.72
-   ],
-   "FAZ": [
-    902558.894252,
-    30.355,
-    29.61,
-    29.66
-   ],
-   "FPS": [
-    10065212.654987,
-    22.79,
-    20.61,
-    22.12
-   ],
-   "APH": [
-    9581537.664522,
-    80.3112,
-    76.05,
-    78.23
-   ],
-   "UXRP": [
-    107928.369318,
-    7.785,
-    7.4,
-    7.6
-   ],
-   "CSCL": [
-    107677.162746,
-    41.86,
-    37.37,
-    37.535
-   ],
-   "CLS": [
-    3615710.948269,
-    260,
-    228.76,
-    240.34
-   ],
-   "COHX": [
-    2430866.146438,
-    12.24,
-    9.5301,
-    10.67
-   ],
-   "EDZ": [
-    186684.219253,
-    18.99,
-    18.29,
-    18.36
-   ],
-   "ONDL": [
-    1922459.25751,
-    2.31,
-    2.0222,
-    2.12
-   ],
-   "BULZ": [
-    1374180.301454,
-    26.23,
-    23.49,
-    24.74
-   ],
-   "TSM": [
-    10745441.157676,
-    408.085,
-    391.5,
-    398.73
-   ],
-   "BABX": [
-    1011393.879782,
-    12.221,
-    11.78,
-    12.12
-   ],
-   "NRGU": [
-    28199.830813,
-    56.98,
-    54.04,
-    56.98
-   ],
-   "FIGR": [
-    3829231.646506,
-    26.2,
-    24.331031,
-    25.22
-   ],
-   "BE": [
-    16033584.119464,
-    205.92,
-    183.89,
-    191.99
-   ],
-   "TLT": [
-    31851862.65393,
-    79.635,
-    79.1109,
-    79.38
-   ],
-   "CIFR": [
-    39489183.194501,
-    7.1,
-    6.3306,
-    6.86
-   ],
-   "GDXJ": [
-    2601498.503959,
-    101.06,
-    98.78,
-    99.02
-   ],
-   "MCHP": [
-    11886434.934577,
-    62.265,
-    58.73,
-    61.68
-   ],
-   "SRTY": [
-    1241218.86738,
-    27.26,
-    26,
-    26.45
-   ],
-   "XLF": [
-    30011153.54342,
-    58.705,
-    58.225,
-    58.68
-   ],
-   "DLLL": [
-    2426919.976699,
-    13.88,
-    10.6,
-    11.63
-   ],
-   "AAL": [
-    55538581.82338,
-    13.56,
-    13.14,
-    13.17
-   ],
-   "MAGX": [
-    12089.492937,
-    56.76,
-    54.57,
-    55.4416
-   ],
-   "KRE": [
-    7557553.451964,
-    72.92,
-    71.98,
-    72.74
-   ],
-   "SNDU": [
-    16829430.150897,
-    6.04,
-    4.8801,
-    5.35
-   ],
-   "EVMU": [
-    2279.999568,
-    18.225,
-    17.79,
-    17.8628
-   ],
-   "BTCZ": [
-    30638435.121468,
-    4.27,
-    4.11,
-    4.18
-   ],
-   "XLK": [
-    10023131.218411,
-    173.65,
-    167.53,
-    170.28
-   ],
-   "STXL": [
-    261301.782242,
-    10.93,
-    9.475,
-    10.18
-   ],
-   "AVGG": [
-    313979.520326,
-    21.375,
-    18.9701,
-    20.0552
-   ],
-   "KTOS": [
-    5006001.968855,
-    34.91,
-    33.3502,
-    33.91
-   ],
-   "TECS": [
-    446314.254719,
-    75.595,
-    68.42,
-    72.48
-   ],
-   "CSEX": [
-    337977.121695,
-    6.9,
-    5.355,
-    5.97
-   ],
-   "ADI": [
-    3120349.883066,
-    410.09,
-    388.87,
-    397.97
-   ],
-   "CWVX": [
-    5768962.699405,
-    5.12,
-    3.83,
-    4.53
-   ],
-   "SKHZ": [
-    1153356.146114,
-    12.42,
-    11.9,
-    12.195
-   ],
-   "CAT": [
-    2293033.567712,
-    611.93,
-    590.2601,
-    600.2
-   ],
-   "SOFI": [
-    38368186.469559,
-    15.75,
-    15.08,
-    15.42
-   ],
-   "GOOL": [
-    280616.8072,
-    9.4,
-    8.71,
-    8.85
-   ],
-   "HODU": [
-    203035.002619,
-    6.3,
-    5.7692,
-    5.94
-   ],
-   "XRPT": [
-    191754.837147,
-    17.17,
-    16.265,
-    16.71
-   ],
-   "ONG": [
-    66026.2591,
-    3.89,
-    3.34,
-    3.575
-   ],
-   "PLUG": [
-    48929707.55824,
-    1.25,
-    1.1,
-    1.11
-   ],
-   "RDTL": [
-    739784.413304,
-    4.22,
-    4.045,
-    4.05
-   ],
-   "BMNU": [
-    6341570.420042,
-    9.03,
-    7.8804,
-    8.24
-   ],
-   "DUG": [
-    205077.179437,
-    14.035,
-    13.7,
-    13.71
-   ],
-   "YINN": [
-    1268038.920375,
-    23.17,
-    22.48,
-    23.15
-   ],
-   "USAR": [
-    19348012.415542,
-    8.36,
-    7.76,
-    8.16
-   ],
-   "SMU": [
-    92346.93654,
-    5.2099,
-    4.55,
-    4.77
-   ],
-   "SMHU": [
-    79368.588635,
-    15.3,
-    12.78,
-    13.929
-   ],
-   "TSLT": [
-    1312894.195849,
-    15.57,
-    14.17,
-    14.48
-   ],
-   "EOSE": [
-    16339195.550766,
-    1.92,
-    1.73,
-    1.91
-   ],
-   "LULU": [
-    2086246.460611,
-    106.3215,
-    104.47,
-    105.65
-   ],
-   "AAOI": [
-    10862083.791729,
-    53.5,
-    47.275,
-    49.89
-   ],
-   "CHAU": [
-    48182.849492,
-    16.62,
-    16.38,
-    16.47
-   ],
-   "NFXL": [
-    924361.876913,
-    11.34,
-    10.71,
-    10.72
-   ],
-   "GUSH": [
-    374277.566172,
-    42.13,
-    40.7201,
-    42.13
-   ],
-   "IBX": [
-    135586.308266,
-    19.4,
-    18.99,
-    19.31
-   ],
-   "SOUX": [
-    195580.461409,
-    2.75,
-    2.4,
-    2.54
-   ],
-   "WULX": [
-    573974.101544,
-    7.9,
-    6.6,
-    7.65
-   ],
-   "LASR": [
-    547630.389627,
-    43.11,
-    40.815,
-    41.25
-   ],
-   "TTT": [
-    36240.004628,
-    82.38,
-    81.65,
-    82.177
-   ],
-   "DOCN": [
-    2625061.076628,
-    91.29,
-    83.5501,
-    86.32
-   ],
-   "POEL": [
-    362024.265387,
-    3.04,
-    2.7448,
-    2.92
-   ],
-   "STXU": [
-    150190.432474,
-    4.18,
-    3.62,
-    3.9
-   ],
-   "SMCL": [
-    1030475.64958,
-    7.49,
-    6.75,
-    7.26
-   ],
-   "INTW": [
-    9965868.688853,
-    6.3099,
-    5.425,
-    5.96
-   ],
-   "NBIS": [
-    48811119.755235,
-    123.97,
-    109,
-    115.88
-   ],
-   "USAX": [
-    327676.42348,
-    2.0599,
-    1.8,
-    1.98
-   ],
-   "CLSK": [
-    17682927.553916,
-    6.77,
-    6.34,
-    6.65
-   ],
-   "PDD": [
-    3736994.831257,
-    79.45,
-    76.89,
-    78.97
-   ],
-   "SNK": [
-    996869.323842,
-    14.71,
-    13.625,
-    14.22
-   ],
-   "SDS": [
-    3377531.844121,
-    56.78,
-    54.99,
-    55.82
-   ],
-   "RBLX": [
-    5341586.32366,
-    50.855,
-    49.5,
-    49.91
-   ],
-   "METG": [
-    13030.3849,
-    15.25,
-    14.56,
-    15.23
-   ],
-   "SLV": [
-    16671500.00359,
-    45.175,
-    43.97,
-    44.13
-   ],
-   "CRCD": [
-    1395917.65209,
-    3.465,
-    3.15,
-    3.3
-   ],
-   "HUT": [
-    4663299.554068,
-    61.16,
-    54.33,
-    57.57
-   ],
-   "QUBT": [
-    8443095.169787,
-    5.81,
-    5.39,
-    5.56
-   ],
-   "DFEN": [
-    202652.91266,
-    51.45,
-    48.74,
-    50.27
-   ],
-   "SPYU": [
-    1610284.757829,
-    31.16,
-    29.23,
-    30.25
-   ],
-   "SNAP": [
-    34974498.184877,
-    5.345,
-    5.16,
-    5.26
-   ],
-   "PYPL": [
-    9518085.959223,
-    59.48,
-    58.5,
-    59.28
-   ],
-   "GME": [
-    9118957.026895,
-    26.47,
-    25.67,
-    25.85
-   ],
-   "UYG": [
-    6411.949626,
-    99.91,
-    98.925,
-    99.91
-   ],
-   "MVV": [
-    2653.767,
-    83.1,
-    80.955,
-    82.2132
-   ],
-   "AMD": [
-    49387598.016954,
-    571.14,
-    520.01,
-    534.06
-   ],
-   "PDDL": [
-    53013.40067,
-    10.6499,
-    10.18,
-    10.6363
-   ],
-   "MSTU": [
-    4891545.173631,
-    19.6414,
-    17.9901,
-    19.15
-   ],
-   "UBER": [
-    11353262.713996,
-    70.505,
-    69.03,
-    69.69
-   ],
-   "SOXL": [
-    207823522.900124,
-    64.6995,
-    52.361,
-    58.32
-   ],
-   "EEV": [
-    12830.657079,
-    12.829,
-    12.512,
-    12.587
-   ],
-   "TBX": [
-    194741.963467,
-    29.71,
-    29.57,
-    29.637
-   ],
-   "SMCZ": [
-    826239.086319,
-    8.41,
-    7.6403,
-    7.84
-   ],
-   "NVTX": [
-    233327.240457,
-    8.68,
-    7.2316,
-    7.76
-   ],
-   "WEBL": [
-    305520.10434,
-    23.1,
-    21.53,
-    22.1
-   ],
-   "KORU": [
-    34574850.667642,
-    7.88,
-    7.12,
-    7.68
-   ],
-   "IWM": [
-    17722264.741289,
-    279.17,
-    274.665,
-    277.54
-   ],
-   "BB": [
-    10229102.966476,
-    9.22,
-    8.6,
-    8.9
-   ],
-   "SH": [
-    7274934.405651,
-    33.1985,
-    32.665,
-    32.92
-   ],
-   "ALAB": [
-    4097390.202917,
-    229.9999,
-    209.49,
-    221.83
-   ],
-   "AVGU": [
-    130484.535446,
-    27.29,
-    24.14,
-    25.58
-   ],
-   "BITX": [
-    9018939.104078,
-    13.0886,
-    12.545,
-    12.88
-   ],
-   "VRT": [
-    5436868.707865,
-    214.49,
-    196,
-    202.07
-   ],
-   "SPY": [
-    38720038.423238,
-    760.12,
-    747.88,
-    754.37
-   ],
-   "BABA": [
-    11710553.108703,
-    94.88,
-    93.12,
-    94.38
-   ],
-   "DIA": [
-    2525984.119571,
-    524.99,
-    519.695,
-    523.15
-   ],
-   "SPCX": [
-    78515464.0855,
-    142.24,
-    136.6401,
-    139.11
-   ],
-   "PLTZ": [
-    1474629.463782,
-    9.16,
-    8.44,
-    8.84
-   ],
-   "RTX": [
-    2887721.254646,
-    200,
-    196.37,
-    198.58
-   ],
-   "ACLS": [
-    242753.025857,
-    107.79,
-    100.84,
-    104.42
-   ],
-   "PLTR": [
-    15233420.15994,
-    172.28,
-    164.75,
-    167.99
-   ],
-   "ASTX": [
-    6255490.994984,
-    2.73,
-    2.23,
-    2.435
-   ],
-   "FNGU": [
-    3299765.211856,
-    25.35,
-    23.53,
-    24.47
-   ],
-   "STM": [
-    9691097.236575,
-    47.39,
-    45.7,
-    46.73
-   ],
-   "SOXX": [
-    47874029.829442,
-    154.37,
-    144.64,
-    149.3
-   ],
-   "VRTL": [
-    247189.805741,
-    15.655,
-    13.12,
-    14
-   ],
-   "INTC": [
-    102574299.58431,
-    61.3422,
-    57,
-    59.66
-   ],
-   "SIMO": [
-    719047.696473,
-    178.835,
-    165.34,
-    169.45
-   ],
-   "IBM": [
-    2669242.489293,
-    247.85,
-    244.83,
-    247.13
-   ],
-   "AMDD": [
-    2367924.28268,
-    23.53,
-    21.71,
-    23.02
-   ],
-   "UVXY": [
-    12268611.340284,
-    18.9813,
-    16.98,
-    17.99
-   ],
-   "LRCU": [
-    97525.634331,
-    24.7,
-    21.8,
-    23.14
-   ],
-   "ROM": [
-    50503.373371,
-    122.15,
-    113.56,
-    117.27
-   ],
-   "MSFT": [
-    26189242.934681,
-    526.42,
-    513.82,
-    523.88
-   ],
-   "SKHX": [
-    3151895.064835,
-    8,
-    7.235,
-    7.54
-   ],
-   "ARM": [
-    5509025.304491,
-    199.3943,
-    180.5,
-    190.53
-   ],
-   "CRWX": [
-    261055.377528,
-    6.59,
-    5,
-    5.89
-   ],
-   "DUST": [
-    552320.394685,
-    42.895,
-    41.24,
-    42.5
-   ],
-   "SVXY": [
-    785359.293819,
-    59.9123,
-    57.61,
-    58.72
-   ],
-   "UMC": [
-    9042038.065989,
-    15.73,
-    15.035,
-    15.4
-   ],
-   "TER": [
-    3079027.389421,
-    263.96,
-    241.01,
-    249.55
-   ],
-   "WDC": [
-    4808308.267139,
-    312,
-    286.54,
-    295.65
-   ],
-   "TSMG": [
-    32152.7646,
-    33.3,
-    30.41,
-    31.699
-   ],
-   "XLE": [
-    18625259.814969,
-    64.965,
-    64.155,
-    64.96
-   ],
-   "CBRS": [
-    36873109.347793,
-    120.44,
-    101.18,
-    108.72
-   ],
-   "NVDG": [
-    1198124.209831,
-    10.93,
-    9.4401,
-    9.98
-   ],
-   "DIG": [
-    27762.236601,
-    70.81,
-    69.24,
-    70.75
-   ],
-   "GLW": [
-    6870370.700889,
-    119.1685,
-    110.5601,
-    114.08
-   ],
-   "MSTP": [
-    42372.270442,
-    13.81,
-    12.8,
-    13.552
-   ],
-   "NBIZ": [
-    1484108.468924,
-    51.33,
-    42.38,
-    47.31
-   ],
-   "CRDO": [
-    6554276.954902,
-    141,
-    126.26,
-    131.51
-   ],
-   "FUTG": [
-    304045.8427,
-    2.83,
-    2.71,
-    2.8173
-   ],
-   "RDW": [
-    10864934.809247,
-    8.05,
-    7.45,
-    7.73
-   ],
-   "HDGE": [
-    44699.90036,
-    14.56,
-    14.41,
-    14.41
-   ],
-   "NVD": [
-    89377106.137727,
-    6.99,
-    6.1,
-    6.65
-   ],
-   "MSTR": [
-    18057659.390083,
-    113.08,
-    108.25,
-    111.62
-   ],
-   "APP": [
-    3434971.395226,
-    413.88,
-    391.4901,
-    409.1
-   ],
-   "LABX": [
-    1613015.4595,
-    5.19,
-    4.29,
-    4.81
-   ],
-   "SOXS": [
-    117396194.203038,
-    54.94,
-    46.34,
-    50.78
-   ],
-   "SPCU": [
-    1605562.312692,
-    10.88,
-    10.05,
-    10.42
-   ],
-   "ARMG": [
-    554557.55078,
-    8.77,
-    7.2,
-    8.0404
-   ],
-   "UDOW": [
-    1674487.307918,
-    67.63,
-    65.63,
-    66.94
-   ],
-   "ETHU": [
-    5799514.696704,
-    15.62,
-    14.67,
-    15.25
-   ],
-   "TTMX": [
-    209782.6912,
-    2.41,
-    2.07,
-    2.24
-   ],
-   "BERZ": [
-    60763.161067,
-    24.5,
-    22.22,
-    23.47
-   ],
-   "META": [
-    15150951.154506,
-    643.91,
-    624.79,
-    641.69
-   ],
-   "CART": [
-    2552778.27138,
-    59.09,
-    58.45,
-    58.87
-   ],
-   "LINT": [
-    123482.261953,
-    31.57,
-    27.85,
-    30.5148
-   ],
-   "TPL": [
-    427827.86371,
-    297.15,
-    284.79,
-    291.91
-   ],
-   "PUR": [
-    133472.654576,
-    14.7,
-    13.1501,
-    13.5804
-   ],
-   "DJT": [
-    8007809.450123,
-    4.98,
-    4.51,
-    4.64
-   ],
-   "AAPD": [
-    7692078.214037,
-    9.645,
-    9.5,
-    9.62
-   ],
-   "TERG": [
-    27106.5651,
-    16.3,
-    13.8,
-    14.7976
-   ],
-   "CRWC": [
-    9437.355552,
-    32.87,
-    28.21,
-    30.0931
-   ],
-   "SOUN": [
-    18949747.871547,
-    3.615,
-    3.4,
-    3.49
-   ],
-   "TSLS": [
-    175130.276965,
-    51.415,
-    49.13,
-    50.95
-   ],
-   "PLU": [
-    63384.5186,
-    2.86,
-    2.58,
-    2.795
-   ],
-   "XYZ": [
-    4456692.841744,
-    85.085,
-    82.14,
-    84.58
-   ],
-   "GOU": [
-    153618.75813,
-    18.9105,
-    17.55,
-    17.85
-   ],
-   "NFLU": [
-    127283.817768,
-    11.9,
-    11.28,
-    11.31
-   ],
-   "BABU": [
-    314152.135574,
-    6.549,
-    6.34,
-    6.4716
-   ],
-   "GRAG": [
-    15844.5476,
-    4.5658,
-    4.44,
-    4.51
-   ],
-   "MPWR": [
-    737422.842437,
-    1450.18,
-    1347.01,
-    1390.54
-   ],
-   "TWM": [
-    545928.284667,
-    24.62,
-    23.86,
-    24.11
-   ],
-   "CRUS": [
-    537259.904766,
-    122.255,
-    119.55,
-    120.19
-   ],
-   "MUD": [
-    3607347.513108,
-    11.85,
-    11.2217,
-    11.47
-   ],
-   "ELIL": [
-    41728.176051,
-    42.05,
-    40.64,
-    41.85
-   ],
-   "AXTQ": [
-    337642.903625,
-    42.57,
-    33.77,
-    37.98
-   ],
-   "EOSU": [
-    527924.938928,
-    1.325,
-    1.1001,
-    1.31
-   ],
-   "MSFD": [
-    1794359.427718,
-    9.91,
-    9.68,
-    9.72
-   ],
-   "CRML": [
-    9209821.067004,
-    5.421,
-    4.8,
-    4.88
-   ],
-   "NOW": [
-    8471823.491874,
-    102.8599,
-    99.7,
-    102.25
-   ],
-   "SITM": [
-    569463.21295,
-    471.38,
-    428.5,
-    444.54
-   ],
-   "GLWG": [
-    494569.184917,
-    7.2,
-    6.2099,
-    6.6053
-   ],
-   "GFS": [
-    2781577.006792,
-    42.96,
-    40.2,
-    41.47
-   ],
-   "AAPB": [
-    16046.961991,
-    50.2098,
-    48.8019,
-    48.8019
-   ],
-   "MXL": [
-    1696840.243323,
-    58.5,
-    51.65,
-    55.78
-   ],
-   "CCUP": [
-    99014.334263,
-    11.5094,
-    10.5,
-    11.0622
-   ],
-   "SNOW": [
-    2936940.888637,
-    301.62,
-    283.41,
-    291
-   ],
-   "BIDG": [
-    53632.021183,
-    4.759,
-    4.56,
-    4.7503
-   ],
-   "UXI": [
-    2700.803829,
-    52.23,
-    51.04,
-    51.1314
-   ],
-   "TSMX": [
-    504666.291494,
-    68.53,
-    63.07,
-    65.54
-   ],
-   "AVXX": [
-    18241.7326,
-    13.84,
-    12.71,
-    13.11
-   ],
-   "MPG": [
-    349214.860966,
-    2.4296,
-    2.18,
-    2.31
-   ],
-   "OKLC": [
-    1188.943639,
-    3.795,
-    3.475,
-    3.7101
-   ],
-   "HUTG": [
-    322262.238156,
-    4.64,
-    3.705,
-    4.1849
-   ],
-   "EPV": [
-    6593.454883,
-    17.94,
-    17.81,
-    17.86
-   ],
-   "RBLU": [
-    90871.3689,
-    5.41,
-    5.13,
-    5.2
-   ],
-   "CATG": [
-    93634.880602,
-    5.485,
-    5.1806,
-    5.36
-   ],
-   "STX": [
-    4352815.328154,
-    547.55,
-    507.09,
-    528.29
-   ],
-   "BOEU": [
-    71077.629856,
-    19.35,
-    18.85,
-    19.2642
-   ],
-   "NVO": [
-    11714401.617554,
-    41.8,
-    40.6395,
-    41.63
-   ],
-   "CRWL": [
-    128949.142139,
-    77.25,
-    67,
-    71.68
-   ],
-   "METQ": [
-    98540.884689,
-    18.06,
-    17.03,
-    17.1
-   ],
-   "GGLS": [
-    44853.42889,
-    67,
-    64.73,
-    66.6086
-   ],
-   "PL": [
-    5738090.246657,
-    14.06,
-    13.285,
-    13.81
-   ],
-   "QCML": [
-    154909.651315,
-    15.89,
-    14.19,
-    15.0957
-   ],
-   "PALD": [
-    54099.197048,
-    11.26,
-    10.77,
-    11.02
-   ],
-   "HIMC": [
-    1402.352,
-    5.8011,
-    5.55,
-    5.8011
-   ],
-   "AVS": [
-    8574320.7864,
-    8.24,
-    7.81,
-    8.04
-   ],
-   "METD": [
-    342531.72884,
-    14.73,
-    14.29,
-    14.32
-   ],
-   "GOLD": [
-    663010.80609,
-    37.0999,
-    36.13,
-    36.22
-   ],
-   "CRMX": [
-    126942.806295,
-    9.1,
-    7.02,
-    7.28
-   ],
-   "NETG": [
-    55645.665714,
-    19.33,
-    16.51,
-    16.977
-   ],
-   "ASTY": [
-    469501.306605,
-    1.43,
-    1.17,
-    1.275
-   ],
-   "TSLR": [
-    870326.79004,
-    19.12,
-    17.61,
-    18.02
-   ],
-   "BRZU": [
-    31887.339335,
-    69.373,
-    67.55,
-    68.82
-   ],
-   "ENTG": [
-    2584882.782014,
-    153.4,
-    141.085,
-    147.41
-   ],
-   "HPE": [
-    10728745.402282,
-    50.29,
-    46.96,
-    48.29
-   ],
-   "CONI": [
-    94104.916603,
-    44.7299,
-    41.48,
-    43.22
-   ],
-   "CIFG": [
-    1613195.862178,
-    0.52,
-    0.4194,
-    0.4931
-   ],
-   "SKDD": [
-    1638655.614223,
-    10.63,
-    9.79,
-    10.28
-   ],
-   "LMT": [
-    914667.328077,
-    605.865,
-    588.74,
-    596.04
-   ],
-   "UBRL": [
-    66743.366847,
-    13.2508,
-    12.755,
-    12.9503
-   ],
-   "XQTM": [
-    109745.3637,
-    6.04,
-    5.32,
-    5.4945
-   ],
-   "ACHR": [
-    19979751.715932,
-    4.35,
-    4.02,
-    4.03
-   ],
-   "UGLD": [
-    169492.741096,
-    17.07,
-    16.8,
-    16.82
-   ],
-   "AALG": [
-    22278.3275,
-    10.12,
-    9.62,
-    9.6549
-   ],
-   "LULG": [
-    176426.4799,
-    4.445,
-    4.32,
-    4.3917
-   ],
-   "TSLG": [
-    62124840.842008,
-    5.57,
-    5.07,
-    5.19
-   ],
-   "JPNU": [
-    1016.4256,
-    20.99,
-    20.29,
-    20.8785
-   ],
-   "DUOL": [
-    1025521.268386,
-    166.65,
-    156.7391,
-    165.31
-   ],
-   "MRAM": [
-    411114.697008,
-    12.91,
-    11.825,
-    12.25
-   ],
-   "LWLG": [
-    4876541.147365,
-    3.39,
-    3.1105,
-    3.21
-   ],
-   "BMNG": [
-    315873.833694,
-    12.01,
-    10.695,
-    11.12
-   ],
-   "XAGI": [
-    1644.8957,
-    14.43,
-    13.76,
-    14.0329
-   ],
-   "AMA": [
-    211587.747722,
-    12.75,
-    10.883,
-    12.06
-   ],
-   "UPV": [
-    240.8077,
-    96.8159,
-    96.76,
-    96.8159
-   ],
-   "SMDD": [
-    15466.313932,
-    8.6999,
-    8.35,
-    8.4848
-   ],
-   "BIS": [
-    2251.90265,
-    10.819,
-    10.58,
-    10.6604
-   ],
-   "AXTU": [
-    229696.817348,
-    10.73,
-    8.3,
-    9.7
-   ],
-   "CRMG": [
-    410957.292248,
-    6.93,
-    6.68,
-    6.81
-   ],
-   "WANT": [
-    14271.580185,
-    43.2299,
-    41.6,
-    42.29
-   ],
-   "FORM": [
-    1301479.444586,
-    91.96,
-    85.07,
-    87.53
-   ],
-   "MSFL": [
-    94789.311223,
-    26.98,
-    25.7562,
-    26.72
-   ],
-   "SLON": [
-    42569.343697,
-    19.05,
-    17.75,
-    18.24
-   ],
-   "RGTZ": [
-    336914.249019,
-    26.49,
-    22.7,
-    25.68
-   ],
-   "ONDG": [
-    723874.136134,
-    0.9775,
-    0.86,
-    0.8969
-   ],
-   "XLEX": [
-    702.4633,
-    29.87,
-    29.295,
-    29.655
-   ],
-   "ORCS": [
-    20896.1339,
-    32.34,
-    31.12,
-    31.5478
-   ],
-   "SEF": [
-    11602.791846,
-    28.97,
-    28.8819,
-    28.8819
-   ],
-   "BAIG": [
-    56362.6766,
-    6.4599,
-    5.111,
-    5.213
-   ],
-   "PLTD": [
-    36306476.846759,
-    5.295,
-    5.075,
-    5.2
-   ],
-   "FUTU": [
-    495301.899035,
-    96.06,
-    93.85,
-    95.75
-   ],
-   "NET": [
-    4172380.503766,
-    325,
-    300.28,
-    305.81
-   ],
-   "CONX": [
-    117784.079717,
-    3.15,
-    2.92,
-    3.014
-   ],
-   "FIG": [
-    6269027.729271,
-    19.675,
-    18.88,
-    19.45
-   ],
-   "BEG": [
-    677525.889759,
-    23,
-    18.26,
-    19.8651
-   ],
-   "ECHX": [
-    20048.3899,
-    9.17,
-    8.8,
-    9.1296
-   ],
-   "IONC": [
-    7870.9645,
-    5.61,
-    5.05,
-    5.27
-   ],
-   "KEYS": [
-    1032852.714375,
-    305.86,
-    291.57,
-    297.68
-   ],
-   "SPCG": [
-    588025.029027,
-    15.475,
-    14.54,
-    14.96
-   ],
-   "PLUL": [
-    132591.925055,
-    2.27,
-    1.7547,
-    1.78
-   ],
-   "CRM": [
-    5049414.363594,
-    220,
-    215.58,
-    217.84
-   ],
-   "JOBX": [
-    194208.86193,
-    5.25,
-    4.73,
-    4.7759
-   ],
-   "BDC": [
-    242008.510392,
-    102.5,
-    99.53,
-    101.88
-   ],
-   "MRVU": [
-    251533.973258,
-    47.29,
-    39.1401,
-    43.46
-   ],
-   "FBL": [
-    563426.418725,
-    24.24,
-    22.91,
-    24.14
-   ],
-   "PILL": [
-    63023.06176,
-    16.58,
-    15.58,
-    16.4
-   ],
-   "QCMU": [
-    80824.738961,
-    19.69,
-    17.6713,
-    18.7155
-   ],
-   "ADBG": [
-    1065962.6194,
-    3.72,
-    3.55,
-    3.69
-   ],
-   "AAPX": [
-    43351.490494,
-    46.07,
-    44.84,
-    44.86
-   ],
-   "JBL": [
-    840043.593652,
-    262,
-    246.36,
-    254.25
-   ],
-   "RVNL": [
-    101742.9468,
-    14.67,
-    13.28,
-    13.3388
-   ],
-   "SETH": [
-    19509.426944,
-    41.415,
-    40.3,
-    40.7606
-   ],
-   "SPCQ": [
-    333873.956406,
-    10.5,
-    9.78,
-    10.24
-   ],
-   "IONL": [
-    2179560.047301,
-    6.19,
-    5.36,
-    5.61
-   ],
-   "TSL": [
-    608137.474208,
-    15.31,
-    14.58,
-    14.77
-   ],
-   "SPCL": [
-    23824.6609,
-    12.68,
-    11.48,
-    12.1546
-   ],
-   "RGTX": [
-    1097060.00592,
-    3.34,
-    2.815,
-    2.92
-   ],
-   "PALU": [
-    101622.536505,
-    40.48,
-    36.97,
-    38.78
-   ],
-   "TYD": [
-    34991.03672,
-    20.63,
-    20.45,
-    20.475
-   ],
-   "ARCX": [
-    69140.3606,
-    6.81,
-    5.8009,
-    5.8009
-   ],
-   "OILU": [
-    27640.398416,
-    51.015,
-    49.4601,
-    51.015
-   ],
-   "BOEG": [
-    20842.0216,
-    7.65,
-    7.5,
-    7.6478
-   ],
-   "BA": [
-    5308819.354984,
-    171.75,
-    169.5603,
-    171.5
-   ],
-   "AKAL": [
-    7557.5435,
-    11,
-    10.32,
-    10.56
-   ],
-   "TSLQ": [
-    6387488.126702,
-    15.02,
-    13.705,
-    14.71
-   ],
-   "COZX": [
-    23391.680493,
-    4.91,
-    4.23,
-    4.89
-   ],
-   "AGIX": [
-    123832.870603,
-    40.3,
-    38.68,
-    39.58
-   ],
-   "FNGO": [
-    2009.259606,
-    130.88,
-    126.23,
-    128.6468
-   ],
-   "XOVR": [
-    1329844.3763,
-    20.195,
-    19.75,
-    20.14
-   ],
-   "VIAV": [
-    5110219.405316,
-    32.391,
-    30,
-    30.72
-   ],
-   "BBAI": [
-    26600455.641451,
-    2.1,
-    1.88,
-    1.91
-   ],
-   "UNX": [
-    10209.052008,
-    33.95,
-    30.1801,
-    33.865
-   ],
-   "SOFA": [
-    52518.029121,
-    9.8,
-    9.07,
-    9.39
-   ],
-   "UCTT": [
-    699286.518523,
-    47.79,
-    44.28,
-    46.35
-   ],
-   "ANEL": [
-    60550.119217,
-    27,
-    23.0699,
-    23.425
-   ],
-   "CIFU": [
-    2284079.08734,
-    1.2699,
-    1.01,
-    1.205
-   ],
-   "BRKU": [
-    75388.143891,
-    30.9899,
-    30.5,
-    30.8
-   ],
-   "TSDD": [
-    7738825.035344,
-    6.2651,
-    5.72,
-    6.14
-   ],
-   "ONTO": [
-    807593.204294,
-    210.48,
-    194.72,
-    203.62
-   ],
-   "BTDL": [
-    134158.4,
-    3.51,
-    2.59,
-    2.8673
-   ],
-   "SHOP": [
-    4364587.974581,
-    150.71,
-    144.57,
-    147.09
-   ],
-   "NBIC": [
-    116774.936076,
-    4.35,
-    3.38,
-    3.89
-   ],
-   "TARK": [
-    6256.95139,
-    38.02,
-    35.595,
-    36.697
-   ],
-   "CLSX": [
-    581443.243216,
-    2.7561,
-    2.43,
-    2.68
-   ],
-   "GLXY": [
-    6957060.539111,
-    14.9991,
-    14.105,
-    14.38
-   ],
-   "CDNS": [
-    1547475.14649,
-    335,
-    319.855,
-    323.01
-   ],
-   "SKRE": [
-    121648.6234,
-    6.585,
-    6.469,
-    6.475
-   ],
-   "GLXU": [
-    301894.5426,
-    1.65,
-    1.47,
-    1.53
-   ],
-   "CIEN": [
-    2153510.009656,
-    295,
-    271.24,
-    280.54
-   ],
-   "SUIL": [
-    57809.756254,
-    6.1199,
-    5.726,
-    5.837
-   ],
-   "OILD": [
-    32698.47427,
-    26.595,
-    25.72,
-    25.72
-   ],
-   "MSI": [
-    662995.36777,
-    534.95,
-    527.76,
-    531.2
-   ],
-   "QNTU": [
-    101641.903065,
-    3.43,
-    2.9599,
-    3.11
-   ],
-   "XPEG": [
-    60063.708508,
-    2.29,
-    2.2,
-    2.2768
-   ],
-   "GOOX": [
-    101034.500975,
-    53.14,
-    49.31,
-    50.09
-   ],
-   "HOOG": [
-    427170.54293,
-    15.11,
-    13.845,
-    14.36
-   ],
-   "TSMZ": [
-    290504.0488,
-    8.12,
-    7.8,
-    7.99
-   ],
-   "AXTC": [
-    29581.057654,
-    4.82,
-    3.79,
-    4.3827
-   ],
-   "PTIR": [
-    1206643.709569,
-    16.91,
-    15.495,
-    16.12
-   ],
-   "OKTG": [
-    16618.3089,
-    41.68,
-    36.6,
-    39.9651
-   ],
-   "PENG": [
-    1403447.692001,
-    49.84,
-    45.51,
-    47.36
-   ],
-   "MRAL": [
-    231165.754164,
-    12.605,
-    10.9005,
-    12.03
-   ],
-   "QBTZ": [
-    103878.531164,
-    35.6,
-    32.76,
-    34.04
-   ],
-   "SZK": [
-    4472.111,
-    17.191,
-    17.01,
-    17.012
-   ],
-   "CSCS": [
-    20063.1037,
-    15.54,
-    14.81,
-    15.53
-   ],
-   "APLZ": [
-    38267.79579,
-    38.91,
-    32.91,
-    35.2
-   ],
-   "STLU": [
-    7954.5263,
-    9.82,
-    9.365,
-    9.545
-   ],
-   "AVGC": [
-    2239.7997,
-    20.4199,
-    18.515,
-    18.977
-   ],
-   "IREC": [
-    15172.014797,
-    3.28,
-    2.87,
-    3.0767
-   ],
-   "QQQD": [
-    102290.364011,
-    12.45,
-    12.26,
-    12.36
-   ],
-   "RAML": [
-    12497.422801,
-    6.325,
-    5.75,
-    6.1448
-   ],
-   "SKF": [
-    28076.590968,
-    22.05,
-    21.75,
-    21.75
-   ],
-   "KLAG": [
-    19414.47175,
-    15.93,
-    14.21,
-    15.23
-   ],
-   "SMN": [
-    626.5336,
-    19.04,
-    18.64,
-    19.0182
-   ],
-   "TXXD": [
-    10496.6385,
-    21.51,
-    20.2,
-    20.84
-   ],
-   "COHQ": [
-    45312.079283,
-    33.45,
-    27.55,
-    30.96
-   ],
-   "KTUP": [
-    294452.0227,
-    2.49,
-    2.285,
-    2.37
-   ],
-   "EURL": [
-    2695.962929,
-    44.34,
-    44.05,
-    44.34
-   ],
-   "BEC": [
-    108297.421929,
-    8.27,
-    6.685,
-    7.22
-   ],
-   "AMZZ": [
-    37671.640777,
-    36.14,
-    34.8,
-    35.471
-   ],
-   "SMTG": [
-    74032.380131,
-    4.11,
-    3.5,
-    3.81
-   ],
-   "LEUX": [
-    84954.82586,
-    3.49,
-    3.09,
-    3.46
-   ],
-   "UMAL": [
-    75057.5759,
-    2.25,
-    1.935,
-    2
-   ],
-   "SPOG": [
-    45410.395096,
-    10.08,
-    9.5,
-    9.9403
-   ],
-   "URAA": [
-    59615.895969,
-    12.885,
-    12.25,
-    12.7
-   ],
-   "RGTC": [
-    730.271946,
-    8.13,
-    7.3032,
-    7.3032
-   ],
-   "ASMU": [
-    43284.630406,
-    21.26,
-    20.2,
-    21.0989
-   ],
-   "STXX": [
-    74608.254822,
-    14.05,
-    12.1301,
-    13.18
-   ],
-   "GOGL": [
-    17658.909705,
-    17.85,
-    16.55,
-    16.85
-   ],
-   "INFH": [
-    85176.63997,
-    2.87,
-    2.55,
-    2.745
-   ],
-   "XPP": [
-    394.4037,
-    18.2749,
-    18.04,
-    18.2749
-   ],
-   "QUBX": [
-    31605.801627,
-    11.47,
-    10.18,
-    10.7915
-   ],
-   "EDC": [
-    39387.212164,
-    55.815,
-    53.42,
-    55.5
-   ],
-   "XYZG": [
-    4667.514,
-    18.09,
-    17.07,
-    17.9002
-   ],
-   "STMX": [
-    2726.9321,
-    10.88,
-    10.25,
-    10.6073
-   ],
-   "BIB": [
-    5343.673095,
-    116.6,
-    114.3,
-    116.1255
-   ],
-   "TXXS": [
-    4871.6886,
-    21.57,
-    20.18,
-    20.5531
-   ],
-   "TTDU": [
-    35009.4116,
-    16.3459,
-    15.24,
-    15.51
-   ],
-   "PUL": [
-    4330.5427,
-    38.07,
-    33.5,
-    36.5529
-   ],
-   "PATX": [
-    2757.515,
-    9.67,
-    9.23,
-    9.6
-   ],
-   "SNOU": [
-    26504.193244,
-    48.98,
-    44.5,
-    46.56
-   ],
-   "GEVG": [
-    23005.125476,
-    15.35,
-    13.955,
-    14.48
-   ],
-   "ETU": [
-    87568.389945,
-    4.11,
-    3.87,
-    4.04
-   ],
-   "NVC": [
-    14148.680726,
-    16.298,
-    14.94,
-    15.64
-   ],
-   "HIBL": [
-    70712.314122,
-    73.1999,
-    66,
-    69.98
-   ],
-   "CXRN": [
-    551.1242,
-    15.16,
-    15,
-    15
-   ],
-   "AMKL": [
-    283076.4538,
-    2.8888,
-    2.58,
-    2.745
-   ],
-   "MRVX": [
-    35860.0297,
-    10,
-    8.37,
-    9.3499
-   ],
-   "ACMM": [
-    677.988695,
-    3.9005,
-    3.82,
-    3.8584
-   ],
-   "TBXU": [
-    1750.2837,
-    48.17,
-    47.8041,
-    47.8041
-   ],
-   "NTAL": [
-    5475.6452,
-    28,
-    26.431,
-    26.7355
-   ],
-   "NIOG": [
-    69848.406187,
-    4.08,
-    3.8,
-    3.8036
-   ],
-   "TEMC": [
-    1366.4409,
-    24.5,
-    22.48,
-    24.3023
-   ],
-   "SITX": [
-    19730.6678,
-    8.88,
-    7.57,
-    8.2
-   ],
-   "AMDC": [
-    47332.8909,
-    20.9,
-    17.71,
-    18.79
-   ],
-   "XBIX": [
-    8966.3079,
-    31.59,
-    30.76,
-    31.5019
-   ],
-   "LITU": [
-    89992.0233,
-    6.67,
-    5.69,
-    6.27
-   ],
-   "LITC": [
-    5866.4172,
-    9.69,
-    8.29,
-    9.015
-   ],
-   "ASTG": [
-    76408.4362,
-    1.74,
-    1.56,
-    1.695
-   ],
-   "AIQU": [
-    27197.0336,
-    10.94,
-    9.9022,
-    10.392
-   ],
-   "RKX": [
-    3404.4863,
-    7.49,
-    7.145,
-    7.4015
-   ],
-   "SKYU": [
-    1900.2621,
-    44.52,
-    43.05,
-    43.7602
-   ],
-   "XLYX": [
-    398.042,
-    24.85,
-    24.525,
-    24.5534
-   ],
-   "ASSX": [
-    386155.7968,
-    12.5905,
-    10.4407,
-    12.17
-   ],
-   "UCTX": [
-    8073.8857,
-    2.2996,
-    2.05,
-    2.1872
-   ],
-   "LNOK": [
-    26392.7517,
-    9.4,
-    8.8291,
-    9.11
-   ],
-   "MLP": [
-    8277.5361,
-    14.965,
-    14.7,
-    14.7
-   ],
-   "MNGU": [
-    1857.8023,
-    19.75,
-    18.325,
-    19.0967
-   ],
-   "REK": [
-    6380.938368,
-    15.61,
-    15.5,
-    15.56
-   ],
-   "UBOT": [
-    12023.30683,
-    16.83,
-    16.38,
-    16.68
-   ],
-   "WTID": [
-    34181.6839,
-    2.43,
-    2.34,
-    2.35
-   ],
-   "CIEX": [
-    37318.7805,
-    6.09,
-    5.35,
-    5.71
-   ],
-   "COHC": [
-    543.502443,
-    7.35,
-    6.7197,
-    6.7197
-   ],
-   "XLPU": [
-    520.3772,
-    33.1475,
-    32.68,
-    33.1475
-   ],
-   "NRGD": [
-    5304.797939,
-    12,
-    11.6446,
-    11.6446
-   ],
-   "LITG": [
-    31049.551,
-    5.75,
-    5.07,
-    5.5653
-   ],
-   "WDCC": [
-    23017.9984,
-    5.18,
-    4.57,
-    4.7806
-   ],
-   "ONTX": [
-    9829.3598,
-    7.38,
-    6.34,
-    6.8852
-   ],
-   "FIXX": [
-    3636.4128,
-    5.29,
-    4.97,
-    5.087
-   ],
-   "ASMZ": [
-    1117,
-    13.94,
-    13.8589,
-    13.8589
-   ],
-   "OCNL": [
-    3988.3595,
-    9.69,
-    8.53,
-    8.9731
-   ],
-   "PYPG": [
-    9484.85642,
-    8.61,
-    8.4,
-    8.5552
-   ],
-   "WYFL": [
-    98298.983824,
-    0.869748,
-    0.7098,
-    0.7802
-   ],
-   "MQQQ": [
-    30600.045989,
-    204.225,
-    196.83,
-    200.4612
-   ],
-   "SOFC": [
-    3616,
-    15.35,
-    14.3099,
-    14.7484
-   ],
-   "MSFX": [
-    16699.111321,
-    26.62,
-    26,
-    26.44
-   ],
-   "QCMD": [
-    8172.9919,
-    16.68,
-    15.95,
-    16.2971
-   ],
-   "PST": [
-    6669.93407,
-    24.92,
-    24.795,
-    24.8993
-   ],
-   "AVAZ": [
-    33323.9037,
-    10.239,
-    9.6,
-    9.865
-   ],
-   "EUVX": [
-    8060.17053,
-    8.54,
-    7.67,
-    8.1166
-   ],
-   "AMZG": [
-    17167.921,
-    16.23,
-    15.75,
-    16.04
-   ],
-   "BBUL": [
-    1199.043487,
-    12.4,
-    12.03,
-    12.3345
-   ],
-   "MSIX": [
-    704,
-    43.51,
-    43.4799,
-    43.4799
-   ],
-   "XLCU": [
-    296,
-    22.55,
-    22.4387,
-    22.4387
-   ],
-   "XLPD": [
-    8173.737008,
-    35.65,
-    34.6925,
-    34.6925
-   ],
-   "MCHU": [
-    3030.6312,
-    8.4,
-    7.63,
-    8.38
-   ],
-   "PENU": [
-    42348.792407,
-    12.17,
-    10.63,
-    11.546
-   ],
-   "FIGG": [
-    44663.675185,
-    12.055,
-    11.32,
-    11.92
-   ],
-   "FNGG": [
-    1952.999125,
-    226.945,
-    219.185,
-    223.7932
-   ],
-   "TEXU": [
-    7183.1924,
-    41.6712,
-    40.23,
-    41.6712
-   ],
-   "TXXH": [
-    6127.4713,
-    43.3459,
-    41.41,
-    41.7429
-   ],
-   "TTXD": [
-    12952.7816,
-    14.34,
-    14.01,
-    14.09
-   ],
-   "FLEL": [
-    1482.3798,
-    4.89,
-    4.5598,
-    4.729
-   ],
-   "CEFD": [
-    1435.928,
-    16.8,
-    16.64,
-    16.7235
-   ],
-   "TSMU": [
-    32244.970617,
-    57.575,
-    54.45,
-    56.33
-   ],
-   "JETD": [
-    154766.3256,
-    2.95,
-    2.87,
-    2.91
-   ],
-   "ONX": [
-    24999.3179,
-    5.94,
-    5.65,
-    5.76
-   ],
-   "ORAC": [
-    2516.083707,
-    15.71,
-    14.81,
-    15.2249
-   ],
-   "CRDX": [
-    7158.253,
-    6.1025,
-    5.8687,
-    5.8997
-   ],
-   "VIAG": [
-    11042.78,
-    5.6601,
-    5.24,
-    5.4392
-   ],
-   "SHPU": [
-    63205.319,
-    16.23,
-    15.29,
-    15.5299
-   ],
-   "CRD": [
-    13672.477564,
-    5.25,
-    4.57,
-    4.9557
-   ],
-   "LMTL": [
-    7616.145588,
-    38.82,
-    37.9,
-    38.56
-   ],
-   "MCHG": [
-    30391.6201,
-    4.6801,
-    4.31,
-    4.65
-   ],
-   "RMBX": [
-    13416.3777,
-    7.4399,
-    6.98,
-    7.4357
-   ],
-   "MIC": [
-    2689.187942,
-    7.73,
-    7.11,
-    7.5823
-   ],
-   "BRZL": [
-    38291.630135,
-    14.5,
-    14.245,
-    14.3748
-   ],
-   "LASC": [
-    1202.529786,
-    6.22,
-    5.9801,
-    6.1667
-   ],
-   "APMI": [
-    1181.5676,
-    7.94,
-    7.47,
-    7.9084
-   ],
-   "ALA": [
-    10712.335866,
-    4.77,
-    4.34,
-    4.675
-   ],
-   "MTSG": [
-    6785.4949,
-    3.54,
-    3.36,
-    3.46
-   ],
-   "LRCC": [
-    8354.551,
-    8.23,
-    7.81,
-    8.1944
-   ],
-   "MRAX": [
-    382.3966,
-    11.5207,
-    10.88,
-    11.5207
-   ],
-   "AIBU": [
-    3580.229891,
-    55.34,
-    53.77,
-    55.2
-   ],
-   "DUSL": [
-    4229.004177,
-    74.18,
-    72.7221,
-    74.18
-   ],
-   "RXL": [
-    5513.26049,
-    72.85,
-    72.09,
-    72.7752
-   ],
-   "XLVX": [
-    3129.7084,
-    39.9501,
-    39.47,
-    39.9071
-   ],
-   "UCC": [
-    1530.386341,
-    48.55,
-    48.0601,
-    48.2242
-   ],
-   "QQXL": [
-    729.622851,
-    46.64,
-    46.39,
-    46.4109
-   ],
-   "GEVC": [
-    697,
-    11.9897,
-    11.74,
-    11.9897
-   ],
-   "CIFC": [
-    15910,
-    0.9512,
-    0.84,
-    0.9398
-   ],
-   "CHNU": [
-    4174.205069,
-    19.06,
-    18.3701,
-    18.8222
-   ],
-   "ENTL": [
-    5141.438076,
-    6.8832,
-    6.425,
-    6.8832
-   ],
-   "MSTC": [
-    1280.729584,
-    31.7019,
-    30.44,
-    31.3717
-   ],
-   "SNAG": [
-    2885.093,
-    4.68,
-    4.5841,
-    4.5841
-   ],
-   "OSCX": [
-    3293.6717,
-    31.9211,
-    30,
-    31.9211
-   ],
-   "XSEM": [
-    1546.1058,
-    12.5627,
-    12.065,
-    12.5627
-   ],
-   "FOMG": [
-    10705.5157,
-    2.6231,
-    2.495,
-    2.6231
-   ],
-   "WXET": [
-    4168.311837,
-    16.26,
-    15.89,
-    15.9608
-   ],
-   "ETNG": [
-    1416.1092,
-    8.7002,
-    8.5,
-    8.7002
-   ],
-   "SPYQ": [
-    710.971,
-    185.9684,
-    183.47,
-    185.9684
-   ],
-   "UPAL": [
-    3912.0925,
-    13.38,
-    13.0115,
-    13.0115
-   ],
-   "NXPG": [
-    3289.7588,
-    9.33,
-    8.52,
-    9.3083
-   ],
-   "QQUP": [
-    2000.503615,
-    56.53,
-    55.98,
-    56.2664
-   ],
-   "XOMX": [
-    2876.008595,
-    51.205,
-    50.6,
-    51.1498
-   ],
-   "HOOC": [
-    994.2857,
-    9.3195,
-    9.2286,
-    9.2286
-   ],
-   "CARD": [
-    1949.6401,
-    2.51,
-    2.48,
-    2.5
-   ],
-   "JBLG": [
-    2651.1924,
-    7.1781,
-    6.935,
-    7.1781
-   ],
-   "UMCU": [
-    505,
-    14.3867,
-    13.9301,
-    14.3867
-   ],
-   "DSPC": [
-    4284.1324,
-    14.21,
-    13.91,
-    14.0221
-   ],
-   "XLKX": [
-    292.7662,
-    16.8265,
-    16.53,
-    16.8265
-   ],
-   "GMEC": [
-    118.5088,
-    31.2,
-    30.717,
-    30.717
-   ],
-   "SDD": [
-    1214.9492,
-    9.005,
-    8.92,
-    8.94
-   ],
-   "ASTT": [
-    1482.6167,
-    4.15,
-    3.74,
-    4.007
-   ],
-   "SMHD": [
-    3056.9499,
-    54.4314,
-    51.1025,
-    51.1025
-   ],
-   "KATT": [
-    902.3481,
-    10.59,
-    10.4501,
-    10.4825
-   ],
-   "MZZ": [
-    2573.5628,
-    6.41,
-    6.3207,
-    6.3207
-   ],
-   "XLPX": [
-    1146.8989,
-    30.8066,
-    30.46,
-    30.8066
-   ],
-   "HOOX": [
-    18057.511605,
-    16.4,
-    15.57,
-    16.0807
-   ],
-   "BRKL": [
-    142.048678,
-    32.5587,
-    32.47,
-    32.5587
-   ],
-   "RDDC": [
-    3572.423665,
-    4.1101,
-    4.0312,
-    4.0312
-   ],
-   "SIMX": [
-    36334.3888,
-    4.4784,
-    4.27,
-    4.47
-   ],
-   "ADIU": [
-    8586.7978,
-    11.3138,
-    10.85,
-    11.3138
-   ],
-   "DUOG": [
-    5818.125547,
-    64.295,
-    58.03,
-    63.4534
-   ],
-   "LWLX": [
-    13716,
-    3.53,
-    3.28,
-    3.41
-   ],
-   "ISUL": [
-    9916.63008,
-    19.27,
-    18.905,
-    18.9087
-   ],
-   "AIBD": [
-    8083.167576,
-    54,
-    52.47,
-    52.5022
-   ],
-   "SIJ": [
-    7773.53277,
-    18.79,
-    18.51,
-    18.5619
-   ],
-   "SDP": [
-    13756.1814,
-    22.83,
-    22.555,
-    22.57
-   ],
-   "QBER": [
-    6330.7302,
-    24.1699,
-    23.8,
-    23.9402
-   ],
-   "VRC": [
-    5800.9127,
-    8.48,
-    8.041,
-    8.4602
-   ],
-   "FLYD": [
-    834.667969,
-    41.46,
-    41.0793,
-    41.0793
-   ],
-   "APHU": [
-    1698.1307,
-    21.4257,
-    20.625,
-    21.4257
-   ],
-   "EFO": [
-    2013.72662,
-    70.9743,
-    70.39,
-    70.9743
-   ],
-   "TERC": [
-    1660.295705,
-    8.1065,
-    7.66,
-    8.1065
-   ],
-   "CDNG": [
-    465.9605,
-    9.15,
-    9.0775,
-    9.0775
-   ],
-   "NVTC": [
-    774,
-    5.8786,
-    5.66,
-    5.8786
-   ],
-   "APPC": [
-    6991.2013,
-    15.65,
-    15.13,
-    15.47
-   ],
-   "FXP": [
-    3158.8185,
-    22.8299,
-    22.54,
-    22.6533
-   ],
-   "SMRX": [
-    1618.6973,
-    4.7188,
-    4.65,
-    4.7188
-   ],
-   "UBR": [
-    283.0852,
-    22.6892,
-    22.665,
-    22.6892
-   ],
-   "XLFX": [
-    592.597,
-    30.8839,
-    30.7799,
-    30.8839
-   ],
-   "APHG": [
-    618,
-    12.548,
-    12.01,
-    12.548
-   ],
-   "WTIU": [
-    9676.3107,
-    23.7288,
-    23.02,
-    23.7288
-   ],
-   "JETU": [
-    9633.37688,
-    24.74,
-    24.31,
-    24.6521
-   ],
-   "AMKX": [
-    400.053554,
-    4.5379,
-    4.31,
-    4.5379
-   ],
-   "AAPE": [
-    3807.663384,
-    18.43,
-    18.2282,
-    18.2282
-   ],
-   "UPLT": [
-    625.3028,
-    16.57,
-    16.5343,
-    16.5343
-   ],
-   "EO": [
-    30389.5054,
-    1.3552,
-    1.17,
-    1.3552
-   ],
-   "OSSL": [
-    5881.0386,
-    0.763,
-    0.705429,
-    0.749
-   ],
-   "CIR": [
-    662.982098,
-    15.5519,
-    15.19,
-    15.5519
-   ],
-   "MYY": [
-    1781.519497,
-    15.8,
-    15.7314,
-    15.7314
-   ],
-   "BEGS": [
-    1246.356,
-    12.6801,
-    12.669,
-    12.6801
-   ],
-   "KRWX": [
-    357.207,
-    8.4059,
-    8.135,
-    8.4059
-   ],
-   "AMAA": [
-    4408.2003,
-    31.3205,
-    30.98,
-    31.3205
-   ],
-   "YXI": [
-    887.4039,
-    23.205,
-    23.1194,
-    23.1194
-   ],
-   "TELG": [
-    2984.0154,
-    13.5008,
-    13.03,
-    13.5008
-   ],
-   "XOVL": [
-    570.5841,
-    17.6261,
-    17.42,
-    17.6261
-   ],
-   "NOWX": [
-    2372.3944,
-    16.32,
-    15.85,
-    16.1722
-   ],
-   "UST": [
-    4356.48791,
-    38.82,
-    38.755,
-    38.7933
-   ],
-   "WLDU": [
-    1861.5666,
-    16.2609,
-    16.14,
-    16.2609
-   ],
-   "ARMA": [
-    1219.914,
-    5.5991,
-    5.44,
-    5.5991
-   ],
-   "UMDD": [
-    1645.120964,
-    31.22,
-    30.85,
-    31.22
-   ],
-   "CARX": [
-    138.0283,
-    36.301,
-    36.2899,
-    36.2899
-   ],
-   "MHX": [
-    1051.739538,
-    5.8946,
-    5.64,
-    5.8946
-   ],
-   "EQQQ": [
-    1534.347997,
-    37.36,
-    36.99,
-    37.2461
-   ],
-   "FLYU": [
-    969.045,
-    41.3,
-    41.1585,
-    41.1585
-   ],
-   "TPLX": [
-    333.0621,
-    13.7,
-    13.52,
-    13.5698
-   ],
-   "XTAI": [
-    367.9698,
-    17.7416,
-    17.47,
-    17.7416
-   ],
-   "XLUX": [
-    1634.0621,
-    24.444,
-    24.38,
-    24.444
-   ],
-   "SCC": [
-    1080.931603,
-    13.5881,
-    13.5541,
-    13.5881
-   ],
-   "QUA": [
-    497.7759,
-    3.6871,
-    3.59,
-    3.6871
-   ],
-   "TESC": [
-    916,
-    23.1,
-    23.0763,
-    23.0763
-   ],
-   "MPWC": [
-    400.046795,
-    22.2947,
-    22.14,
-    22.2947
-   ],
-   "QQDN": [
-    779.2467,
-    22.32,
-    22.279,
-    22.2921
-   ],
-   "CAMC": [
-    112.1939,
-    6.8957,
-    6.64,
-    6.8957
-   ],
-   "MNGB": [
-    111,
-    40.1219,
-    40.1,
-    40.1219
-   ],
-   "UN": [
-    291.864,
-    22.63,
-    22.5778,
-    22.5778
-   ],
-   "USLX": [
-    186.5735,
-    23.6311,
-    23.61,
-    23.6311
-   ],
-   "SBB": [
-    1187.7606,
-    23.3899,
-    23.3463,
-    23.3463
-   ],
-   "URE": [
-    1766.325244,
-    68.5895,
-    68.491,
-    68.5895
-   ],
-   "EFU": [
-    845.6464,
-    7.245,
-    7.23,
-    7.23
-   ],
-   "BNKD": [
-    72.1019,
-    33.0712,
-    33.0712,
-    33.0712
-   ],
-   "AIQD": [
-    160.2593,
-    62.0293,
-    62.0293,
-    62.0293
-   ],
-   "BABC": [
-    11.02,
-    16.4493,
-    16.4493,
-    16.4493
-   ],
-   "CARU": [
-    37.8751,
-    18.8882,
-    18.8882,
-    18.8882
-   ],
-   "ACHX": [
-    177.035163,
-    13.8355,
-    13.8355,
-    13.8355
-   ],
-   "ACLZ": [
-    46,
-    6.8795,
-    6.8795,
-    6.8795
-   ],
-   "MNGZ": [
-    12.7431,
-    15.601,
-    15.601,
-    15.601
-   ],
-   "UJB": [
-    143.6975,
-    74.2288,
-    74.2288,
-    74.2288
-   ],
-   "VYLD": [
-    38.81153,
-    30.8069,
-    30.8069,
-    30.8069
-   ],
-   "UCOP": [
-    100.77,
-    34.1186,
-    34.1186,
-    34.1186
-   ],
-   "MLPR": [
-    43.1848,
-    66.6771,
-    66.6771,
-    66.6771
-   ],
-   "EMXX": [
-    11.04,
-    20.0757,
-    20.0757,
-    20.0757
-   ],
-   "UPSC": [
-    7.005,
-    7.4597,
-    7.4597,
-    7.4597
-   ],
-   "USX": [
-    14.1945,
-    23.5298,
-    23.5298,
-    23.5298
-   ],
-   "LQDU": [
-    7,
-    22.4597,
-    22.4597,
-    22.4597
-   ],
-   "XCOM": [
-    12,
-    23.77,
-    23.77,
-    23.77
-   ],
-   "XW": [
-    12.0782,
-    21.291,
-    21.291,
-    21.291
-   ],
-   "COIX": [
-    34.9532,
-    15.5566,
-    15.5566,
-    15.5566
-   ],
-   "UUUC": [
-    72.6563,
-    4.8291,
-    4.8291,
-    4.8291
-   ],
-   "BRZD": [
-    86,
-    40.7818,
-    40.7818,
-    40.7818
-   ],
-   "KEYX": [
-    15.0481,
-    15.4137,
-    15.4137,
-    15.4137
-   ],
-   "ONDC": [
-    13.0565,
-    7.289,
-    7.289,
-    7.289
-   ],
-   "MSFC": [
-    103.5466,
-    50.5552,
-    50.5552,
-    50.5552
-   ],
-   "TPEI": [
-    79.0239,
-    49.072,
-    49.072,
-    49.072
-   ],
-   "USSX": [
-    13.834,
-    22.809,
-    22.809,
-    22.809
-   ],
-   "TAWN": [
-    143.1287,
-    16.5276,
-    16.5276,
-    16.5276
-   ],
-   "JOBC": [
-    16.5513,
-    8.5292,
-    8.5292,
-    8.5292
-   ],
-   "UMCX": [
-    93.2154,
-    6.8068,
-    6.8068,
-    6.8068
-   ],
-   "TAJX": [
-    10.0448,
-    26.8506,
-    26.8506,
-    26.8506
-   ],
-   "LRNX": [
-    10.0416,
-    18.2296,
-    18.2296,
-    18.2296
-   ],
-   "JPND": [
-    47,
-    52.1471,
-    52.1471,
-    52.1471
-   ],
-   "XKRE": [
-    8.1539,
-    26.1435,
-    26.1435,
-    26.1435
-   ],
-   "RMBC": [
-    22.9714,
-    7.796,
-    7.796,
-    7.796
-   ],
-   "SMCC": [
-    200.332723,
-    15.4143,
-    15.4143,
-    15.4143
-   ],
-   "BRZX": [
-    10.115673,
-    17.7952,
-    17.7952,
-    17.7952
-   ],
-   "PLTL": [
-    16.5988,
-    50.503,
-    50.503,
-    50.503
-   ],
-   "XEUR": [
-    6,
-    24.1769,
-    24.1769,
-    24.1769
-   ],
-   "CCPX": [
-    8.051,
-    20.1502,
-    20.1502,
-    20.1502
-   ],
-   "KEYG": [
-    7,
-    8.7795,
-    8.7795,
-    8.7795
-   ],
-   "MNSX": [
-    11,
-    22.8075,
-    22.8075,
-    22.8075
-   ],
-   "NVOC": [
-    13.9234,
-    16.6791,
-    16.6791,
-    16.6791
-   ],
-   "HYGU": [
-    9,
-    22.5899,
-    22.5899,
-    22.5899
-   ],
-   "TWSC": [
-    18.9606,
-    18.8429,
-    18.8429,
-    18.8429
-   ],
-   "NFX": [
-    81.4361,
-    15.447,
-    15.447,
-    15.447
-   ],
-   "CRUC": [
-    67,
-    13.1704,
-    13.1704,
-    13.1704
-   ],
-   "RIVC": [
-    10,
-    10.9969,
-    10.9969,
-    10.9969
-   ],
-   "IOSX": [
-    25.6055,
-    37.4757,
-    37.4757,
-    37.4757
-   ],
-   "MEGX": [
-    15.6977,
-    20.3117,
-    20.3117,
-    20.3117
-   ],
-   "XIWC": [
-    13.0564,
-    18.9392,
-    18.9392,
-    18.9392
-   ],
-   "BNMC": [
-    17.3693,
-    26.8326,
-    26.8326,
-    26.8326
-   ],
-   "XLCD": [
-    8,
-    50.5195,
-    50.5195,
-    50.5195
-   ],
-   "XLIX": [
-    110.8983,
-    22.1216,
-    22.1216,
-    22.1216
-   ],
-   "USMX": [
-    11,
-    25.1791,
-    25.1791,
-    25.1791
-   ],
-   "FBX": [
-    17.4115,
-    30.7039,
-    30.7039,
-    30.7039
-   ],
-   "LQDD": [
-    6,
-    53.2695,
-    53.2695,
-    53.2695
-   ],
-   "USGX": [
-    114.1837,
-    20.6043,
-    20.6043,
-    20.6043
-   ],
-   "XPAV": [
-    10.3,
-    20.3798,
-    20.3798,
-    20.3798
-   ],
-   "XLBX": [
-    55,
-    24.3365,
-    24.3365,
-    24.3365
-   ],
-   "WX": [
-    32.9771,
-    22.8002,
-    22.8002,
-    22.8002
-   ],
-   "WEBX": [
-    13.0345,
-    15.086,
-    15.086,
-    15.086
-   ],
-   "XHOA": [
-    8.1135,
-    25.1497,
-    25.1497,
-    25.1497
-   ],
-   "TDCL": [
-    118.648,
-    21.1405,
-    21.1405,
-    21.1405
-   ],
-   "FDRX": [
-    12,
-    20.3599,
-    20.3599,
-    20.3599
-   ],
-   "QQQP": [
-    235.924595,
-    192.3697,
-    192.3697,
-    192.3697
-   ]
-  },
   "2026-11-16": {
    "SPAL": [
     1126758.760554,
@@ -120402,6 +114700,6206 @@
     17.8444,
     17.8444
    ]
+  },
+  "2026-12-14": {
+   "BITI": [
+    305057.524728,
+    59.175,
+    58.16,
+    59.09
+   ],
+   "TSDD": [
+    4351641.504387,
+    6.58,
+    6.01,
+    6.31
+   ],
+   "BOIL": [
+    3909641.412029,
+    20.27,
+    19.39,
+    19.46
+   ],
+   "GLL": [
+    1625078.503708,
+    31.7,
+    30.95,
+    31.59
+   ],
+   "QQQ": [
+    38952872.93655,
+    650.16,
+    631.74,
+    631.8
+   ],
+   "TWM": [
+    344891.597537,
+    27.14,
+    26.13,
+    27.14
+   ],
+   "CRWC": [
+    5018.8679,
+    31.51,
+    28.5,
+    28.5199
+   ],
+   "FNGD": [
+    319208.698019,
+    34.64,
+    31.13,
+    34.64
+   ],
+   "UTSL": [
+    98996.552822,
+    35.0145,
+    33.735,
+    34.23
+   ],
+   "OKLL": [
+    1934144.900154,
+    1.9708,
+    1.7537,
+    1.82
+   ],
+   "HYNX": [
+    241179.182753,
+    11.73,
+    10.24,
+    10.24
+   ],
+   "USGG": [
+    106303.501121,
+    9.97,
+    7.8201,
+    8.84
+   ],
+   "PLUG": [
+    51717287.905079,
+    1.09,
+    1,
+    1.04
+   ],
+   "GDXJ": [
+    6410732.882284,
+    93.63,
+    91.24,
+    91.45
+   ],
+   "RBLX": [
+    12272539.102506,
+    74.37,
+    70.03,
+    70.5
+   ],
+   "SVIX": [
+    6488242.713503,
+    18.03,
+    16.8241,
+    16.84
+   ],
+   "ORCU": [
+    16640883.761711,
+    3.26,
+    2.9,
+    2.96
+   ],
+   "ANTC": [
+    192063.769602,
+    40.6799,
+    32.74,
+    36.0473
+   ],
+   "TQQQ": [
+    95498598.07489,
+    48,
+    44.04,
+    44.06
+   ],
+   "CBRZ": [
+    330851.8934,
+    12.8658,
+    11.44,
+    12.82
+   ],
+   "ROBN": [
+    1287599.166324,
+    10.395,
+    9.845,
+    9.95
+   ],
+   "OKLO": [
+    7244258.70177,
+    19.235,
+    18.09,
+    18.41
+   ],
+   "JNUG": [
+    219245.994353,
+    91.93,
+    87.2,
+    87.58
+   ],
+   "XLF": [
+    47983845.148918,
+    54.615,
+    53.66,
+    53.66
+   ],
+   "LITX": [
+    3853941.383365,
+    9.58,
+    8.35,
+    8.35
+   ],
+   "CRCG": [
+    2519981.35878,
+    3.14,
+    2.79,
+    2.82
+   ],
+   "RIOX": [
+    89336.237158,
+    12.58,
+    10.8001,
+    11.41
+   ],
+   "TSMX": [
+    407572.763242,
+    35.8862,
+    33.28,
+    33.28
+   ],
+   "SNDQ": [
+    14083286.975736,
+    29.79,
+    23.77,
+    29.54
+   ],
+   "COHR": [
+    8417090.830116,
+    275.2,
+    251.46,
+    252.12
+   ],
+   "MXL": [
+    1320601.885287,
+    46.82,
+    42.51,
+    42.6
+   ],
+   "BITX": [
+    9983772.467562,
+    5.7361,
+    5.5301,
+    5.55
+   ],
+   "SOXX": [
+    38463736.222247,
+    136.815,
+    129.25,
+    129.36
+   ],
+   "UXRP": [
+    108518.03976,
+    4.17,
+    3.95,
+    3.97
+   ],
+   "AXTI": [
+    4498171.107705,
+    36.1999,
+    32.36,
+    32.41
+   ],
+   "SVXY": [
+    923689.028582,
+    52.65,
+    50.882,
+    50.93
+   ],
+   "UUUU": [
+    9797454.06949,
+    5.67,
+    5.3079,
+    5.46
+   ],
+   "URTY": [
+    436241.979396,
+    55.655,
+    52.51,
+    52.56
+   ],
+   "RIVN": [
+    38232318.098208,
+    12.425,
+    11.8,
+    11.92
+   ],
+   "BA": [
+    18224658.426528,
+    154.18,
+    150.06,
+    151.17
+   ],
+   "AVAV": [
+    1808348.431708,
+    137,
+    128.37,
+    130.22
+   ],
+   "ELIL": [
+    9422.02103,
+    34.92,
+    34.26,
+    34.5842
+   ],
+   "LRCX": [
+    11437756.303089,
+    184.78,
+    174.38,
+    174.49
+   ],
+   "BABX": [
+    640498.547948,
+    10.11,
+    9.59,
+    9.7
+   ],
+   "MUG": [
+    186451.401977,
+    8.17,
+    6.88,
+    6.88
+   ],
+   "CIFR": [
+    46467839.568823,
+    6.915,
+    6.2,
+    6.41
+   ],
+   "WYFL": [
+    147790.228975,
+    0.54,
+    0.474,
+    0.5172
+   ],
+   "COST": [
+    2877711.903321,
+    1050,
+    1031,
+    1036.56
+   ],
+   "PATH": [
+    32554836.292009,
+    9.46,
+    9.0905,
+    9.2
+   ],
+   "BMNZ": [
+    835220.727057,
+    14.99,
+    13.39,
+    14.76
+   ],
+   "SOUN": [
+    15357608.481275,
+    2.66,
+    2.45,
+    2.46
+   ],
+   "NUGT": [
+    679946.049184,
+    107.88,
+    102.16,
+    102.36
+   ],
+   "SPCL": [
+    23964.9488,
+    9.61,
+    8.715,
+    8.9532
+   ],
+   "MUZ": [
+    24848673.838205,
+    7.2,
+    5.98,
+    7.17
+   ],
+   "EET": [
+    2392.397068,
+    25.54,
+    24.81,
+    24.81
+   ],
+   "GLXU": [
+    402551.553964,
+    0.5962,
+    0.5,
+    0.5282
+   ],
+   "MCHP": [
+    13846892.039356,
+    59.76,
+    56.58,
+    56.66
+   ],
+   "PALU": [
+    68657.31063,
+    69.43,
+    61.78,
+    62.92
+   ],
+   "ORCL": [
+    69105148.008199,
+    103.5,
+    97.44,
+    98.6
+   ],
+   "MARA": [
+    40901754.908302,
+    4.765,
+    4.23,
+    4.38
+   ],
+   "NOW": [
+    22871260.157613,
+    78.37,
+    75.5198,
+    77.99
+   ],
+   "ZSL": [
+    1330677.606832,
+    51.68,
+    49.07,
+    51.43
+   ],
+   "AMAU": [
+    103078.093452,
+    4.75,
+    4.32,
+    4.35
+   ],
+   "NTAL": [
+    427.9212,
+    21.7579,
+    20.47,
+    21.2463
+   ],
+   "RKLB": [
+    15726290.823455,
+    59.02,
+    55.44,
+    56.92
+   ],
+   "AAOX": [
+    1325198.372155,
+    12.86,
+    10.26,
+    10.26
+   ],
+   "CWEB": [
+    556017.039528,
+    14.94,
+    14.32,
+    14.33
+   ],
+   "TSLA": [
+    44133588.807564,
+    370.58,
+    349.0303,
+    362.57
+   ],
+   "UGL": [
+    1902042.746786,
+    35.2286,
+    34.37,
+    34.5
+   ],
+   "QID": [
+    3615388.484609,
+    68.83,
+    64.9825,
+    68.82
+   ],
+   "BTDR": [
+    12553868.717407,
+    3.05,
+    2.65,
+    2.775
+   ],
+   "UST": [
+    523000.015121,
+    40.65,
+    40.33,
+    40.65
+   ],
+   "BRZU": [
+    33976.938743,
+    58.735,
+    57.4301,
+    57.8
+   ],
+   "LASR": [
+    395516.915322,
+    40.49,
+    38.27,
+    38.37
+   ],
+   "VSTL": [
+    31583.312809,
+    15.1051,
+    14.14,
+    14.55
+   ],
+   "XLV": [
+    12488909.915804,
+    179.97,
+    178.01,
+    178.4
+   ],
+   "HIBS": [
+    267660.92934,
+    23.0251,
+    20.63,
+    22.96
+   ],
+   "TERG": [
+    8271.538723,
+    11.73,
+    10.5409,
+    10.5409
+   ],
+   "NVDX": [
+    19409661.63258,
+    5.61,
+    5.1009,
+    5.105
+   ],
+   "TTMI": [
+    1613832.944912,
+    64.24,
+    59.82,
+    59.95
+   ],
+   "GOOGL": [
+    33533636.762112,
+    275.28,
+    266.57,
+    266.59
+   ],
+   "ANET": [
+    6477222.514125,
+    204.05,
+    188.84,
+    189.23
+   ],
+   "AIL": [
+    270562.868492,
+    50.76,
+    40.95,
+    45.1801
+   ],
+   "SNDU": [
+    28096502.871851,
+    3.295,
+    2.75,
+    2.77
+   ],
+   "GRAB": [
+    71233867.422193,
+    2.88,
+    2.7889,
+    2.8
+   ],
+   "UNHG": [
+    466638.6241,
+    14.19,
+    13.675,
+    13.9033
+   ],
+   "QCMU": [
+    31032.145197,
+    14.67,
+    13.4,
+    13.4188
+   ],
+   "AEHG": [
+    98605.437,
+    12.16,
+    10.17,
+    10.17
+   ],
+   "SNXX": [
+    23307965.453364,
+    17.66,
+    14.73,
+    14.82
+   ],
+   "ORCZ": [
+    872960.413671,
+    24.98,
+    21.99,
+    24.53
+   ],
+   "TNA": [
+    2454468.805694,
+    47.96,
+    45.26,
+    45.27
+   ],
+   "ADBE": [
+    5186020.587786,
+    213.07,
+    204.1,
+    204.93
+   ],
+   "ORCX": [
+    7495078.772201,
+    9.1,
+    8.11,
+    8.3
+   ],
+   "TTXD": [
+    1724.0349,
+    16.3503,
+    15.33,
+    16.3503
+   ],
+   "ANTT": [
+    471032.644606,
+    50.9159,
+    41.125,
+    45.1901
+   ],
+   "TMF": [
+    4659422.189018,
+    30.6762,
+    29.95,
+    30.59
+   ],
+   "QBTX": [
+    203392.813491,
+    20.84,
+    18.1364,
+    18.52
+   ],
+   "SSPC": [
+    7945234.661765,
+    7.5,
+    6.9971,
+    7.185
+   ],
+   "SPXU": [
+    5631983.743303,
+    44.2,
+    41.63,
+    44.18
+   ],
+   "LOFF": [
+    1877939.726054,
+    14.64,
+    13.73,
+    14.29
+   ],
+   "TSEM": [
+    1901759.480984,
+    135.38,
+    125.18,
+    125.53
+   ],
+   "GLXY": [
+    8777888.862069,
+    9.54,
+    8.6706,
+    8.92
+   ],
+   "ONDG": [
+    18641.217083,
+    10.5,
+    8.684837,
+    8.6995
+   ],
+   "SPYQ": [
+    340.4698,
+    162.05,
+    157.0222,
+    157.0222
+   ],
+   "FN": [
+    553059.390565,
+    346.77,
+    314.85,
+    315.9
+   ],
+   "DOG": [
+    9549773.837994,
+    23.485,
+    23.17,
+    23.48
+   ],
+   "KOLD": [
+    3850365.105617,
+    25.12,
+    24.09,
+    25.03
+   ],
+   "LEU": [
+    911429.756203,
+    73.3,
+    69,
+    71.54
+   ],
+   "TDC": [
+    2350413.192598,
+    32.595,
+    31.1,
+    31.13
+   ],
+   "NVO": [
+    11470798.648613,
+    40.81,
+    39.5,
+    39.51
+   ],
+   "SPCF": [
+    1447302.055626,
+    14.32,
+    13.415,
+    13.99
+   ],
+   "RGTU": [
+    8350.412093,
+    29.25,
+    25.43,
+    25.43
+   ],
+   "SBIT": [
+    699471.760161,
+    85.9,
+    82.87,
+    85.71
+   ],
+   "FLY": [
+    2031647.813009,
+    20.62,
+    19.03,
+    19.27
+   ],
+   "OSS": [
+    2348608.948102,
+    5.47,
+    4.77,
+    5.21
+   ],
+   "ASSX": [
+    510838.3352,
+    1.73,
+    1.51,
+    1.51
+   ],
+   "DFEN": [
+    94556.666201,
+    53.01,
+    51.125,
+    51.67
+   ],
+   "SPCM": [
+    141469.51683,
+    15.1813,
+    14.32,
+    14.8
+   ],
+   "NVDS": [
+    240507.662576,
+    31.45,
+    29.3,
+    31.3192
+   ],
+   "NVD": [
+    38694143.670547,
+    6.54,
+    5.95,
+    6.54
+   ],
+   "RETL": [
+    344058.842865,
+    7.92,
+    7.46,
+    7.55
+   ],
+   "DSPC": [
+    5402.396256,
+    13.3,
+    12.809,
+    12.9681
+   ],
+   "CEGX": [
+    58028.721648,
+    9.34,
+    8.305,
+    9.06
+   ],
+   "CRWG": [
+    17993432.565418,
+    3.25,
+    2.5647,
+    2.58
+   ],
+   "MRAM": [
+    444159.056854,
+    11.5753,
+    10.95,
+    10.98
+   ],
+   "YINN": [
+    1829401.035117,
+    18.85,
+    18.065,
+    18.1
+   ],
+   "LITZ": [
+    1037368.605853,
+    4.5366,
+    3.88,
+    4.53
+   ],
+   "ETHT": [
+    1677463.865257,
+    5.26,
+    4.975,
+    4.99
+   ],
+   "BEX": [
+    2777092.184714,
+    11.75,
+    10.35,
+    10.56
+   ],
+   "ONDL": [
+    834562.5935,
+    1.2036,
+    0.98525,
+    0.9906
+   ],
+   "APH": [
+    13100211.462545,
+    76.15,
+    72.72,
+    72.75
+   ],
+   "NXPI": [
+    4187165.650111,
+    252.39,
+    240.3,
+    240.55
+   ],
+   "COHX": [
+    519308.956062,
+    59.96,
+    50.338,
+    50.48
+   ],
+   "AVGX": [
+    538398.703443,
+    36.25,
+    32.83,
+    32.83
+   ],
+   "QNT": [
+    1888862.315175,
+    53.3,
+    49.4,
+    50.79
+   ],
+   "POET": [
+    5848566.077472,
+    3.99,
+    3.71,
+    3.73
+   ],
+   "SRTY": [
+    756077.447064,
+    31.33,
+    29.565,
+    31.33
+   ],
+   "MSTX": [
+    15567928.150367,
+    2.37,
+    2.105,
+    2.12
+   ],
+   "CRWU": [
+    714187.136439,
+    6.39,
+    5.04,
+    5.045
+   ],
+   "DRAM": [
+    29574908.517073,
+    41.775,
+    39.35,
+    39.39
+   ],
+   "TSLR": [
+    869503.732138,
+    15.4,
+    14.25,
+    14.79
+   ],
+   "SSO": [
+    2887144.868643,
+    59.04,
+    56.675,
+    56.69
+   ],
+   "BEG": [
+    444391.665938,
+    16,
+    14.1512,
+    14.41
+   ],
+   "CBRG": [
+    232081.811237,
+    27.88,
+    24.7301,
+    24.9
+   ],
+   "FAS": [
+    294151.025669,
+    144.1,
+    136.81,
+    136.81
+   ],
+   "CCUP": [
+    79978.894167,
+    5.57,
+    4.99,
+    5.04
+   ],
+   "AAPU": [
+    380807.541971,
+    38.04,
+    36.08,
+    36.35
+   ],
+   "HIMZ": [
+    1139857.27498,
+    3.93,
+    3.3384,
+    3.55
+   ],
+   "USO": [
+    2969330.221188,
+    131.05,
+    129.57,
+    129.57
+   ],
+   "AVGU": [
+    113075.916301,
+    26.72,
+    24.28,
+    24.327
+   ],
+   "UCO": [
+    489545.807686,
+    44.72,
+    43.92,
+    43.92
+   ],
+   "UPW": [
+    33905.990476,
+    20.3,
+    19.89,
+    20.0617
+   ],
+   "CSCO": [
+    31154355.47571,
+    124.49,
+    117.533,
+    119.01
+   ],
+   "XLRE": [
+    7046712.284376,
+    44.06,
+    43.535,
+    43.54
+   ],
+   "TSLQ": [
+    6463261.712138,
+    15.82,
+    14.45,
+    15.19
+   ],
+   "DRAL": [
+    215174.958267,
+    4.2,
+    3.75,
+    3.75
+   ],
+   "AMDL": [
+    2401011.236876,
+    31.525,
+    27.24,
+    27.31
+   ],
+   "NRGD": [
+    22489.4694,
+    16.6397,
+    15.6298,
+    16.5771
+   ],
+   "AGIX": [
+    84961.324828,
+    37.7599,
+    36.36,
+    36.36
+   ],
+   "IWM": [
+    30689745.871962,
+    266.02,
+    260.86,
+    260.92
+   ],
+   "SK": [
+    377717.121876,
+    11.47,
+    10.035,
+    10.035
+   ],
+   "WEBL": [
+    231585.146697,
+    21.1275,
+    19.4,
+    19.4
+   ],
+   "DIA": [
+    3076781.882826,
+    491.91,
+    485.25,
+    485.31
+   ],
+   "SNK": [
+    1107687.793324,
+    12.305,
+    11.48,
+    11.82
+   ],
+   "OUST": [
+    2600372.096802,
+    28.2707,
+    25.58,
+    25.73
+   ],
+   "CRDU": [
+    502419.973725,
+    11.37,
+    9.34,
+    9.39
+   ],
+   "ASTY": [
+    45464.124132,
+    0.6496,
+    0.5641,
+    0.6
+   ],
+   "SLV": [
+    20313806.212857,
+    38.71,
+    37.642,
+    37.75
+   ],
+   "WTID": [
+    194414.1349,
+    3.295,
+    3.11,
+    3.29
+   ],
+   "ANUU": [
+    1223114.158313,
+    30.46,
+    24.5,
+    27.09
+   ],
+   "ONDS": [
+    37711790.66475,
+    4.09,
+    3.69,
+    3.72
+   ],
+   "FLEX": [
+    3810193.974502,
+    75.015,
+    70.73,
+    71.54
+   ],
+   "CRMX": [
+    119371.020854,
+    1.38,
+    1.17,
+    1.17
+   ],
+   "TYD": [
+    27611.386899,
+    21.9199,
+    21.635,
+    21.89
+   ],
+   "BE": [
+    10114846.484069,
+    186.68,
+    174.8,
+    176.65
+   ],
+   "BITH": [
+    21741.08746,
+    41.11,
+    39.305,
+    39.305
+   ],
+   "TSLZ": [
+    3019028.816806,
+    9.88,
+    9.04,
+    9.495
+   ],
+   "NET": [
+    7733876.451612,
+    335.5929,
+    311.44,
+    311.54
+   ],
+   "QCOM": [
+    8977276.229518,
+    155.7123,
+    148.28,
+    148.35
+   ],
+   "UPST": [
+    3035885.169743,
+    17.08,
+    16.08,
+    16.11
+   ],
+   "IONL": [
+    1277287.999205,
+    5.375,
+    4.69,
+    4.82
+   ],
+   "COHH": [
+    127073.066806,
+    36.77,
+    30.94,
+    30.94
+   ],
+   "WULX": [
+    371021.21303,
+    15.28,
+    11.1,
+    12.52
+   ],
+   "GFS": [
+    2776375.087304,
+    37.64,
+    35.74,
+    35.77
+   ],
+   "MNST": [
+    10838571.875751,
+    43.83,
+    42.68,
+    42.93
+   ],
+   "XLI": [
+    8065493.682324,
+    164.11,
+    162.08,
+    162.15
+   ],
+   "URE": [
+    1371.3186,
+    67.115,
+    65.9233,
+    65.9233
+   ],
+   "MP": [
+    8173267.130403,
+    35.96,
+    33,
+    34
+   ],
+   "JETD": [
+    141052.4488,
+    2.93,
+    2.77,
+    2.93
+   ],
+   "MSFT": [
+    27139949.764488,
+    443.05,
+    427.95,
+    428.19
+   ],
+   "UWM": [
+    204620.005633,
+    50.81,
+    48.86,
+    48.93
+   ],
+   "RDDT": [
+    3719520.562252,
+    96.42,
+    93.07,
+    94.11
+   ],
+   "AMZZ": [
+    64412.099513,
+    32.22,
+    30.9,
+    31.596
+   ],
+   "DRV": [
+    70445.15254,
+    19.3,
+    18.6,
+    19.3
+   ],
+   "IONQ": [
+    19927129.130106,
+    30.04,
+    28.015,
+    28.4
+   ],
+   "MSFX": [
+    20489.012952,
+    18.57,
+    17.35,
+    17.37
+   ],
+   "LRN": [
+    808793.339955,
+    80.78,
+    78.6444,
+    79.8
+   ],
+   "ETNG": [
+    1738.0648,
+    7.12,
+    6.78,
+    6.79
+   ],
+   "XOVR": [
+    649135.430657,
+    20.19,
+    19.69,
+    19.69
+   ],
+   "NVDA": [
+    213387707.685265,
+    129.67,
+    123.54,
+    123.62
+   ],
+   "TXXS": [
+    1637.049,
+    9.73,
+    9.1804,
+    9.1804
+   ],
+   "XNDX": [
+    291205.698968,
+    15.21,
+    11.23,
+    12.67
+   ],
+   "NBIL": [
+    13722844.221006,
+    2.45,
+    2.12,
+    2.16
+   ],
+   "YXI": [
+    1293.0576,
+    24.9441,
+    24.54,
+    24.9441
+   ],
+   "SKUU": [
+    1596489.649337,
+    11.83,
+    10.35,
+    10.35
+   ],
+   "DELL": [
+    8291201.963535,
+    315.34,
+    298.31,
+    298.61
+   ],
+   "AIBD": [
+    3930.709434,
+    61.5473,
+    58.01,
+    61.5473
+   ],
+   "UNG": [
+    26139892.166107,
+    11.17,
+    10.725,
+    11
+   ],
+   "ATHX": [
+    32849.689391,
+    41.8,
+    34.26,
+    37.88
+   ],
+   "IREX": [
+    1364825.997562,
+    9.6,
+    7.4001,
+    8.09
+   ],
+   "NAIL": [
+    1264395.349914,
+    30.8,
+    27.05,
+    27.1
+   ],
+   "SPY": [
+    51787555.239528,
+    711.64,
+    697.33,
+    697.43
+   ],
+   "INDL": [
+    17293.348303,
+    50.89,
+    50.5101,
+    50.7
+   ],
+   "MSTC": [
+    14609.485137,
+    8.63,
+    7.7419,
+    7.7419
+   ],
+   "GLLD": [
+    338422.33425,
+    5.12,
+    4.935,
+    4.96
+   ],
+   "USD": [
+    1311317.709616,
+    40.18,
+    36.09,
+    36.1
+   ],
+   "SKRE": [
+    462422.328914,
+    8.985,
+    8.5,
+    8.98
+   ],
+   "AXTX": [
+    6315993.904642,
+    4.48,
+    3.6,
+    3.6
+   ],
+   "INTC": [
+    88454240.262956,
+    55.2983,
+    51.78,
+    51.86
+   ],
+   "BIDU": [
+    2690295.692449,
+    66.63,
+    63.96,
+    64.01
+   ],
+   "HDGE": [
+    142036.481219,
+    15.57,
+    15.24,
+    15.57
+   ],
+   "NBIG": [
+    8287928.440096,
+    1.69,
+    1.465,
+    1.49
+   ],
+   "AMDD": [
+    606168.064293,
+    28.14,
+    26.11,
+    28.09
+   ],
+   "SCC": [
+    6700.288368,
+    14.5,
+    14.32,
+    14.5
+   ],
+   "SPOT": [
+    1777842.322262,
+    638.18,
+    613.65,
+    619.63
+   ],
+   "COIG": [
+    249583.258219,
+    1.36,
+    1.23,
+    1.235
+   ],
+   "TEM": [
+    2749854.336085,
+    57.11,
+    54.26,
+    54.82
+   ],
+   "SPAL": [
+    789558.921648,
+    14.96,
+    14.005,
+    14.585
+   ],
+   "ON": [
+    7403827.384015,
+    64.645,
+    60.92,
+    61
+   ],
+   "PTIR": [
+    2298747.811404,
+    18.325,
+    16.97,
+    16.98
+   ],
+   "DPST": [
+    427930.539424,
+    79.73,
+    72.71,
+    72.88
+   ],
+   "OKTA": [
+    2311781.548439,
+    205.8,
+    192.35,
+    196.33
+   ],
+   "OILU": [
+    49690.015305,
+    36.3299,
+    34.355,
+    34.355
+   ],
+   "EVMU": [
+    839.138,
+    9.46,
+    9.1766,
+    9.1766
+   ],
+   "WDCX": [
+    634343.501356,
+    28.4668,
+    24.48,
+    26.56
+   ],
+   "OSSL": [
+    17430.906355,
+    0.9069,
+    0.8731,
+    0.8823
+   ],
+   "SPCG": [
+    948602.58323,
+    13,
+    12.1766,
+    12.52
+   ],
+   "ANTD": [
+    39256816.075475,
+    7.065,
+    5.57,
+    6.44
+   ],
+   "LUNL": [
+    669521.2606,
+    1.12,
+    0.9586,
+    0.96
+   ],
+   "XHB": [
+    1753754.080352,
+    101.77,
+    98.23,
+    98.25
+   ],
+   "INT": [
+    259238.190963,
+    3.81,
+    3.35,
+    3.35
+   ],
+   "UMAL": [
+    97074.074658,
+    1.54,
+    1.2788,
+    1.33
+   ],
+   "JDST": [
+    341613.934918,
+    32.2,
+    30.76,
+    32.09
+   ],
+   "GOGL": [
+    30055.934275,
+    14.1,
+    13.35,
+    13.355
+   ],
+   "HPEL": [
+    47574.117092,
+    8.48,
+    7.54,
+    7.69
+   ],
+   "SMCX": [
+    4847014.154881,
+    3.22,
+    2.9066,
+    2.91
+   ],
+   "ANT": [
+    153819188.890539,
+    131.18,
+    117.25,
+    123.21
+   ],
+   "PLTD": [
+    34738979.345036,
+    4.84,
+    4.65,
+    4.83
+   ],
+   "KLAC": [
+    11741831.350072,
+    143.28,
+    135.16,
+    135.3
+   ],
+   "NVDG": [
+    2601579.967039,
+    5.6267,
+    5.11,
+    5.12
+   ],
+   "FLEL": [
+    3049.3798,
+    4.309,
+    3.9658,
+    3.9658
+   ],
+   "SQQQ": [
+    59179460.785936,
+    49.41,
+    45.33,
+    49.38
+   ],
+   "UCC": [
+    12155.14131,
+    45,
+    44.24,
+    44.3184
+   ],
+   "KORU": [
+    42966600.573019,
+    6.91,
+    6.19,
+    6.24
+   ],
+   "NBIS": [
+    21016525.612532,
+    89.92,
+    83.4,
+    84.4
+   ],
+   "PLTG": [
+    35796.311526,
+    17,
+    15.79,
+    15.8298
+   ],
+   "TTD": [
+    10067405.268133,
+    15.0469,
+    14.535,
+    14.61
+   ],
+   "SITM": [
+    1086965.199127,
+    152.83,
+    140.81,
+    141.07
+   ],
+   "YCL": [
+    24726.808816,
+    17.25,
+    17.16,
+    17.21
+   ],
+   "IONX": [
+    1809464.61554,
+    9.371662,
+    8.17,
+    8.39
+   ],
+   "MULL": [
+    15490708.005434,
+    11.135,
+    9.36,
+    9.39
+   ],
+   "TTT": [
+    26644.2053,
+    74.45,
+    72.88,
+    73.1083
+   ],
+   "WULF": [
+    66525417.124526,
+    9.67,
+    8.26,
+    8.71
+   ],
+   "AMAT": [
+    7757383.327517,
+    311.3,
+    296.53,
+    297.27
+   ],
+   "GEVX": [
+    96389.208073,
+    8.94,
+    8.3,
+    8.44
+   ],
+   "CRWV": [
+    55149204.452082,
+    44.71,
+    39.52,
+    39.55
+   ],
+   "ASST": [
+    10449512.29522,
+    8.95,
+    8.33,
+    8.34
+   ],
+   "GDXU": [
+    2284996.23004,
+    55.37,
+    50.851,
+    51.01
+   ],
+   "RXD": [
+    17136.734892,
+    13.26,
+    13.055,
+    13.19
+   ],
+   "HOOD": [
+    13310818.455901,
+    68.43,
+    66.53,
+    66.95
+   ],
+   "NVDD": [
+    99157.560171,
+    45.22,
+    43.25,
+    45.22
+   ],
+   "UBT": [
+    30882.554073,
+    30.0799,
+    29.64,
+    29.99
+   ],
+   "RGTI": [
+    18079595.880656,
+    10.6899,
+    9.835,
+    9.98
+   ],
+   "MSFL": [
+    69950.426648,
+    18.8199,
+    17.6,
+    17.6734
+   ],
+   "SNOW": [
+    8418627.504266,
+    286.68,
+    267,
+    278.1
+   ],
+   "ISRG": [
+    2334321.236748,
+    416.97,
+    402.5089,
+    410.35
+   ],
+   "NVDQ": [
+    3247635.822597,
+    14.54,
+    13.24,
+    14.53
+   ],
+   "TZA": [
+    2953008.49675,
+    55.59,
+    52.44,
+    55.57
+   ],
+   "ONTO": [
+    745192.850298,
+    176.37,
+    165.32,
+    165.67
+   ],
+   "CLAU": [
+    422268.66736,
+    50.65,
+    40.7499,
+    45.29
+   ],
+   "DLLL": [
+    2067470.580751,
+    8.65,
+    7.785,
+    7.81
+   ],
+   "LLY": [
+    3212553.779787,
+    1377.65,
+    1356.54,
+    1363.35
+   ],
+   "RWM": [
+    3620151.525197,
+    30.78,
+    30.192,
+    30.78
+   ],
+   "OPEX": [
+    49545.069669,
+    6.16,
+    5.2735,
+    5.53
+   ],
+   "SPDN": [
+    154213889.745286,
+    9.33,
+    9.14,
+    9.32
+   ],
+   "NFLX": [
+    47032477.386886,
+    62.27,
+    58.9,
+    59.41
+   ],
+   "CORZ": [
+    16890996.597385,
+    11.285,
+    10.245,
+    10.26
+   ],
+   "CONI": [
+    50004.27143,
+    65.33,
+    58.84,
+    65.0675
+   ],
+   "SOFI": [
+    59053287.978217,
+    13.0762,
+    12.43,
+    12.45
+   ],
+   "POEL": [
+    175704.743584,
+    1.46,
+    1.27,
+    1.27
+   ],
+   "COHQ": [
+    1029534.635095,
+    15.67,
+    12.96,
+    15.59
+   ],
+   "EOSU": [
+    718623.994481,
+    0.5704,
+    0.4275,
+    0.4275
+   ],
+   "SOXS": [
+    93646447.08141,
+    53.66,
+    45.45,
+    53.47
+   ],
+   "APLZ": [
+    22273.617106,
+    52.9939,
+    43.1,
+    51.38
+   ],
+   "INTW": [
+    14057120.260996,
+    4.7399,
+    4.15,
+    4.15
+   ],
+   "APP": [
+    5833684.387593,
+    459.125,
+    427.455,
+    431.93
+   ],
+   "METG": [
+    89252.6826,
+    17.25,
+    15.65,
+    15.72
+   ],
+   "TEL": [
+    1865302.489789,
+    207.41,
+    202.37,
+    202.7
+   ],
+   "PST": [
+    628.1915,
+    23.96,
+    23.8397,
+    23.8397
+   ],
+   "LITE": [
+    4387434.971677,
+    616.8199,
+    574.5,
+    575.05
+   ],
+   "MSTZ": [
+    19015002.985343,
+    11.35,
+    10.05,
+    11.32
+   ],
+   "NOWL": [
+    6206128.140975,
+    1.915,
+    1.81,
+    1.89
+   ],
+   "NFXL": [
+    2342969.573414,
+    10.6,
+    9.46,
+    9.63
+   ],
+   "ONDU": [
+    2713.815385,
+    12.92,
+    11,
+    11
+   ],
+   "DUG": [
+    108715.315817,
+    33.83,
+    32.66,
+    33.75
+   ],
+   "PALD": [
+    1136928.197157,
+    7.9499,
+    7.4814,
+    7.8555
+   ],
+   "RBLU": [
+    335665.347697,
+    10.98,
+    9.75,
+    9.94
+   ],
+   "CRM": [
+    7589566.909848,
+    168.88,
+    164.09,
+    164.5
+   ],
+   "LWLG": [
+    2369180.084103,
+    3.155,
+    2.88,
+    2.92
+   ],
+   "MRVL": [
+    21500499.626196,
+    160,
+    147.36,
+    147.51
+   ],
+   "SDS": [
+    3426014.663324,
+    64.71,
+    62.18,
+    64.7
+   ],
+   "SMTC": [
+    1685722.227725,
+    112.86,
+    104.15,
+    107.04
+   ],
+   "WEBS": [
+    54490.993584,
+    17.63,
+    16.1,
+    17.63
+   ],
+   "GOOL": [
+    199962.343553,
+    7.4633,
+    7.02,
+    7.02
+   ],
+   "AAPX": [
+    25191.207503,
+    40.375,
+    38.2901,
+    38.54
+   ],
+   "RMBS": [
+    1205291.562502,
+    85.96,
+    79.9,
+    80.15
+   ],
+   "VIAG": [
+    7003.6793,
+    5.84,
+    5.1501,
+    5.1501
+   ],
+   "PSQ": [
+    10747606.825344,
+    28.7799,
+    27.96,
+    28.77
+   ],
+   "BTCL": [
+    179799.985745,
+    5.75,
+    5.5694,
+    5.58
+   ],
+   "ERY": [
+    19472972.331318,
+    10.3615,
+    10.01,
+    10.33
+   ],
+   "SMR": [
+    30465154.364036,
+    2.915,
+    2.66,
+    2.78
+   ],
+   "UXI": [
+    10447.076566,
+    47.85,
+    46.8,
+    46.8036
+   ],
+   "APLD": [
+    26357425.731601,
+    11.29,
+    10.13,
+    10.34
+   ],
+   "BTCZ": [
+    4953318.07995,
+    8.215,
+    7.915,
+    8.19
+   ],
+   "NVOX": [
+    102352.7823,
+    10.37,
+    9.72,
+    9.73
+   ],
+   "MUD": [
+    15475577.628289,
+    10.78,
+    9.83,
+    10.76
+   ],
+   "BMNU": [
+    7611486.874843,
+    3.355,
+    3.02,
+    3.07
+   ],
+   "SZK": [
+    12638.7939,
+    18.385,
+    18.03,
+    18.2893
+   ],
+   "CRWL": [
+    107217.131214,
+    75.11,
+    66.67,
+    66.865
+   ],
+   "TLT": [
+    35156035.192039,
+    82.415,
+    81.76,
+    82.34
+   ],
+   "SPCH": [
+    13526020.554209,
+    8.629,
+    8.06,
+    8.4
+   ],
+   "ACMR": [
+    816174.73899,
+    39.2749,
+    36.3,
+    36.35
+   ],
+   "ANTO": [
+    4919597.718238,
+    30.49,
+    24.5,
+    27.1
+   ],
+   "CRCD": [
+    1515433.67216,
+    5.93,
+    5.26,
+    5.88
+   ],
+   "TXN": [
+    6763988.324674,
+    275.9603,
+    261.8,
+    261.85
+   ],
+   "SOXL": [
+    269086184.952208,
+    36.41,
+    30.63,
+    30.71
+   ],
+   "MSI": [
+    838517.851532,
+    558.28,
+    548.8004,
+    554.59
+   ],
+   "TER": [
+    3095219.901712,
+    232.58,
+    219.97,
+    220.03
+   ],
+   "ROM": [
+    112759.50579,
+    33.18,
+    30.77,
+    30.77
+   ],
+   "HODU": [
+    183789.82288,
+    4.299,
+    4.09,
+    4.1239
+   ],
+   "AAOZ": [
+    169002.053892,
+    43.745,
+    35.05,
+    43.745
+   ],
+   "CHAU": [
+    23859.778899,
+    16.1558,
+    15.945,
+    15.945
+   ],
+   "SNDG": [
+    1242095.366953,
+    13.3,
+    11.11,
+    11.15
+   ],
+   "PLTZ": [
+    2347592.504881,
+    7.19,
+    6.67,
+    7.19
+   ],
+   "GLD": [
+    6639741.832611,
+    338.855,
+    334.66,
+    335.36
+   ],
+   "EDZ": [
+    98645.765128,
+    21.41,
+    20.26,
+    21.4
+   ],
+   "XLK": [
+    11146348.835693,
+    159.12,
+    153.14,
+    153.19
+   ],
+   "PLTU": [
+    325718.97088,
+    48.87,
+    45.29,
+    45.29
+   ],
+   "XLE": [
+    36272508.612591,
+    59.26,
+    58.205,
+    58.28
+   ],
+   "OKTG": [
+    21630.753101,
+    46.7399,
+    40.89,
+    42.54
+   ],
+   "SMCI": [
+    24933002.428737,
+    22.325,
+    21.18,
+    21.2
+   ],
+   "NFXS": [
+    5913.9737,
+    24.92,
+    23.72,
+    24.7074
+   ],
+   "DJTU": [
+    93267.703822,
+    1.04,
+    0.8539,
+    0.8654
+   ],
+   "TSL": [
+    369981.68,
+    13.7,
+    13.085,
+    13.35
+   ],
+   "AVGG": [
+    297445.527519,
+    21.06,
+    19.1,
+    19.1
+   ],
+   "PURR": [
+    10661466.934418,
+    7.735,
+    6.9972,
+    7.41
+   ],
+   "UBER": [
+    24176541.180842,
+    61.7954,
+    60.185,
+    60.23
+   ],
+   "RDTL": [
+    237964.069404,
+    3.78,
+    3.54,
+    3.6
+   ],
+   "QQQU": [
+    25509.382591,
+    39.1628,
+    37.37,
+    37.38
+   ],
+   "XOM": [
+    12627717.827478,
+    153.6634,
+    150.72,
+    151.23
+   ],
+   "CHNU": [
+    12140.030333,
+    9.24,
+    8.6975,
+    8.6975
+   ],
+   "GDX": [
+    23803764.787528,
+    77.96,
+    75.83,
+    75.91
+   ],
+   "METU": [
+    3145982.995354,
+    26.37,
+    23.7094,
+    23.84
+   ],
+   "YANG": [
+    575336.632327,
+    41.56,
+    39.9,
+    41.49
+   ],
+   "RIOT": [
+    14651371.540684,
+    17.06,
+    15.72,
+    16.17
+   ],
+   "ETHU": [
+    4826128.738306,
+    8.33,
+    7.87,
+    7.88
+   ],
+   "SHOP": [
+    17613772.066583,
+    167.85,
+    160.19,
+    164.23
+   ],
+   "NVDU": [
+    707786.729072,
+    39.8,
+    36.16,
+    36.18
+   ],
+   "CORD": [
+    22429456.149686,
+    4.8161,
+    3.6601,
+    4.81
+   ],
+   "AAPL": [
+    46800344.040006,
+    340.46,
+    331.28,
+    332.67
+   ],
+   "LITG": [
+    11425.946,
+    5.245,
+    4.61,
+    4.61
+   ],
+   "NVTS": [
+    6668698.250795,
+    7.24,
+    6.64,
+    6.66
+   ],
+   "CURE": [
+    27307.273745,
+    150.2794,
+    145.845,
+    146.57
+   ],
+   "CPXR": [
+    16134.068284,
+    20.21,
+    19.64,
+    19.6452
+   ],
+   "TSLT": [
+    2735853.552168,
+    12.3618,
+    11.44,
+    11.88
+   ],
+   "LABU": [
+    281448.341511,
+    246,
+    228.4378,
+    230.03
+   ],
+   "SNAP": [
+    28220351.670805,
+    5.7399,
+    5.34,
+    5.37
+   ],
+   "CRWD": [
+    7594057.754883,
+    241.68,
+    225.8,
+    227.34
+   ],
+   "CRCA": [
+    1045773.075501,
+    4.5905,
+    4.105,
+    4.14
+   ],
+   "RGTZ": [
+    753984.05368,
+    16.4,
+    13.97,
+    16.06
+   ],
+   "CBRS": [
+    5313103.898977,
+    108.32,
+    101.6401,
+    102.03
+   ],
+   "CWVX": [
+    391077.693796,
+    22.04,
+    17.43,
+    17.48
+   ],
+   "STX": [
+    3869235.741635,
+    544.5,
+    506.08,
+    525.71
+   ],
+   "TMV": [
+    609171.125393,
+    42.25,
+    41.26,
+    41.38
+   ],
+   "CDNS": [
+    2474022.666183,
+    312.09,
+    296.3,
+    305.74
+   ],
+   "FAZ": [
+    1802291.829046,
+    38.58,
+    36.65,
+    38.56
+   ],
+   "QBTS": [
+    14150573.831353,
+    9.18,
+    8.52,
+    8.62
+   ],
+   "TSM": [
+    10684862.902337,
+    335.4599,
+    322.96,
+    323.2
+   ],
+   "BMNR": [
+    29244509.849934,
+    11.84,
+    11.21,
+    11.31
+   ],
+   "SPCU": [
+    1494457.508621,
+    11.37,
+    10.65,
+    11.1
+   ],
+   "SPUU": [
+    10406.458085,
+    188.6108,
+    181.51,
+    181.62
+   ],
+   "RKLX": [
+    3325650.433747,
+    9.6899,
+    8.59,
+    9.03
+   ],
+   "MSTU": [
+    17774502.081844,
+    5.24,
+    4.65,
+    4.65
+   ],
+   "USAR": [
+    53723557.728819,
+    5.73,
+    5.16,
+    5.41
+   ],
+   "AAL": [
+    55729579.037821,
+    13.0482,
+    12.64,
+    12.72
+   ],
+   "MU": [
+    42083412.080722,
+    806.34,
+    738.27,
+    739.65
+   ],
+   "SPCX": [
+    109517628.46333,
+    148.8274,
+    143.79,
+    146.95
+   ],
+   "SMST": [
+    261166.648743,
+    53.84,
+    47.685,
+    53.74
+   ],
+   "MEXX": [
+    2015.449214,
+    21.07,
+    20.5,
+    20.5301
+   ],
+   "AMZN": [
+    38399694.541286,
+    256.49,
+    250.69,
+    253.28
+   ],
+   "AAOI": [
+    8382510.408796,
+    36.8,
+    32.91,
+    32.97
+   ],
+   "ASTS": [
+    12677301.942055,
+    24.78,
+    22.78,
+    23.43
+   ],
+   "BEZ": [
+    3435293.330666,
+    4.46,
+    3.875,
+    4.38
+   ],
+   "LUNR": [
+    6589237.459199,
+    9.78,
+    9.015,
+    9.07
+   ],
+   "IRE": [
+    25075476.405523,
+    0.5232,
+    0.4046,
+    0.4436
+   ],
+   "AVGO": [
+    36493374.25153,
+    366.17,
+    348.07,
+    348.12
+   ],
+   "LABD": [
+    29294378.45044,
+    6.325,
+    5.85,
+    6.29
+   ],
+   "DUST": [
+    793930.120138,
+    45.64,
+    43.46,
+    45.56
+   ],
+   "STMX": [
+    1318.3368,
+    7.765,
+    7.0992,
+    7.0992
+   ],
+   "VRC": [
+    1891.781,
+    6.1,
+    5.43,
+    5.5867
+   ],
+   "PANW": [
+    6007045.86757,
+    452.33,
+    425.4,
+    430.13
+   ],
+   "SHPU": [
+    49684.605816,
+    19.2599,
+    17.69,
+    18.4928
+   ],
+   "WYFI": [
+    1017663.019545,
+    8.8,
+    8.195,
+    8.56
+   ],
+   "VIAV": [
+    3189697.755527,
+    33.21,
+    31.025,
+    31.07
+   ],
+   "AXTU": [
+    100866.7216,
+    5.9111,
+    4.78,
+    4.78
+   ],
+   "APPX": [
+    392257.462429,
+    22.68,
+    19.7238,
+    20.13
+   ],
+   "ARM": [
+    4094899.329521,
+    162.285,
+    151.58,
+    151.9
+   ],
+   "FGRU": [
+    267507.776708,
+    5.7559,
+    4.96,
+    5.405
+   ],
+   "APLX": [
+    526229.600996,
+    12.038,
+    9.725,
+    10.14
+   ],
+   "CEG": [
+    5641261.21914,
+    239.86,
+    225.755,
+    235.7
+   ],
+   "QCML": [
+    59171.828672,
+    11.9,
+    10.8,
+    10.8026
+   ],
+   "UMAC": [
+    1827918.671966,
+    10.86,
+    9.94,
+    10.15
+   ],
+   "WDC": [
+    6916211.127137,
+    327.78,
+    304.195,
+    315.35
+   ],
+   "EOSE": [
+    29606722.00212,
+    1.36,
+    1.16,
+    1.17
+   ],
+   "BTDL": [
+    401112.677046,
+    0.599999,
+    0.44,
+    0.5014
+   ],
+   "SKHL": [
+    1676244.703396,
+    4.05,
+    3.545,
+    3.55
+   ],
+   "DUSL": [
+    4842.768479,
+    66.24,
+    64.04,
+    64.04
+   ],
+   "IREZ": [
+    489932.202592,
+    35.6778,
+    28,
+    33.16
+   ],
+   "FNGU": [
+    3051796.279226,
+    21.071,
+    18.93,
+    18.95
+   ],
+   "UVIX": [
+    2506601.405157,
+    47.6437,
+    41.4,
+    47.26
+   ],
+   "SDP": [
+    7792.0372,
+    24.98,
+    24.2503,
+    24.6775
+   ],
+   "NVDB": [
+    488647.838897,
+    9.2646,
+    8.42,
+    8.42
+   ],
+   "CLS": [
+    1936408.26381,
+    212.6382,
+    200.8148,
+    201.17
+   ],
+   "XNDU": [
+    13150527.746999,
+    2.91,
+    2.435,
+    2.62
+   ],
+   "FBL": [
+    293723.150889,
+    27.4,
+    24.7,
+    24.77
+   ],
+   "CRCL": [
+    7512740.211654,
+    45.75,
+    43.1,
+    43.35
+   ],
+   "UBOT": [
+    9520.467079,
+    15.01,
+    14.52,
+    14.52
+   ],
+   "ASTX": [
+    460808.030508,
+    15.11,
+    12.83,
+    13.43
+   ],
+   "ZCSH": [
+    1188727.378588,
+    18.82,
+    17.295,
+    17.33
+   ],
+   "STM": [
+    5659084.942358,
+    41.64,
+    39.46,
+    39.57
+   ],
+   "BITU": [
+    7935396.987111,
+    4.4106,
+    4.26,
+    4.26
+   ],
+   "PDD": [
+    11257811.542923,
+    89.55,
+    85.91,
+    86.08
+   ],
+   "ZECX": [
+    76394.5718,
+    19.25,
+    16.15,
+    16.15
+   ],
+   "NETG": [
+    129780.083717,
+    18.8,
+    16.3,
+    16.3
+   ],
+   "SOUX": [
+    220707.563484,
+    1.3006,
+    1.11,
+    1.125
+   ],
+   "DRN": [
+    1182406.125492,
+    9.955,
+    9.62,
+    9.62
+   ],
+   "LLYX": [
+    46889.043108,
+    32.93,
+    31.95,
+    32.24
+   ],
+   "ANTU": [
+    555021.461036,
+    50.62,
+    40.76,
+    45.0649
+   ],
+   "TBT": [
+    269604.069609,
+    38,
+    37.41,
+    37.53
+   ],
+   "NBIZ": [
+    1263695.117617,
+    54,
+    46.2601,
+    53.17
+   ],
+   "XBI": [
+    7671195.323818,
+    159.56,
+    155.64,
+    155.89
+   ],
+   "AAOG": [
+    68386.834797,
+    8.6949,
+    7.02,
+    7.02
+   ],
+   "FNGG": [
+    3189.624877,
+    165,
+    154.53,
+    154.5617
+   ],
+   "UDOW": [
+    1753814.110025,
+    54.68,
+    52.48,
+    52.5
+   ],
+   "FIGR": [
+    6263141.239314,
+    27.71,
+    25.53,
+    26.73
+   ],
+   "RGTX": [
+    2285350.088262,
+    3.08,
+    2.63,
+    2.69
+   ],
+   "SPXS": [
+    7464433.501854,
+    31.47,
+    29.64,
+    31.46
+   ],
+   "AKAM": [
+    5038359.719398,
+    112.345,
+    107.62,
+    108.72
+   ],
+   "QLD": [
+    6386600.799563,
+    71.2,
+    67.23,
+    67.25
+   ],
+   "MSFU": [
+    2149402.746786,
+    26.55,
+    24.76,
+    24.79
+   ],
+   "ASML": [
+    1429801.507201,
+    1326.59,
+    1270.335,
+    1271.57
+   ],
+   "DRIP": [
+    733804.463254,
+    47.77,
+    45.61,
+    47.74
+   ],
+   "KRE": [
+    24236409.073828,
+    63.36,
+    61.51,
+    61.55
+   ],
+   "ARCX": [
+    16389.911107,
+    13.96,
+    11.2,
+    11.72
+   ],
+   "CRWX": [
+    125327.1787,
+    3.565,
+    2.82,
+    2.83
+   ],
+   "ANTY": [
+    2082217.749071,
+    11.7,
+    9.24,
+    10.69
+   ],
+   "CATG": [
+    58488.331505,
+    4.2504,
+    4.04,
+    4.05
+   ],
+   "CONL": [
+    26664737.018409,
+    1.3999,
+    1.26,
+    1.26
+   ],
+   "RDWU": [
+    554826.589377,
+    1.85,
+    1.48,
+    1.48
+   ],
+   "QS": [
+    14220589.935047,
+    2.84,
+    2.605,
+    2.69
+   ],
+   "EDC": [
+    59389.72285,
+    44.21,
+    41.89,
+    41.89
+   ],
+   "NFLU": [
+    184412.597664,
+    11.2,
+    9.94,
+    10.13
+   ],
+   "TYO": [
+    1411.84259,
+    14.39,
+    14.3,
+    14.325
+   ],
+   "ANSS": [
+    4336149.890206,
+    10.68,
+    9.51,
+    10.18
+   ],
+   "CIFU": [
+    2012587.998543,
+    1.06,
+    0.85,
+    0.9119
+   ],
+   "ADI": [
+    3656097.511937,
+    339.72,
+    326.69,
+    326.83
+   ],
+   "ERX": [
+    155264.378606,
+    89.76,
+    86.74,
+    87
+   ],
+   "SKF": [
+    53803.993911,
+    25.99,
+    25.165,
+    25.99
+   ],
+   "MUU": [
+    49817159.867873,
+    15.46,
+    13,
+    13.04
+   ],
+   "RAM": [
+    16036148.820031,
+    5.0986,
+    4.53,
+    4.54
+   ],
+   "TECL": [
+    1151778.767965,
+    85.56,
+    76.34,
+    76.38
+   ],
+   "BRK.B": [
+    4085338.216468,
+    564.2932,
+    560.4957,
+    561.38
+   ],
+   "SIMX": [
+    7013.3888,
+    3.255,
+    2.942,
+    2.942
+   ],
+   "PANG": [
+    22010.416425,
+    44.08,
+    39.51,
+    40.1344
+   ],
+   "BABA": [
+    7994150.116034,
+    87.2549,
+    84.9,
+    85.35
+   ],
+   "GOU": [
+    111782.9655,
+    15.01,
+    14.14,
+    14.1874
+   ],
+   "NOWX": [
+    6431.75718,
+    9.1663,
+    8.875,
+    9.1663
+   ],
+   "OPEN": [
+    82605241.198549,
+    1.0146,
+    0.92,
+    0.9215
+   ],
+   "UCTT": [
+    794764.903259,
+    36.045,
+    34.2601,
+    34.6
+   ],
+   "MVV": [
+    33071.091317,
+    76.11,
+    73.8,
+    73.81
+   ],
+   "MPWX": [
+    6563.0234,
+    12.4302,
+    11.03,
+    11.03
+   ],
+   "CRML": [
+    5815686.422176,
+    2.39,
+    2.17,
+    2.21
+   ],
+   "SSG": [
+    247676.214238,
+    35.7,
+    32.1875,
+    35.69
+   ],
+   "TSLG": [
+    20465710.978954,
+    4.43,
+    4.1,
+    4.26
+   ],
+   "PLTR": [
+    16934165.92322,
+    182.73,
+    175.78,
+    175.89
+   ],
+   "UGLD": [
+    91818.398574,
+    15.09,
+    14.7265,
+    14.79
+   ],
+   "BULZ": [
+    946013.012343,
+    18.92,
+    16.67,
+    16.67
+   ],
+   "ORCS": [
+    111401.82634,
+    38.92,
+    36.6,
+    38.3
+   ],
+   "GLWG": [
+    609649.956049,
+    5.11,
+    4.72,
+    4.72
+   ],
+   "UVXY": [
+    9429365.317037,
+    23.11,
+    20.8,
+    23.06
+   ],
+   "SPCQ": [
+    1058076.675824,
+    8.67,
+    8.08,
+    8.31
+   ],
+   "AMZU": [
+    702375.762534,
+    34.073011,
+    32.57,
+    33.2
+   ],
+   "ANTZ": [
+    3572003.232419,
+    11.72,
+    9.248,
+    10.68
+   ],
+   "AVL": [
+    1263190.568651,
+    34.44,
+    31.17,
+    31.17
+   ],
+   "HIBL": [
+    102181.167436,
+    50.335,
+    45.18,
+    45.22
+   ],
+   "APPC": [
+    1678.075258,
+    18.65,
+    16.5675,
+    16.5675
+   ],
+   "SNDK": [
+    102262744.027712,
+    94.48,
+    85.85,
+    86.2
+   ],
+   "NVDL": [
+    49997688.612494,
+    10,
+    9.08,
+    9.08
+   ],
+   "DOCN": [
+    1996289.630564,
+    80.802,
+    73.675,
+    75.55
+   ],
+   "NEBX": [
+    1400752.980639,
+    9.996,
+    8.6,
+    8.82
+   ],
+   "CLSK": [
+    17988839.793849,
+    4.73,
+    4.14,
+    4.25
+   ],
+   "NVTX": [
+    45404.3183,
+    17.064,
+    14.48,
+    14.52
+   ],
+   "GMEU": [
+    1165289.507436,
+    5.85,
+    5.275,
+    5.335
+   ],
+   "RAMZ": [
+    216982.547831,
+    17.82,
+    15.83,
+    17.81
+   ],
+   "SNDC": [
+    2155665.720844,
+    1.11,
+    0.931,
+    0.931
+   ],
+   "MRVU": [
+    158819.055259,
+    40.77,
+    34.8799,
+    34.927
+   ],
+   "IONZ": [
+    431424.928641,
+    19.76,
+    17.2006,
+    19.262
+   ],
+   "KEYS": [
+    2383902.119067,
+    308,
+    295.7217,
+    303.38
+   ],
+   "CRUS": [
+    650574.908468,
+    108.425,
+    105.470751,
+    106.41
+   ],
+   "PYPL": [
+    7240093.601293,
+    56.23,
+    54.37,
+    54.39
+   ],
+   "GEVG": [
+    54070.1107,
+    11.2,
+    10.38,
+    10.5797
+   ],
+   "GDXD": [
+    1506631.098892,
+    25.075,
+    23.37,
+    24.99
+   ],
+   "SPYU": [
+    903845.024239,
+    22.54,
+    20.78,
+    20.83
+   ],
+   "SH": [
+    5368641.150457,
+    35.59,
+    34.8812,
+    35.59
+   ],
+   "MSTR": [
+    23039911.616708,
+    62.62,
+    59,
+    59.05
+   ],
+   "GUSH": [
+    353219.635966,
+    30.8,
+    29.44,
+    29.45
+   ],
+   "FPS": [
+    4318170.704267,
+    22.6155,
+    21.16,
+    21.22
+   ],
+   "UBRL": [
+    70539.399957,
+    10.06,
+    9.57,
+    9.5953
+   ],
+   "SOFX": [
+    1085229.949192,
+    4.24,
+    3.8432,
+    3.8609
+   ],
+   "META": [
+    16390645.224622,
+    692.65,
+    657.19,
+    659.14
+   ],
+   "AIQU": [
+    15372.0217,
+    8.55,
+    7.6739,
+    7.6739
+   ],
+   "CSEX": [
+    32507.533242,
+    25.4699,
+    22.7,
+    22.765
+   ],
+   "MRNX": [
+    55839.229663,
+    170.33,
+    154.06,
+    155.038
+   ],
+   "COIN": [
+    7021172.166486,
+    99.605,
+    94,
+    94.69
+   ],
+   "METD": [
+    629911.08338,
+    13.7518,
+    13.1,
+    13.72
+   ],
+   "SPAX": [
+    2938437.429432,
+    8.81,
+    8.26,
+    8.59
+   ],
+   "UPRO": [
+    2182699.95175,
+    113.115,
+    106.41,
+    106.43
+   ],
+   "XLU": [
+    30215116.614431,
+    42.49,
+    41.93,
+    42.15
+   ],
+   "XRPT": [
+    187096.637949,
+    9.2,
+    8.735,
+    8.74
+   ],
+   "CLSX": [
+    107934.797264,
+    16.1,
+    12.4999,
+    13.1
+   ],
+   "SIMO": [
+    696168.662956,
+    155,
+    145.16,
+    145.41
+   ],
+   "AIBU": [
+    3868.463609,
+    38.86,
+    36.71,
+    36.71
+   ],
+   "SCO": [
+    2097566.689349,
+    22.425,
+    22,
+    22.4
+   ],
+   "XOP": [
+    3086271.975223,
+    159.3,
+    155.67,
+    155.69
+   ],
+   "SKHZ": [
+    259355.0299,
+    11.37,
+    10.64,
+    11.36
+   ],
+   "TBF": [
+    100283.027435,
+    25.45,
+    25.26,
+    25.29
+   ],
+   "BERZ": [
+    43032.7412,
+    26.82,
+    23.54,
+    26.82
+   ],
+   "QQQD": [
+    39958.1883,
+    13.53,
+    13.195,
+    13.53
+   ],
+   "SMUP": [
+    93203.581359,
+    0.3404,
+    0.2847,
+    0.3114
+   ],
+   "TECS": [
+    783401.563221,
+    87.83,
+    78.38,
+    87.83
+   ],
+   "AGQ": [
+    5205717.280113,
+    31.33,
+    29.57,
+    29.77
+   ],
+   "LOFD": [
+    225945.520572,
+    5.42,
+    5.0971,
+    5.21
+   ],
+   "PENG": [
+    1942722.295573,
+    38.08,
+    35.438,
+    35.48
+   ],
+   "LRCU": [
+    122652.793754,
+    7.5582,
+    6.74,
+    6.74
+   ],
+   "DIG": [
+    12372.148018,
+    58.225,
+    56.37,
+    56.37
+   ],
+   "MRNA": [
+    5640833.097416,
+    238.7,
+    226.64,
+    227.175
+   ],
+   "DDM": [
+    110104.969412,
+    56.3,
+    54.78,
+    54.78
+   ],
+   "ACLS": [
+    367229.955758,
+    103.48,
+    98.16,
+    98.255
+   ],
+   "IREN": [
+    85496065.082119,
+    12.575,
+    11.07,
+    11.54
+   ],
+   "TSLL": [
+    58429852.730354,
+    8.865,
+    8.2,
+    8.5
+   ],
+   "AMD": [
+    22604141.502958,
+    438.98,
+    407.78,
+    408.5
+   ],
+   "ANDD": [
+    25439623.43257,
+    7.045,
+    5.56,
+    6.41
+   ],
+   "PL": [
+    14900533.853654,
+    12.79,
+    11.3801,
+    11.78
+   ],
+   "SKHX": [
+    1721657.792442,
+    6.83,
+    5.97,
+    5.98
+   ],
+   "UGE": [
+    48577.648713,
+    21.24,
+    20.61,
+    20.79
+   ],
+   "METQ": [
+    148787.693448,
+    13.8806,
+    12.7,
+    13.85
+   ],
+   "PLTA": [
+    8812.5739,
+    18.27,
+    17.15,
+    17.165
+   ],
+   "SMHU": [
+    329456.6009,
+    8.16,
+    7.1,
+    7.1
+   ],
+   "LULU": [
+    3606647.097326,
+    97.498,
+    93.0233,
+    93.58
+   ],
+   "WANT": [
+    13672.456088,
+    37.76,
+    36.7,
+    36.73
+   ],
+   "SDOW": [
+    2560995.846838,
+    29.56,
+    28.385,
+    29.54
+   ],
+   "MVLL": [
+    5492261.875482,
+    9.83,
+    8.38,
+    8.385
+   ],
+   "SMCL": [
+    588859.268677,
+    4.62,
+    4.18,
+    4.18
+   ],
+   "GOOX": [
+    65009.754745,
+    42.03,
+    39.5,
+    39.5
+   ],
+   "ASMU": [
+    39896.8497,
+    15.9,
+    14.61,
+    14.62
+   ],
+   "AMZG": [
+    25246.8569,
+    14.42,
+    13.9599,
+    14.2
+   ],
+   "EUO": [
+    8942.8801,
+    35.43,
+    35.31,
+    35.4013
+   ],
+   "SKHY": [
+    15075506.229506,
+    132.72,
+    124.02,
+    124.14
+   ],
+   "XXRP": [
+    410858.789559,
+    8.37,
+    7.95,
+    7.96
+   ],
+   "SPXL": [
+    2225626.592281,
+    206.2,
+    193.9901,
+    194.11
+   ],
+   "AMKR": [
+    2663995.813121,
+    31.32,
+    29.66,
+    29.7
+   ],
+   "BB": [
+    12464893.223532,
+    11.04,
+    10.535,
+    10.66
+   ],
+   "AMZO": [
+    13248.683685,
+    12.971,
+    12.54,
+    12.75
+   ],
+   "KTUP": [
+    197410.322005,
+    2.1659,
+    2.01,
+    2.07
+   ],
+   "ACHR": [
+    27023761.382051,
+    3.245,
+    2.915,
+    2.97
+   ],
+   "KTOS": [
+    3428136.158267,
+    33.58,
+    32.22,
+    32.59
+   ],
+   "ALAB": [
+    4339119.678168,
+    199.9,
+    183.76,
+    184.34
+   ],
+   "LINT": [
+    97416.76668,
+    24.17,
+    21.2789,
+    21.2789
+   ],
+   "LULG": [
+    133163.7682,
+    3.49,
+    3.2923,
+    3.32
+   ],
+   "NTAP": [
+    1149002.059784,
+    168.44,
+    164.0643,
+    164.91
+   ],
+   "ENTG": [
+    2799690.962242,
+    144.55,
+    132.34,
+    132.69
+   ],
+   "GEV": [
+    3835375.935342,
+    726.59,
+    684.656,
+    703.58
+   ],
+   "AMZD": [
+    13397633.36604,
+    8.56,
+    8.3601,
+    8.48
+   ],
+   "IREC": [
+    34083.772635,
+    1.185,
+    0.950099,
+    1.05
+   ],
+   "FIXX": [
+    822.7078,
+    4.7852,
+    4.6607,
+    4.6607
+   ],
+   "MLP": [
+    19398.929388,
+    15.2,
+    14.28,
+    14.28
+   ],
+   "XYZ": [
+    3397463.133835,
+    76.36,
+    73.38,
+    73.38
+   ],
+   "BIDG": [
+    57096.442913,
+    3.34,
+    3.075,
+    3.08
+   ],
+   "VELL": [
+    65422.436155,
+    0.13,
+    0.1007,
+    0.102
+   ],
+   "STRL": [
+    584071.412003,
+    301.17,
+    285.51,
+    287
+   ],
+   "CSCL": [
+    27764.47741,
+    61.08,
+    56.47,
+    56.47
+   ],
+   "SKHU": [
+    545280.077431,
+    9.03,
+    7.88,
+    7.88
+   ],
+   "LEUX": [
+    7324.026504,
+    15.7266,
+    14.431,
+    15.25
+   ],
+   "VST": [
+    3833367.649644,
+    130.03,
+    125.3998,
+    127.6
+   ],
+   "GOLD": [
+    547319.181982,
+    40.18,
+    38.2,
+    38.24
+   ],
+   "U": [
+    10933085.23656,
+    54.1404,
+    49.61,
+    49.65
+   ],
+   "AXTC": [
+    18289.665744,
+    2.7,
+    2.18,
+    2.18
+   ],
+   "AMDG": [
+    34603.298377,
+    53.07,
+    46.4454,
+    46.4454
+   ],
+   "TXXH": [
+    7055.7025,
+    27.7,
+    27.04,
+    27.1416
+   ],
+   "TTDU": [
+    61279.052317,
+    13.545,
+    12.7801,
+    12.8249
+   ],
+   "ANS": [
+    3056544.19482,
+    11.71,
+    9.24,
+    10.68
+   ],
+   "OSCR": [
+    3925552.090743,
+    24.4025,
+    23.29,
+    23.44
+   ],
+   "HIMS": [
+    22523229.414322,
+    12.9152,
+    11.71,
+    12.05
+   ],
+   "SLON": [
+    96567.823349,
+    9.0301,
+    8.5893,
+    8.5893
+   ],
+   "TSMZ": [
+    230750.77586,
+    9.415,
+    9.08,
+    9.4036
+   ],
+   "DUOL": [
+    533654.050904,
+    168.9,
+    161.15,
+    161.4
+   ],
+   "CIFG": [
+    15056.657811,
+    21.52,
+    17.5599,
+    18.557
+   ],
+   "TTXU": [
+    19655.4245,
+    19.06,
+    17.62,
+    17.62
+   ],
+   "ANEL": [
+    30609.875782,
+    23.4,
+    20.25,
+    20.27
+   ],
+   "AMUU": [
+    121717.822037,
+    112.72,
+    97.66,
+    97.7344
+   ],
+   "GME": [
+    13016092.999013,
+    21.13,
+    20.03,
+    20.17
+   ],
+   "BULL": [
+    8418337.190585,
+    3.81,
+    3.65,
+    3.71
+   ],
+   "RXL": [
+    7150.203997,
+    65.21,
+    64.395,
+    64.59
+   ],
+   "EWV": [
+    5761.153003,
+    19.8399,
+    19.36,
+    19.8072
+   ],
+   "MPG": [
+    21085.475088,
+    18.875,
+    16.01,
+    16.9939
+   ],
+   "AMPX": [
+    4091616.370471,
+    7.4496,
+    6.8701,
+    6.94
+   ],
+   "ASTG": [
+    40451.235615,
+    8.5,
+    7.35,
+    7.74
+   ],
+   "CARD": [
+    4199.4708,
+    2.6304,
+    2.49,
+    2.6304
+   ],
+   "CRDO": [
+    6135614.347142,
+    92.26,
+    83.52,
+    83.7
+   ],
+   "INFH": [
+    88119.0805,
+    2.65,
+    2.3419,
+    2.3875
+   ],
+   "TSLI": [
+    6604.816457,
+    16.39,
+    15.4612,
+    15.8663
+   ],
+   "VRT": [
+    4331881.202568,
+    179.06,
+    170.25,
+    170.58
+   ],
+   "IBX": [
+    72004.332558,
+    23.55,
+    22.55,
+    22.55
+   ],
+   "BDC": [
+    478616.104683,
+    102.72,
+    100,
+    100.14
+   ],
+   "SARK": [
+    112082.490306,
+    29.235,
+    28.38,
+    29.2107
+   ],
+   "SOLT": [
+    387575.472202,
+    16.45,
+    15.5,
+    15.52
+   ],
+   "USLV": [
+    334383.012617,
+    6.3099,
+    5.97,
+    6.01
+   ],
+   "CART": [
+    1972939.321396,
+    56.9,
+    56.39,
+    56.44
+   ],
+   "VELO": [
+    1339406.039758,
+    3.04,
+    2.73,
+    2.73
+   ],
+   "CAT": [
+    2821293.408511,
+    545.505,
+    529.788,
+    532.2
+   ],
+   "FNGO": [
+    2390.556922,
+    115.46,
+    111.1898,
+    111.1898
+   ],
+   "AMKL": [
+    78461.81148,
+    1.86,
+    1.675,
+    1.675
+   ],
+   "HPE": [
+    19775040.010756,
+    43.655,
+    41.08,
+    41.45
+   ],
+   "FORM": [
+    1150924.843184,
+    79.75,
+    72.91,
+    72.98
+   ],
+   "FUTU": [
+    1060031.429843,
+    91.505,
+    88.33,
+    88.37
+   ],
+   "COZX": [
+    68606.406603,
+    20.67,
+    17.5032,
+    17.5054
+   ],
+   "QCMD": [
+    8961.9919,
+    18.2551,
+    17.51,
+    18.2551
+   ],
+   "GGLL": [
+    1455792.051685,
+    59.7148,
+    56.0501,
+    56.06
+   ],
+   "IBM": [
+    4969064.637196,
+    276.67,
+    270.01,
+    270.75
+   ],
+   "LABX": [
+    161903.87687,
+    26.48,
+    22.4801,
+    22.73
+   ],
+   "FCEL": [
+    5791386.02636,
+    8.27,
+    7.18,
+    7.47
+   ],
+   "FLYT": [
+    2276.299073,
+    38.49,
+    33.33,
+    34.1007
+   ],
+   "BMNG": [
+    224581.734792,
+    4.52,
+    4.1,
+    4.1572
+   ],
+   "INFQ": [
+    5863951.635347,
+    8.9725,
+    8.37,
+    8.48
+   ],
+   "VRTL": [
+    259855.341385,
+    10.0699,
+    9.15,
+    9.2
+   ],
+   "SKDD": [
+    2336167.299966,
+    7.93,
+    6.94,
+    7.93
+   ],
+   "IREG": [
+    837957.778692,
+    6.9095,
+    5.35,
+    5.8
+   ],
+   "RTX": [
+    4451472.377626,
+    207.02,
+    204.06,
+    205.13
+   ],
+   "WXET": [
+    9808.284946,
+    13.555,
+    13.26,
+    13.395
+   ],
+   "TSXU": [
+    73659.3437,
+    29.195,
+    26.25,
+    26.55
+   ],
+   "ADBG": [
+    1446968.0032,
+    2.75,
+    2.535,
+    2.55
+   ],
+   "BBAI": [
+    21587363.914283,
+    1.78,
+    1.58,
+    1.59
+   ],
+   "USAX": [
+    75974.944276,
+    13.47,
+    10.6,
+    11.8266
+   ],
+   "MPWR": [
+    744201.769786,
+    1377.545,
+    1283,
+    1288.3
+   ],
+   "ASMG": [
+    17897.626164,
+    24.19,
+    22.2741,
+    22.2741
+   ],
+   "ADBU": [
+    21926.39587,
+    15.5602,
+    14.4101,
+    14.419
+   ],
+   "EFU": [
+    8499.079,
+    8.2219,
+    8.06,
+    8.2219
+   ],
+   "NIO": [
+    92438415.255288,
+    2.89,
+    2.6289,
+    2.76
+   ],
+   "AAPD": [
+    16661104.479785,
+    10.38,
+    10.11,
+    10.345
+   ],
+   "BOEG": [
+    138068.097657,
+    6.05,
+    5.75,
+    5.84
+   ],
+   "FIX": [
+    385953.218282,
+    1123.12,
+    1089,
+    1091.75
+   ],
+   "PLU": [
+    245046.8076,
+    2.11,
+    1.73,
+    1.87
+   ],
+   "HUT": [
+    5315181.357892,
+    59.79,
+    52.9181,
+    53.91
+   ],
+   "GLW": [
+    6930742.88378,
+    104.5275,
+    100.21,
+    100.25
+   ],
+   "QSU": [
+    172066.295818,
+    1.2,
+    1.025,
+    1.075
+   ],
+   "MSFD": [
+    1673427.45259,
+    11.82,
+    11.43,
+    11.81
+   ],
+   "MQQQ": [
+    39450.170463,
+    181.04,
+    171.4,
+    171.7177
+   ],
+   "XPP": [
+    767.3019,
+    15.96,
+    15.5804,
+    15.5804
+   ],
+   "RMBC": [
+    1619.9714,
+    7.58,
+    6.7445,
+    6.7445
+   ],
+   "COIA": [
+    66891.921615,
+    2.09,
+    1.895,
+    1.895
+   ],
+   "RDW": [
+    13801923.779822,
+    6.9,
+    6.15,
+    6.18
+   ],
+   "XPEG": [
+    63493.4662,
+    2.08,
+    1.9923,
+    2.08
+   ],
+   "LITU": [
+    50274.635233,
+    5.86,
+    5.13,
+    5.13
+   ],
+   "TPL": [
+    465239.360877,
+    264.96,
+    254.888,
+    264.02
+   ],
+   "ETHD": [
+    282249.153327,
+    67.16,
+    63.1341,
+    67.16
+   ],
+   "NIOG": [
+    300048.514262,
+    3.5,
+    3.155,
+    3.25
+   ],
+   "GGLS": [
+    28044.670379,
+    72.87,
+    70.627,
+    72.87
+   ],
+   "ANTQ": [
+    1946725.128011,
+    9.36,
+    7.37,
+    8.54
+   ],
+   "MNGU": [
+    75481.4488,
+    15.49,
+    13.9,
+    13.91
+   ],
+   "LMTL": [
+    4339.48608,
+    40.4003,
+    39.7,
+    40.4003
+   ],
+   "XPEV": [
+    11815141.62021,
+    9.235,
+    8.9064,
+    9.22
+   ],
+   "FBX": [
+    261.7423,
+    33.75,
+    31.6258,
+    31.6258
+   ],
+   "UWTU": [
+    3527,
+    22.05,
+    21.63,
+    21.6787
+   ],
+   "JOBY": [
+    26370833.794637,
+    3.78,
+    3.5,
+    3.65
+   ],
+   "AVS": [
+    4356250.449605,
+    7.735,
+    7.345,
+    7.7228
+   ],
+   "NOK": [
+    44688269.435972,
+    7.8,
+    7.467,
+    7.49
+   ],
+   "XLFX": [
+    682.597,
+    26.55,
+    25.6048,
+    25.6048
+   ],
+   "DJT": [
+    8129740.222375,
+    3.36,
+    3.04,
+    3.05
+   ],
+   "CXRN": [
+    883.615758,
+    14.215,
+    14.01,
+    14.215
+   ],
+   "COTG": [
+    25063.993008,
+    15.76,
+    15.39,
+    15.45
+   ],
+   "HOOX": [
+    16529.6954,
+    11.6,
+    11.215,
+    11.215
+   ],
+   "OILD": [
+    39201.834723,
+    35.94,
+    33.91,
+    35.94
+   ],
+   "LMT": [
+    683614.160343,
+    612.1531,
+    600.61,
+    610.31
+   ],
+   "AMA": [
+    92150.94,
+    7.84,
+    7.1453,
+    7.1726
+   ],
+   "DXD": [
+    182770.014003,
+    39.75,
+    38.765,
+    39.72
+   ],
+   "SMCZ": [
+    172039.52695,
+    10.19,
+    9.21,
+    10.19
+   ],
+   "VLO": [
+    2432246.746693,
+    336.3,
+    327.25,
+    331.09
+   ],
+   "MAGX": [
+    40547.345385,
+    47.305,
+    44.97,
+    45.115
+   ],
+   "CEFD": [
+    913.5222,
+    15.62,
+    15.56,
+    15.5934
+   ],
+   "HUTG": [
+    314181.219166,
+    3.875,
+    3.05,
+    3.1738
+   ],
+   "HOOG": [
+    207244.843022,
+    10.35,
+    9.84,
+    9.92
+   ],
+   "AXTQ": [
+    296080.66008,
+    35.38,
+    28.395,
+    35.38
+   ],
+   "DAMD": [
+    3568187.844938,
+    11.21,
+    9.64,
+    11.17
+   ],
+   "CRMG": [
+    599412.450976,
+    3.92,
+    3.72,
+    3.74
+   ],
+   "FIG": [
+    13588390.38351,
+    15.9827,
+    14.912,
+    15.04
+   ],
+   "PDDL": [
+    38379.8886,
+    13.17,
+    12.13,
+    12.13
+   ],
+   "CBRX": [
+    102627.051389,
+    33.9243,
+    30,
+    30.18
+   ],
+   "UPSX": [
+    24892.366286,
+    16.84,
+    15,
+    15.04
+   ],
+   "UMC": [
+    11054625.244957,
+    13.1453,
+    12.36,
+    12.41
+   ],
+   "MSTP": [
+    418969.256709,
+    3.745,
+    3.33,
+    3.35
+   ],
+   "FPSX": [
+    12644.5408,
+    19.7299,
+    17.57,
+    17.9
+   ],
+   "MHX": [
+    329.595,
+    2.1,
+    1.9983,
+    1.9983
+   ],
+   "ETN": [
+    3152613.656015,
+    328.86,
+    317.41,
+    317.45
+   ],
+   "JBL": [
+    1237608.568771,
+    242.4,
+    232.9168,
+    233.47
+   ],
+   "CAMT": [
+    726288.142344,
+    87.7,
+    82.52,
+    83.79
+   ],
+   "ECHO": [
+    2032636.773145,
+    96.23,
+    93.39,
+    93.71
+   ],
+   "ULE": [
+    4412.8396,
+    10.9699,
+    10.9,
+    10.9
+   ],
+   "CIEN": [
+    4724581.868946,
+    260.9299,
+    236,
+    249.96
+   ],
+   "MTSI": [
+    1229001.546216,
+    240.54,
+    226.74,
+    231.4
+   ],
+   "STXX": [
+    62330.15575,
+    12.73,
+    11.29,
+    11.94
+   ],
+   "CIEG": [
+    64063.066425,
+    16.6299,
+    13.95,
+    15.34
+   ],
+   "QPUX": [
+    448444.407001,
+    5.22,
+    4.7,
+    4.93
+   ],
+   "MDY": [
+    539009.153777,
+    650.78,
+    639.92,
+    639.92
+   ],
+   "BAIG": [
+    22835.481883,
+    4.21,
+    3.3612,
+    3.3612
+   ],
+   "TSLS": [
+    101191.49788,
+    53.985,
+    51.77,
+    52.97
+   ],
+   "UNH": [
+    5845204.808556,
+    343.99,
+    337.31,
+    339.82
+   ],
+   "QUBT": [
+    7111650.867975,
+    5.6635,
+    5.235,
+    5.28
+   ],
+   "FUTG": [
+    281239.879304,
+    2.465,
+    2.3,
+    2.305
+   ],
+   "KLAG": [
+    19110.182658,
+    12.552,
+    11.2,
+    11.2031
+   ],
+   "QBTZ": [
+    189820.653663,
+    28.625,
+    24.58,
+    28.017
+   ],
+   "MRAL": [
+    446772.777138,
+    4.76,
+    3.74,
+    4.07
+   ],
+   "AEHR": [
+    977020.564893,
+    47.45,
+    43.21,
+    43.27
+   ],
+   "ARMG": [
+    511518.732844,
+    5.21,
+    4.55,
+    4.55
+   ],
+   "BOEU": [
+    147479.1032,
+    15.28,
+    14.5,
+    14.7
+   ],
+   "PATX": [
+    3171.863154,
+    18.44,
+    17.4,
+    17.48
+   ],
+   "FIGG": [
+    54260.004042,
+    7.432,
+    6.6,
+    6.6974
+   ],
+   "EFO": [
+    1715.093517,
+    62.985,
+    61.8,
+    61.8
+   ],
+   "TSEG": [
+    51424.5445,
+    1.86,
+    1.62,
+    1.62
+   ],
+   "QBER": [
+    19083.5022,
+    24.62,
+    24.44,
+    24.5755
+   ],
+   "XSEM": [
+    9118.483951,
+    9.25,
+    8.4701,
+    8.4701
+   ],
+   "CIEX": [
+    6372.294673,
+    26.5099,
+    23.58,
+    24.348
+   ],
+   "BRZL": [
+    8765.571,
+    10.9,
+    10.64,
+    10.64
+   ],
+   "TEMT": [
+    70326.090729,
+    15.6,
+    14.427,
+    14.49
+   ],
+   "ASTT": [
+    16644.037766,
+    2.08,
+    1.78,
+    1.86
+   ],
+   "SOFC": [
+    2357,
+    9.8601,
+    9.32,
+    9.3211
+   ],
+   "MIC": [
+    44608.3134,
+    7.03,
+    5.9501,
+    5.99
+   ],
+   "RKX": [
+    4146.2931,
+    6.239,
+    5.8,
+    5.9135
+   ],
+   "PENU": [
+    10991.6089,
+    6.4391,
+    5.6542,
+    5.6542
+   ],
+   "STXU": [
+    133594.485,
+    3.7699,
+    3.48,
+    3.545
+   ],
+   "PUR": [
+    65648.3155,
+    9.4798,
+    8.695,
+    8.7915
+   ],
+   "BBUL": [
+    35652.9621,
+    17.9,
+    16.56,
+    16.8041
+   ],
+   "MRVQ": [
+    23633.5931,
+    26.02,
+    22.075,
+    26.02
+   ],
+   "XOVL": [
+    1352.2121,
+    16.58,
+    16.1258,
+    16.1258
+   ],
+   "STXL": [
+    75301.371855,
+    9.82,
+    9.0009,
+    9.1386
+   ],
+   "RVNL": [
+    75498.616116,
+    13.1,
+    11.88,
+    12.1109
+   ],
+   "BTCU": [
+    116148.098892,
+    7.93,
+    7.6775,
+    7.69
+   ],
+   "QUBX": [
+    31182.869253,
+    10.19,
+    8.824,
+    8.928
+   ],
+   "P": [
+    2411596.6289,
+    109.95,
+    104.935,
+    107.22
+   ],
+   "AALG": [
+    30201.281844,
+    9.0894,
+    8.58,
+    8.6779
+   ],
+   "ALA": [
+    20226.046574,
+    3.19,
+    2.74,
+    2.74
+   ],
+   "TSMU": [
+    88086.45614,
+    37.61,
+    34.98,
+    34.9877
+   ],
+   "QNTU": [
+    29194.426551,
+    72.805,
+    64.55,
+    66
+   ],
+   "KATT": [
+    10187.442077,
+    7.295,
+    6.805,
+    6.84
+   ],
+   "SMN": [
+    4067.2967,
+    21.27,
+    20.735,
+    21.27
+   ],
+   "UUUG": [
+    12008.378059,
+    11.47,
+    10.42,
+    10.7
+   ],
+   "NRGU": [
+    23206.5693,
+    39.19,
+    36.94,
+    36.9594
+   ],
+   "BULG": [
+    2140.3755,
+    7.515,
+    7.22,
+    7.3057
+   ],
+   "AVXX": [
+    79553.98706,
+    15.6,
+    13.86,
+    14.13
+   ],
+   "PUL": [
+    1450.408399,
+    35,
+    33.02,
+    33.5839
+   ],
+   "ISUL": [
+    6888.050896,
+    16.28,
+    15.855,
+    15.9779
+   ],
+   "RMBX": [
+    2161.370175,
+    28.88,
+    25.36,
+    25.36
+   ],
+   "URSP": [
+    12743.916014,
+    47.6999,
+    46.44,
+    46.45
+   ],
+   "ORAC": [
+    60837.074587,
+    9.733,
+    8.72,
+    8.9294
+   ],
+   "GFSG": [
+    298889.4731,
+    1.98,
+    1.8,
+    1.8
+   ],
+   "MVRL": [
+    83681.4301,
+    8.01,
+    7.69,
+    7.8751
+   ],
+   "SETH": [
+    3287.818025,
+    53.8,
+    52.831,
+    53.8
+   ],
+   "IONC": [
+    13862.68708,
+    5.039,
+    4.5898,
+    4.5898
+   ],
+   "WDCC": [
+    29707.604102,
+    5.36,
+    5,
+    5.0352
+   ],
+   "FNG": [
+    20401.3014,
+    2.63,
+    2.2061,
+    2.2061
+   ],
+   "CONX": [
+    215152.736963,
+    1.6999,
+    1.535,
+    1.5404
+   ],
+   "CRD": [
+    40376.542827,
+    2.04,
+    1.69,
+    1.69
+   ],
+   "BRKU": [
+    7890.63772,
+    27.59,
+    27.3,
+    27.3
+   ],
+   "AAPE": [
+    5330.819249,
+    16.4,
+    15.665,
+    15.805
+   ],
+   "MEMT": [
+    10344.4,
+    24.93,
+    22.84,
+    22.84
+   ],
+   "BDCX": [
+    788.7186,
+    17.29,
+    16.99,
+    17.2003
+   ],
+   "GLX": [
+    17068.3837,
+    1.555,
+    1.385,
+    1.39
+   ],
+   "STLL": [
+    39130.336374,
+    3.3999,
+    3.0816,
+    3.0816
+   ],
+   "SNOU": [
+    33392.626741,
+    43.175,
+    39.3401,
+    40.95
+   ],
+   "CSCS": [
+    48480.31,
+    12.235,
+    11.74,
+    12.235
+   ],
+   "LNOK": [
+    3951.2438,
+    7.98,
+    7.4787,
+    7.4787
+   ],
+   "ETU": [
+    92354.422323,
+    2.18,
+    2.065,
+    2.07
+   ],
+   "AMPU": [
+    34837.95363,
+    0.8801,
+    0.76,
+    0.7877
+   ],
+   "AMDC": [
+    5148.920914,
+    11.38,
+    10.0169,
+    10.0169
+   ],
+   "AVGC": [
+    3797.6113,
+    19.55,
+    18.0992,
+    18.0992
+   ],
+   "XOMX": [
+    2024.21424,
+    34.7879,
+    33.9147,
+    33.9147
+   ],
+   "MRVX": [
+    22244.3928,
+    8.6101,
+    7.6,
+    7.6
+   ],
+   "OUSL": [
+    203073.216,
+    5.43,
+    4.41,
+    4.48
+   ],
+   "MXLL": [
+    28595.982373,
+    3.6913,
+    3.077,
+    3.077
+   ],
+   "BNKU": [
+    14302.741,
+    22.34,
+    20.9,
+    20.96
+   ],
+   "PYPG": [
+    4885.777489,
+    7.48,
+    7.093,
+    7.093
+   ],
+   "SEF": [
+    20485.2955,
+    31.59,
+    31.11,
+    31.59
+   ],
+   "SRS": [
+    5690.630064,
+    40.91,
+    40.33,
+    40.91
+   ],
+   "SMU": [
+    21058.353456,
+    10.07,
+    8.52,
+    9.2461
+   ],
+   "ONTX": [
+    6701.4558,
+    4.6,
+    4.16,
+    4.16
+   ],
+   "TBX": [
+    4148.2145,
+    29.1201,
+    29.031,
+    29.0546
+   ],
+   "EPV": [
+    19699.356582,
+    20.33,
+    19.9225,
+    20.33
+   ],
+   "TSMG": [
+    30358.137608,
+    21.213,
+    19.75,
+    19.75
+   ],
+   "OSCX": [
+    10873.0084,
+    18.47,
+    17.0659,
+    17.0659
+   ],
+   "SITX": [
+    9819.4655,
+    7.47,
+    6.5,
+    6.5
+   ],
+   "OCNL": [
+    5280.3595,
+    7.05,
+    6.2411,
+    6.2411
+   ],
+   "AXTL": [
+    14970.1526,
+    17.19,
+    13.92,
+    13.92
+   ],
+   "SMTG": [
+    26307.316822,
+    3.159,
+    2.8797,
+    2.8797
+   ],
+   "LRCC": [
+    18580.051,
+    4.9952,
+    4.515,
+    4.515
+   ],
+   "BIB": [
+    6957.726649,
+    61.45,
+    60.2601,
+    60.5299
+   ],
+   "SMCC": [
+    4531.26531,
+    9.72,
+    8.8543,
+    8.8543
+   ],
+   "EURL": [
+    7071.03589,
+    36.85,
+    35.8601,
+    35.8601
+   ],
+   "TAWN": [
+    21173.6289,
+    8.22,
+    7.53,
+    7.53
+   ],
+   "STLU": [
+    14371.8013,
+    6.01,
+    5.84,
+    5.84
+   ],
+   "NVC": [
+    1524.732911,
+    8.7,
+    8.0455,
+    8.0455
+   ],
+   "UYG": [
+    25920.048323,
+    85.62,
+    83.1727,
+    83.1727
+   ],
+   "DULL": [
+    1265.54792,
+    87.3203,
+    85.75,
+    87.3203
+   ],
+   "EEV": [
+    10366.902007,
+    14.08,
+    13.6001,
+    14.06
+   ],
+   "URAA": [
+    58593.364517,
+    10.45,
+    10.05,
+    10.05
+   ],
+   "MIDU": [
+    41951.176285,
+    54.925,
+    52.19,
+    52.19
+   ],
+   "REW": [
+    33686.960283,
+    30.58,
+    28.4101,
+    30.55
+   ],
+   "CIFC": [
+    8414.276734,
+    0.80921,
+    0.7201,
+    0.7201
+   ],
+   "ADIU": [
+    593.7978,
+    7.41,
+    7.002,
+    7.002
+   ],
+   "SLVK": [
+    18082,
+    40.6,
+    37.62,
+    37.62
+   ],
+   "QUAT": [
+    4807,
+    26.35,
+    23.73,
+    24.32
+   ],
+   "HIMC": [
+    7697.0526,
+    2.17,
+    1.95,
+    2.0567
+   ],
+   "TTMX": [
+    4448.4314,
+    22.9329,
+    20.67,
+    20.67
+   ],
+   "SIJ": [
+    1744.1991,
+    19.7901,
+    19.412,
+    19.7901
+   ],
+   "FCEX": [
+    1640,
+    14.53,
+    11.48,
+    12.48
+   ],
+   "MCHG": [
+    23111.6201,
+    4.15,
+    3.7466,
+    3.7466
+   ],
+   "SOFA": [
+    52588.324,
+    6.5,
+    5.92,
+    5.9372
+   ],
+   "CIR": [
+    1208.9437,
+    7.74,
+    7.1215,
+    7.1215
+   ],
+   "WTIU": [
+    3717.5371,
+    16.7095,
+    15.9058,
+    15.9058
+   ],
+   "MYY": [
+    24625.331974,
+    16.55,
+    16.305,
+    16.55
+   ],
+   "SPOG": [
+    12180.006718,
+    10.52,
+    9.8,
+    10.0581
+   ],
+   "SUIL": [
+    5214.193486,
+    2.8,
+    2.5796,
+    2.5796
+   ],
+   "UCTX": [
+    38163.877624,
+    1.1699,
+    1.1,
+    1.1
+   ],
+   "PILL": [
+    28498.948679,
+    16.56,
+    15.975,
+    16.3622
+   ],
+   "TARK": [
+    7340.6443,
+    32.0227,
+    30.33,
+    30.4124
+   ],
+   "TPOR": [
+    17204.39976,
+    29.4674,
+    28.09,
+    28.09
+   ],
+   "BRKL": [
+    1221.9249,
+    29.11,
+    28.9866,
+    28.9866
+   ],
+   "SPAT": [
+    4943.698,
+    22.5199,
+    21.36,
+    21.98
+   ],
+   "AAPB": [
+    11623.514287,
+    44.09,
+    41.891,
+    42.3819
+   ],
+   "TSXD": [
+    13272.319455,
+    6.66,
+    6,
+    6.66
+   ],
+   "SNAG": [
+    30592.5429,
+    5.06,
+    4.48,
+    4.5408
+   ],
+   "UNX": [
+    6073.985825,
+    33.9,
+    29.06,
+    29.06
+   ],
+   "EUVX": [
+    11121.907624,
+    6.39,
+    5.77,
+    5.77
+   ],
+   "JOBX": [
+    9583.870729,
+    14.4,
+    13,
+    13.5118
+   ],
+   "YCS": [
+    7731.60507,
+    57.9,
+    57.7701,
+    57.8277
+   ],
+   "BIS": [
+    10230.60798,
+    10.01,
+    9.88,
+    9.9558
+   ],
+   "SMDD": [
+    998.7341,
+    19.3655,
+    18.56,
+    19.3655
+   ],
+   "ASMZ": [
+    6392.2453,
+    10.41,
+    9.6234,
+    9.6234
+   ],
+   "AKAL": [
+    3436.9186,
+    17.282,
+    16.4129,
+    16.4129
+   ],
+   "BABU": [
+    54252.845223,
+    5.33,
+    5.13,
+    5.1798
+   ],
+   "SMRX": [
+    2367.8073,
+    1.65,
+    1.43,
+    1.5507
+   ],
+   "TERC": [
+    474.2567,
+    6.27,
+    5.7666,
+    5.7666
+   ],
+   "BEC": [
+    8980.050368,
+    5.65,
+    5.11,
+    5.1655
+   ],
+   "TWSC": [
+    486.54449,
+    12.56,
+    11.7789,
+    11.7789
+   ],
+   "GEVC": [
+    2350.276506,
+    9.21,
+    8.79,
+    8.8248
+   ],
+   "QUA": [
+    509.7759,
+    2.88,
+    2.61,
+    2.6431
+   ],
+   "APHG": [
+    1714,
+    11.28,
+    10.3971,
+    10.3971
+   ],
+   "UMCX": [
+    8280.2154,
+    4.33,
+    4.0716,
+    4.0716
+   ],
+   "QQUP": [
+    12058.419179,
+    45.42,
+    43.5608,
+    43.5608
+   ],
+   "ACMM": [
+    996.1426,
+    2.2401,
+    2.0031,
+    2.0031
+   ],
+   "ECHX": [
+    1944.326428,
+    8.0508,
+    7.73,
+    7.7815
+   ],
+   "REK": [
+    21438.9343,
+    15.905,
+    15.725,
+    15.905
+   ],
+   "GRAG": [
+    39941.7094,
+    3.4165,
+    3.28,
+    3.29
+   ],
+   "NATX": [
+    1402,
+    61.63,
+    56.57,
+    59.04
+   ],
+   "AIQD": [
+    22171.850115,
+    60.5542,
+    51.72,
+    60.5542
+   ],
+   "PLUL": [
+    25055.5967,
+    1.575,
+    1.38,
+    1.4851
+   ],
+   "LITC": [
+    6667.6465,
+    8.35,
+    7.5355,
+    7.5355
+   ],
+   "MLPR": [
+    2479.3838,
+    62.8083,
+    62.08,
+    62.4989
+   ],
+   "CDNG": [
+    1574.0986,
+    8.11,
+    7.8687,
+    7.8687
+   ],
+   "FDRX": [
+    421,
+    18.45,
+    17.6599,
+    17.6599
+   ],
+   "AMAA": [
+    767.2003,
+    28.28,
+    27.8427,
+    27.8427
+   ],
+   "QQQP": [
+    2048.9352,
+    172.08,
+    161.705,
+    161.705
+   ],
+   "FOMG": [
+    986.455,
+    19.41,
+    16.6239,
+    16.6239
+   ],
+   "SKYU": [
+    667.883,
+    41.13,
+    39.1853,
+    39.1853
+   ],
+   "EO": [
+    33677.294995,
+    0.5465,
+    0.43,
+    0.43
+   ],
+   "ACHX": [
+    1405.9762,
+    7.65,
+    7.0644,
+    7.0644
+   ],
+   "NBIC": [
+    22668.644832,
+    1.89,
+    1.68,
+    1.715
+   ],
+   "RAML": [
+    36679.5607,
+    5.3,
+    4.72,
+    4.72
+   ],
+   "MNGB": [
+    216.0001,
+    41.1723,
+    38.61,
+    41.1723
+   ],
+   "MSFC": [
+    163.8073,
+    35.2,
+    33.3969,
+    33.3969
+   ],
+   "XEUR": [
+    1229,
+    21.35,
+    20.85,
+    20.85
+   ],
+   "MNGZ": [
+    337.7431,
+    14.02,
+    13.1591,
+    13.1591
+   ],
+   "HOOC": [
+    3200.2857,
+    6.56,
+    6.4799,
+    6.4799
+   ],
+   "RIVC": [
+    9334,
+    10.62,
+    9.9504,
+    9.9504
+   ],
+   "UPAL": [
+    2495.3622,
+    10.1,
+    9.7886,
+    9.7886
+   ],
+   "VLOX": [
+    3057,
+    22.56,
+    21.89,
+    22.0947
+   ],
+   "VYLD": [
+    1410.9247,
+    29.88,
+    29.5933,
+    29.5933
+   ],
+   "XLVX": [
+    326.5922,
+    35.5,
+    35.3081,
+    35.3081
+   ],
+   "XKRE": [
+    1454.7009,
+    19.27,
+    18.46,
+    18.46
+   ],
+   "CRDX": [
+    5298.675744,
+    2.8674,
+    2.6583,
+    2.6583
+   ],
+   "JETU": [
+    1197.8093,
+    23.03,
+    22.278,
+    22.278
+   ],
+   "JBLG": [
+    7383.615893,
+    6.25,
+    5.8197,
+    5.8197
+   ],
+   "DUOG": [
+    891.867138,
+    61.1,
+    58.3092,
+    58.3092
+   ],
+   "UMDD": [
+    5325.698523,
+    27.27,
+    26.26,
+    26.26
+   ],
+   "UPV": [
+    735.5097,
+    85.94,
+    84.15,
+    84.15
+   ],
+   "UCOP": [
+    785.815521,
+    25.4999,
+    24.8347,
+    24.8347
+   ],
+   "CCPX": [
+    347,
+    17.29,
+    17.1298,
+    17.1298
+   ],
+   "XLUX": [
+    365.3021,
+    22.23,
+    22.1859,
+    22.1859
+   ],
+   "FXP": [
+    1940.2748,
+    26.1395,
+    25.89,
+    26.1395
+   ],
+   "RTXG": [
+    2174.5253,
+    25.009,
+    24.505,
+    24.6103
+   ],
+   "XLBX": [
+    120,
+    21.82,
+    21.2825,
+    21.2825
+   ],
+   "UPLT": [
+    867.819,
+    12,
+    11.7536,
+    11.7536
+   ],
+   "XLKX": [
+    322.3062,
+    14.12,
+    13.2372,
+    13.2372
+   ],
+   "APHU": [
+    293.9097,
+    19.11,
+    17.738,
+    17.738
+   ],
+   "ETHK": [
+    6389.894078,
+    46.7899,
+    43.3609,
+    43.3609
+   ],
+   "TBXU": [
+    3533.0237,
+    43.415,
+    42.5,
+    42.8269
+   ],
+   "SKHQ": [
+    9656.9,
+    11.5493,
+    10.619,
+    11.5493
+   ],
+   "AVAZ": [
+    5459.353,
+    4.27,
+    4.085,
+    4.085
+   ],
+   "XYZG": [
+    499.627,
+    13.99,
+    13.1,
+    13.1424
+   ],
+   "BNKD": [
+    1263.346011,
+    49.675,
+    47.335,
+    49.3038
+   ],
+   "TXNU": [
+    15501.60642,
+    37.9,
+    34.9524,
+    34.9524
+   ],
+   "TPEI": [
+    274.9743,
+    52.8784,
+    49.59,
+    52.8784
+   ],
+   "ENTL": [
+    1617.6106,
+    5.67,
+    4.9876,
+    4.9876
+   ],
+   "NVTC": [
+    3933.048,
+    3.02,
+    2.8034,
+    2.8034
+   ],
+   "DWTS": [
+    232,
+    28.1039,
+    27.55,
+    28.1039
+   ],
+   "QQXL": [
+    545.282761,
+    40.6099,
+    38.8272,
+    38.8272
+   ],
+   "ONG": [
+    24541.6423,
+    2.64,
+    2.51,
+    2.51
+   ],
+   "KRWX": [
+    1659.1858,
+    8.045,
+    7.6589,
+    7.6589
+   ],
+   "XQTM": [
+    1677.3237,
+    6.6,
+    6.293,
+    6.293
+   ],
+   "FLYD": [
+    1822.2219,
+    44.43,
+    42.615,
+    44.43
+   ],
+   "BZQ": [
+    5067.12799,
+    24.0235,
+    23.782,
+    23.9647
+   ],
+   "ARMA": [
+    995.609312,
+    3.52,
+    3.1848,
+    3.1848
+   ],
+   "UYM": [
+    2324.212847,
+    27.21,
+    26.75,
+    26.75
+   ],
+   "BEGS": [
+    1075.7614,
+    8.08,
+    7.97,
+    7.97
+   ],
+   "COHC": [
+    4924.488788,
+    8.69,
+    7.9607,
+    7.9607
+   ],
+   "TXXD": [
+    3073.2609,
+    10.09,
+    9.8696,
+    9.8696
+   ],
+   "OKLC": [
+    2216.079601,
+    2.125,
+    1.9926,
+    2.0474
+   ],
+   "QQDN": [
+    950.1668,
+    27.2537,
+    26.77,
+    27.2537
+   ],
+   "MTSG": [
+    33045.3927,
+    3.23,
+    3.0478,
+    3.0478
+   ],
+   "GLDU": [
+    988.31236,
+    44.9701,
+    44.8428,
+    44.8428
+   ],
+   "MZZ": [
+    3540.7808,
+    27.81,
+    27.36,
+    27.78
+   ],
+   "XLPD": [
+    21768.866,
+    38.45,
+    38.24,
+    38.45
+   ],
+   "KEYX": [
+    535.0481,
+    15.46,
+    15.3897,
+    15.3897
+   ],
+   "UBR": [
+    5259.7923,
+    19.0383,
+    18.85,
+    19.0383
+   ],
+   "TPLX": [
+    563.2571,
+    10.926,
+    10.42,
+    10.926
+   ],
+   "SDD": [
+    899.5653,
+    10.1375,
+    10.08,
+    10.1375
+   ],
+   "XLEX": [
+    126.9562,
+    23.69,
+    23.6439,
+    23.6439
+   ],
+   "WLDU": [
+    1129.2111,
+    14,
+    13.9327,
+    13.9327
+   ],
+   "NXPG": [
+    849.1108,
+    7.61,
+    7.33,
+    7.33
+   ],
+   "APMI": [
+    1988.4402,
+    4.81,
+    4.7331,
+    4.7331
+   ],
+   "RDDC": [
+    166.7215,
+    3.5834,
+    3.55,
+    3.5834
+   ],
+   "LTL": [
+    1735.931454,
+    22.715,
+    22.449,
+    22.4529
+   ],
+   "LWLX": [
+    53.28865,
+    9.9972,
+    9.96,
+    9.9972
+   ],
+   "EQQQ": [
+    1438.027688,
+    33.51,
+    32.9518,
+    32.9518
+   ],
+   "LQDD": [
+    410.7818,
+    50.9987,
+    50.86,
+    50.9987
+   ],
+   "HYGU": [
+    910.976,
+    21.85,
+    21.81,
+    21.85
+   ],
+   "JPND": [
+    120,
+    60.0341,
+    59.05,
+    60.0341
+   ],
+   "JPNU": [
+    316.4765,
+    17.12,
+    16.8313,
+    16.8313
+   ],
+   "EMXX": [
+    1976.989,
+    17.23,
+    17.0923,
+    17.0923
+   ],
+   "UNHU": [
+    500.845924,
+    33.925,
+    33.79,
+    33.79
+   ],
+   "SMHD": [
+    203.214076,
+    56.3466,
+    53.145,
+    56.3466
+   ],
+   "XAGI": [
+    703.8957,
+    11.81,
+    11.483,
+    11.483
+   ],
+   "ONDC": [
+    888.441017,
+    3.55,
+    3.4455,
+    3.4455
+   ],
+   "AMKX": [
+    516.3566,
+    2.91,
+    2.8276,
+    2.8276
+   ],
+   "MPWC": [
+    511.5283,
+    17.81,
+    17.2383,
+    17.2383
+   ],
+   "SBB": [
+    731.5259,
+    24.989,
+    24.925,
+    24.9711
+   ],
+   "UUUC": [
+    136.9295,
+    3.08,
+    3.08,
+    3.08
+   ],
+   "EZJ": [
+    97.414182,
+    52.7039,
+    52.7039,
+    52.7039
+   ],
+   "FLYU": [
+    95.3718,
+    35.5031,
+    35.5031,
+    35.5031
+   ],
+   "UJB": [
+    39.8509,
+    73.0319,
+    73.0319,
+    73.0319
+   ],
+   "CARU": [
+    13.8751,
+    16.831,
+    16.831,
+    16.831
+   ],
+   "BABC": [
+    8,
+    13.1727,
+    13.1727,
+    13.1727
+   ],
+   "TEXU": [
+    319.5725,
+    23.6508,
+    23.6508,
+    23.6508
+   ],
+   "ACLZ": [
+    10,
+    5.8016,
+    5.8016,
+    5.8016
+   ],
+   "PYPU": [
+    203.9109,
+    27.216,
+    27.216,
+    27.216
+   ],
+   "NFX": [
+    78.0464,
+    13.8062,
+    13.8062,
+    13.8062
+   ],
+   "KEYG": [
+    93,
+    8.7175,
+    8.7175,
+    8.7175
+   ],
+   "PLTL": [
+    26.7091,
+    53.3745,
+    53.3745,
+    53.3745
+   ],
+   "XLCU": [
+    226,
+    21.8495,
+    21.8495,
+    21.8495
+   ],
+   "XPAV": [
+    12.3,
+    18.4498,
+    18.4498,
+    18.4498
+   ],
+   "XLIX": [
+    36.109,
+    20.1631,
+    20.1631,
+    20.1631
+   ],
+   "LASC": [
+    38.284,
+    4.7923,
+    4.7923,
+    4.7923
+   ],
+   "XLPU": [
+    397.3072,
+    29.2396,
+    29.2396,
+    29.2396
+   ],
+   "XTAI": [
+    16.589671,
+    11.2584,
+    11.2584,
+    11.2584
+   ],
+   "USGX": [
+    16.737,
+    16.9847,
+    16.9847,
+    16.9847
+   ],
+   "COIX": [
+    14.9532,
+    8.02,
+    8.02,
+    8.02
+   ],
+   "TAJX": [
+    10.0448,
+    28.4911,
+    28.4911,
+    28.4911
+   ],
+   "JOBC": [
+    56.7964,
+    4.0396,
+    4.0396,
+    4.0396
+   ],
+   "XW": [
+    16.0782,
+    18.4432,
+    18.4432,
+    18.4432
+   ],
+   "BRZX": [
+    6,
+    14.8722,
+    14.8722,
+    14.8722
+   ],
+   "CAMC": [
+    10.1939,
+    4.3507,
+    4.3507,
+    4.3507
+   ],
+   "RGTC": [
+    28.44887,
+    6.9614,
+    6.9614,
+    6.9614
+   ],
+   "USX": [
+    12.4905,
+    20.0539,
+    20.0539,
+    20.0539
+   ],
+   "XLPX": [
+    34.5431,
+    28.4639,
+    28.4639,
+    28.4639
+   ],
+   "USLX": [
+    28.5244,
+    19.9915,
+    19.9915,
+    19.9915
+   ],
+   "WEBX": [
+    14.0345,
+    13.644,
+    13.644,
+    13.644
+   ],
+   "OILY": [
+    85,
+    41.6541,
+    41.6541,
+    41.6541
+   ],
+   "UPSC": [
+    8,
+    4.865,
+    4.865,
+    4.865
+   ],
+   "XLCD": [
+    8.7066,
+    48.5488,
+    48.5488,
+    48.5488
+   ],
+   "LRNX": [
+    10.0416,
+    19.8986,
+    19.8986,
+    19.8986
+   ],
+   "XBIX": [
+    17.1163,
+    33.0526,
+    33.0526,
+    33.0526
+   ],
+   "IOSX": [
+    12.8725,
+    32.4301,
+    32.4301,
+    32.4301
+   ],
+   "TEMC": [
+    178.083,
+    13.3172,
+    13.3172,
+    13.3172
+   ],
+   "BNMC": [
+    32.419,
+    10.0558,
+    10.0558,
+    10.0558
+   ],
+   "ONX": [
+    183,
+    24.1486,
+    24.1486,
+    24.1486
+   ],
+   "NVOC": [
+    16.9234,
+    14.8113,
+    14.8113,
+    14.8113
+   ],
+   "XIWC": [
+    12.0564,
+    16.1277,
+    16.1277,
+    16.1277
+   ],
+   "XCOM": [
+    12.049,
+    20.1602,
+    20.1602,
+    20.1602
+   ],
+   "MEGX": [
+    17.4977,
+    16.7041,
+    16.7041,
+    16.7041
+   ],
+   "CRUC": [
+    14,
+    10.0034,
+    10.0034,
+    10.0034
+   ],
+   "XLYX": [
+    12.042,
+    22.4861,
+    22.4861,
+    22.4861
+   ],
+   "CARX": [
+    38.0283,
+    32.9957,
+    32.9957,
+    32.9957
+   ],
+   "LQDU": [
+    11,
+    23.1947,
+    23.1947,
+    23.1947
+   ],
+   "MNSX": [
+    9,
+    19.2407,
+    19.2407,
+    19.2407
+   ],
+   "TESC": [
+    54.0545,
+    18.9749,
+    18.9749,
+    18.9749
+   ],
+   "USSX": [
+    13.834,
+    20.2522,
+    20.2522,
+    20.2522
+   ],
+   "UN": [
+    28,
+    15.471,
+    15.471,
+    15.471
+   ],
+   "TELG": [
+    83.5974,
+    11.6218,
+    11.6218,
+    11.6218
+   ],
+   "WX": [
+    14.9771,
+    19.5412,
+    19.5412,
+    19.5412
+   ],
+   "GMEC": [
+    102.8552,
+    17.5691,
+    17.5691,
+    17.5691
+   ],
+   "XHOA": [
+    8.1135,
+    24.0167,
+    24.0167,
+    24.0167
+   ],
+   "MSIX": [
+    9,
+    46.7376,
+    46.7376,
+    46.7376
+   ],
+   "USMX": [
+    11,
+    22.4452,
+    22.4452,
+    22.4452
+   ],
+   "BRZD": [
+    518,
+    45.7542,
+    45.7542,
+    45.7542
+   ],
+   "TDCL": [
+    22.2304,
+    16.4881,
+    16.4881,
+    16.4881
+   ]
   }
  },
  "etf_info_blocked_until": "2026-12-13T17:07:17+00:00",
@@ -125446,7 +125944,6 @@
    "ARGX",
    "ARHS",
    "ARIS",
-   "ARKB",
    "ARKF",
    "ARKG",
    "ARKK",
@@ -126975,7 +127472,6 @@
    "FTXO",
    "FUBO",
    "FUL",
-   "FULC",
    "FULT",
    "FUN",
    "FUTG",
@@ -128065,7 +128561,6 @@
    "LUXE",
    "LVO",
    "LVS",
-   "LVWR",
    "LW",
    "LWAY",
    "LWLG",
@@ -129441,6 +129936,7 @@
    "SLRC",
    "SLS",
    "SLSR",
+   "SLTE",
    "SLV",
    "SLVM",
    "SLVP",
@@ -129734,6 +130230,7 @@
    "TBCH",
    "TBF",
    "TBI",
+   "TBIT",
    "TBLA",
    "TBT",
    "TCBK",
@@ -130522,84 +131019,84 @@
    "ZWS",
    "ZYME"
   ],
-  "_fetched": "2026-12-12T15:44:56+00:00"
+  "_fetched": "2026-12-15T20:33:07+00:00"
  },
  "options": {
   "GDXU": {
    "has": false,
-   "_fetched": "2026-11-30T20:59:38+00:00"
+   "_fetched": "2026-12-15T20:37:04+00:00"
   },
   "AVS": {
    "has": false,
-   "_fetched": "2026-11-30T20:59:51+00:00"
+   "_fetched": "2026-12-15T20:37:17+00:00"
   },
   "FNGU": {
    "has": false,
-   "_fetched": "2026-11-30T21:00:04+00:00"
+   "_fetched": "2026-12-15T20:37:44+00:00"
   },
   "MUD": {
    "has": false,
-   "_fetched": "2026-11-30T21:00:17+00:00"
+   "_fetched": "2026-12-15T20:37:31+00:00"
   },
   "SPYU": {
    "has": false,
-   "_fetched": "2026-11-30T21:00:30+00:00"
+   "_fetched": "2026-12-15T20:37:57+00:00"
   },
   "TSMX": {
    "has": false,
-   "_fetched": "2026-11-30T21:00:44+00:00"
+   "_fetched": "2026-12-15T20:38:10+00:00"
   },
   "GDXD": {
    "has": false,
-   "_fetched": "2026-11-30T21:00:57+00:00"
+   "_fetched": "2026-12-15T20:38:23+00:00"
   },
   "BULZ": {
    "has": false,
-   "_fetched": "2026-11-30T21:01:10+00:00"
+   "_fetched": "2026-12-15T20:38:37+00:00"
   },
   "AMUU": {
    "has": false,
-   "_fetched": "2026-11-30T21:01:23+00:00"
+   "_fetched": "2026-12-15T20:39:03+00:00"
   },
   "FNGD": {
    "has": false,
-   "_fetched": "2026-11-30T21:01:36+00:00"
+   "_fetched": "2026-12-15T20:39:42+00:00"
   },
   "NFXL": {
    "has": false,
-   "_fetched": "2026-11-30T21:01:50+00:00"
+   "_fetched": "2026-12-15T20:39:29+00:00"
   },
   "AIL": {
    "has": true,
-   "_fetched": "2026-11-30T21:02:03+00:00"
+   "_fetched": "2026-12-15T20:38:50+00:00"
   },
   "ANS": {
    "has": true,
-   "_fetched": "2026-11-30T21:02:16+00:00"
+   "_fetched": "2026-12-15T20:39:16+00:00"
   },
   "TSXU": {
    "has": false,
-   "_fetched": "2026-11-30T21:02:29+00:00"
+   "_fetched": "2026-12-15T20:41:54+00:00"
   },
   "AEHG": {
    "has": false,
-   "_fetched": "2026-11-30T21:02:42+00:00"
+   "_fetched": "2026-12-15T20:40:35+00:00"
   },
   "LINT": {
    "has": false,
-   "_fetched": "2026-11-30T21:02:56+00:00"
+   "_fetched": "2026-12-15T20:41:02+00:00"
   },
   "SMCZ": {
    "has": false,
-   "_fetched": "2026-11-30T21:03:09+00:00"
+   "_fetched": "2026-12-15T20:41:15+00:00"
   },
   "METD": {
    "has": false,
-   "_fetched": "2026-11-30T21:03:22+00:00"
+   "_fetched": "2026-12-15T20:40:22+00:00"
   },
   "PALU": {
    "has": false,
-   "_fetched": "2026-11-30T21:03:35+00:00"
+   "_fetched": "2026-12-15T20:39:56+00:00"
   },
   "LUNL": {
    "has": false,
@@ -130611,11 +131108,11 @@
   },
   "AVGU": {
    "has": false,
-   "_fetched": "2026-11-30T21:04:15+00:00"
+   "_fetched": "2026-12-15T20:40:48+00:00"
   },
   "BRKU": {
    "has": false,
-   "_fetched": "2026-11-30T21:04:28+00:00"
+   "_fetched": "2026-12-15T20:41:28+00:00"
   },
   "NRGU": {
    "has": false,
@@ -130623,7 +131120,7 @@
   },
   "GOOL": {
    "has": false,
-   "_fetched": "2026-11-30T21:04:54+00:00"
+   "_fetched": "2026-12-15T20:41:41+00:00"
   },
   "URSP": {
    "has": false,
@@ -130655,7 +131152,7 @@
   },
   "PALD": {
    "has": false,
-   "_fetched": "2026-11-30T21:06:40+00:00"
+   "_fetched": "2026-12-15T20:40:09+00:00"
   },
   "VSTL": {
    "has": false,
@@ -131964,6 +132461,74 @@
   "MEGX": {
    "has": false,
    "_fetched": "2026-12-12T15:53:39+00:00"
+  },
+  "EMXX": {
+   "has": false,
+   "_fetched": "2026-12-15T20:33:20+00:00"
+  },
+  "XEUR": {
+   "has": false,
+   "_fetched": "2026-12-15T20:33:33+00:00"
+  },
+  "RMBC": {
+   "has": false,
+   "_fetched": "2026-12-15T20:33:46+00:00"
+  },
+  "HYGU": {
+   "has": false,
+   "_fetched": "2026-12-15T20:33:59+00:00"
+  },
+  "CRUC": {
+   "has": false,
+   "_fetched": "2026-12-15T20:34:13+00:00"
+  },
+  "WX": {
+   "has": false,
+   "_fetched": "2026-12-15T20:34:26+00:00"
+  },
+  "LQDU": {
+   "has": false,
+   "_fetched": "2026-12-15T20:34:39+00:00"
+  },
+  "ACLZ": {
+   "has": false,
+   "_fetched": "2026-12-15T20:34:52+00:00"
+  },
+  "LRNX": {
+   "has": false,
+   "_fetched": "2026-12-15T20:35:05+00:00"
+  },
+  "XW": {
+   "has": false,
+   "_fetched": "2026-12-15T20:35:19+00:00"
+  },
+  "XIWC": {
+   "has": false,
+   "_fetched": "2026-12-15T20:35:32+00:00"
+  },
+  "USSX": {
+   "has": false,
+   "_fetched": "2026-12-15T20:35:45+00:00"
+  },
+  "XPAV": {
+   "has": false,
+   "_fetched": "2026-12-15T20:35:58+00:00"
+  },
+  "USMX": {
+   "has": false,
+   "_fetched": "2026-12-15T20:36:11+00:00"
+  },
+  "CCPX": {
+   "has": false,
+   "_fetched": "2026-12-15T20:36:25+00:00"
+  },
+  "UPSC": {
+   "has": false,
+   "_fetched": "2026-12-15T20:36:38+00:00"
+  },
+  "WEBX": {
+   "has": false,
+   "_fetched": "2026-12-15T20:36:51+00:00"
   }
  },
  "history": {

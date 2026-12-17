@@ -7,6 +7,8 @@ Search every US-listed leveraged and inverse ETF/ETN by company, ETF ticker, sto
 | File | What it does |
 |---|---|
 | `index.html` | The app. Open it in a browser, no server needed. |
+| `mt-themes.css`, `mt-theme.js` | The shared MountyTech themes: Denarii Forged (dark, default) and Harbor Light. Same files as the other MountyTech apps, so copy updates over instead of editing them here. |
+| `kt/`, `le/` | Kingdom Traders and LE Trading Academy versions, built from `index.html` by `scripts/build_brands.py`. They keep their own colors. |
 | `data/etfs.js` | The fund list the page reads. Starts as a 60-fund starter list. |
 | `data/etfs.json` | Same data as JSON, handy for other tools. |
 | `data/overrides.json` | Your hand fixes: company-name aliases, force include/exclude, per-fund corrections. |

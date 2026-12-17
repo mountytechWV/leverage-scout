@@ -57,7 +57,9 @@ def build(brand_id, b, src):
     h = sub(r"<title>.*?</title>", f"<title>{b['name']}</title>", h)
     h = sub(r'<meta name="theme-color" content="[^"]*">', f'<meta name="theme-color" content="{b["theme"]}">', h)
     h = sub(r'<link rel="icon" href="favicon.ico" sizes="any">', f'<link rel="icon" href="{b["icon192"]}" sizes="192x192">', h)
-    h = sub(r'<link rel="icon" href="icons/icon.svg" type="image/svg\+xml">\n', "", h)
+    h = sub(r'<link rel="icon" href="icons/icon-192.png"[^>]*>\n', "", h)
+    # Brands keep their own colors, so they don't load the MountyTech themes
+    h = sub(r'<link rel="stylesheet" href="mt-themes.css">\n<script src="mt-theme.js"></script>\n', "", h)
     h = sub(r'<link rel="apple-touch-icon" href="[^"]*">', f'<link rel="apple-touch-icon" href="{b["icon192"]}">', h)
     h = sub(r'<link rel="manifest" href="[^"]*">', f'<link rel="manifest" href="{brand_id}/manifest.webmanifest">', h)
     h = sub(r'<meta name="apple-mobile-web-app-title" content="[^"]*">', f'<meta name="apple-mobile-web-app-title" content="{b["short"]}">', h)

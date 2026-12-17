@@ -22,15 +22,37 @@
 <meta property="og:url" content="https://mountytechwv.github.io/leverage-scout/le/">
 <meta name="twitter:card" content="summary">
 <style>
+  /* Colors come from the shared MountyTech themes (mt-themes.css): Denarii Forged and Harbor Light.
+     These are this page's own names for them. The kt/ and le/ pages don't load the themes;
+     they set every one of these in the BRANDS script below. */
   :root{
-    --bg:#0d1117; --panel:#151b23; --panel2:#1c2430; --line:#2a3441;
-    --text:#e6edf3; --muted:#8b98a8; --accent:#f5b83d; --on-accent:#111; --accent-rgb:245,184,61;
-    --page:#0d1117; --star-off:#4a5566;
-    --hdr-bg:transparent; --hdr-text:var(--text); --hdr-muted:var(--muted); --hdr-accent:var(--accent); --hdr-line:var(--line);
-    --liq-high:#2ecc71; --liq-good:#7ec8ff; --liq-thin:#f5b83d; --liq-ill:#ff5c5c;
-    --long:#2ecc71; --long-bg:rgba(46,204,113,.12);
-    --inv:#ff5c5c; --inv-bg:rgba(255,92,92,.12);
+    --page:var(--bg-primary); --bg:var(--bg-secondary); --surface:var(--bg-card);
+    --panel:var(--bg-card); --panel2:var(--bg-secondary); --field:var(--field-bg); --row-hover:var(--bg-tertiary);
+    --line:var(--border); --text:var(--text-primary); --muted:var(--text-secondary); --star-off:var(--text-muted);
+    --accent:var(--primary); --on-accent:var(--on-primary); --accent-text:var(--primary-text);
+    --seg-on:linear-gradient(var(--primary-soft),var(--primary-soft)),var(--field); --label:var(--primary-text);
+    --hdr-bg:var(--topbar-bg); --hdr-text:var(--text); --hdr-muted:var(--muted); --hdr-line:var(--line);
+    --long:var(--success-text); --long-bg:var(--success-soft);
+    --inv:var(--danger-text); --inv-bg:var(--danger-soft);
+    --liq-high:var(--success-text); --liq-high-bg:var(--success-soft);
+    --liq-thin:var(--warning-text); --liq-thin-bg:var(--warning-soft);
+    --liq-ill:var(--danger-text); --liq-ill-bg:var(--danger-soft);
     --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  /* The few colors the shared file doesn't have, one set per theme */
+  :root[data-theme="denarii-forged"]{
+    --label:var(--warning);                       /* gold section labels: Forged only */
+    --hdr-accent:#E8893A;                         /* copper, same as Swing Scout's title */
+    --accent-rgb:230,126,34;
+    --liq-good:#7EC8FF; --liq-good-bg:rgba(126,200,255,.12);
+    --drawer-shadow:-12px 0 30px rgba(0,0,0,.5);
+  }
+  :root[data-theme="harbor-light"]{
+    --hdr-accent:#A9561C;
+    --accent-rgb:74,139,159;
+    --liq-good:#1F4E8C; --liq-good-bg:rgba(31,78,140,.12);
+    --long:#1B5340; --inv:#872D28; --liq-high:#1B5340; --liq-ill:#872D28;   /* a shade darker: small text on tinted pills */
+    --drawer-shadow:-12px 0 30px rgba(44,62,80,.24);
   }
   *{box-sizing:border-box}
   [hidden]{display:none !important}
@@ -39,7 +61,7 @@
   header{padding:22px 24px 14px;border-bottom:1px solid var(--hdr-line);background:var(--hdr-bg);color:var(--hdr-text);
     display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 24px}
   .brand{display:flex;align-items:center;gap:12px}
-  .logo{width:38px;height:38px;border-radius:9px;background:var(--panel2);
+  .logo{flex:none;width:38px;height:38px;border-radius:9px;background:var(--panel2);
     border:1px solid var(--line);display:grid;place-items:center}
   h1{margin:0;font-size:22px;letter-spacing:.3px}
   h1 span{color:var(--hdr-accent)}
@@ -53,28 +75,28 @@
     text-decoration:none;background:var(--hdr-text);color:var(--hdr-bg)}
   .community:hover{filter:brightness(.95)}
   .credit{color:var(--muted);font-size:12px;margin-top:6px}
-  .credit a{color:var(--accent);text-decoration:none}
+  .credit a{color:var(--accent-text);text-decoration:none}
   .credit a:hover{text-decoration:underline}
   main{padding:16px 24px 40px}
   .search{display:flex;gap:10px;flex-wrap:wrap}
-  .search input{flex:1 1 360px;background:var(--panel);border:1px solid var(--line);
+  .search input{flex:1 1 360px;background:var(--field);border:1px solid var(--line);
     color:var(--text);border-radius:10px;padding:12px 14px;font-size:16px;outline:none}
   .search input:focus{border-color:var(--accent)}
   .filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
-  select,button{background:var(--panel);color:var(--text);border:1px solid var(--line);
+  select,button{background:var(--field);color:var(--text);border:1px solid var(--line);
     border-radius:8px;padding:7px 10px;font-size:13px;cursor:pointer}
   select:focus,button:focus-visible{outline:1px solid var(--accent)}
-  option{background:var(--panel);color:var(--text)}
+  option{background:var(--field);color:var(--text)}
   button:hover{border-color:var(--accent)}
   .seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
   .seg button{border:0;border-radius:0;border-right:1px solid var(--line)}
   .seg button:last-child{border-right:0}
-  .seg button.on{background:var(--panel2);color:var(--accent)}
+  .seg button.on{background:var(--seg-on);color:var(--accent-text)}
   .summary{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;color:var(--muted);
     font-size:13px;margin:10px 0}
   .summary b{color:var(--text)}
   .spacer{flex:1}
-  .wrap{border:1px solid var(--line);border-radius:12px;overflow:auto;max-height:calc(100vh - 250px)}
+  .wrap{border:1px solid var(--line);border-radius:12px;overflow:auto;max-height:calc(100vh - 250px);background:var(--surface)}
   table{width:100%;border-collapse:collapse;min-width:900px}
   th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
   td.clip{overflow:hidden;text-overflow:ellipsis}
@@ -82,13 +104,13 @@
   th{position:sticky;top:0;background:var(--panel2);font-size:12px;text-transform:uppercase;
     letter-spacing:.5px;color:var(--muted);cursor:pointer;user-select:none;z-index:1}
   th:hover{color:var(--text)}
-  th.sorted{color:var(--accent)}
-  tbody tr:hover{background:var(--panel)}
+  th.sorted{color:var(--accent-text)}
+  tbody tr:hover{background:var(--row-hover)}
   td.name{white-space:normal;min-width:240px;color:var(--muted)}
   .tk{font-family:var(--mono);font-weight:700;color:var(--text);text-decoration:none}
-  .tk:hover{color:var(--accent);text-decoration:underline}
+  .tk:hover{color:var(--accent-text);text-decoration:underline}
   .u{font-family:var(--mono);font-weight:600;cursor:pointer}
-  .u:hover{color:var(--accent)}
+  .u:hover{color:var(--accent-text)}
   .pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600}
   .Long{color:var(--long);background:var(--long-bg)}
   .Inverse{color:var(--inv);background:var(--inv-bg)}
@@ -96,7 +118,7 @@
   .num{text-align:right;font-family:var(--mono)}
   .kind{color:var(--muted);font-size:12px}
   .rst{font-size:12px;color:var(--muted)}
-  .rst.odd{color:var(--accent);font-weight:700}
+  .rst.odd{color:var(--accent-text);font-weight:700}
   .chips{display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap}
   .chips .lbl{color:var(--muted);font-size:12px;margin-right:2px}
   .chip{padding:6px 11px;border-radius:999px;font-family:var(--mono);font-weight:700}
@@ -108,35 +130,35 @@
     letter-spacing:.04em;background:var(--accent);color:var(--on-accent);vertical-align:1px}
   .opt{font-size:12px}
   .opt.Yes{color:var(--long)} .opt.No{color:var(--muted)} .opt.Unknown{color:var(--muted);font-style:italic;opacity:.75}
-  .closedbox{margin-top:16px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .closedbox{margin-top:16px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface)}
   .closedbox h2{margin:0;padding:12px 14px;font-size:15px;background:var(--panel2);border-bottom:1px solid var(--line)}
   .closedbox h2 span{color:var(--muted);font-weight:400;font-size:13px}
   .closedbox .cwrap{max-height:360px;overflow:auto}
   .closedbox table{min-width:700px}
-  .closedbox .what{color:var(--inv)} .closedbox .what.ren{color:var(--accent)}
+  .closedbox .what{color:var(--inv)} .closedbox .what.ren{color:var(--accent-text)}
   .closedbox .none{padding:18px 14px;color:var(--muted)}
-  .jump{color:var(--accent);cursor:pointer;text-decoration:underline;background:none;border:0;padding:0;font:inherit}
+  .jump{color:var(--accent-text);cursor:pointer;text-decoration:underline;background:none;border:0;padding:0;font:inherit}
   .dtnote{color:var(--muted);font-size:12px;margin:2px 0 4px}
   .liq{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600}
-  .liq.High{color:var(--liq-high);background:color-mix(in srgb,var(--liq-high) 13%,transparent)}
-  .liq.Good{color:var(--liq-good);background:color-mix(in srgb,var(--liq-good) 13%,transparent)}
-  .liq.Thin{color:var(--liq-thin);background:color-mix(in srgb,var(--liq-thin) 13%,transparent)}
-  .liq.Illiquid{color:var(--liq-ill);background:color-mix(in srgb,var(--liq-ill) 13%,transparent)}
+  .liq.High{color:var(--liq-high);background:var(--liq-high-bg)}
+  .liq.Good{color:var(--liq-good);background:var(--liq-good-bg)}
+  .liq.Thin{color:var(--liq-thin);background:var(--liq-thin-bg)}
+  .liq.Illiquid{color:var(--liq-ill);background:var(--liq-ill-bg)}
   .liq.None{color:var(--muted)}
   .dim{color:var(--muted)}
   .star{background:none;border:0;padding:0 2px;font-size:17px;line-height:1;color:var(--star-off);cursor:pointer}
-  .star:hover{color:var(--accent)}
-  .star.on{color:var(--accent)}
+  .star:hover{color:var(--accent-text)}
+  .star.on{color:var(--accent-text)}
   #favOnly.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
   th.favcol,td.favcol{width:34px;padding-right:0;text-align:center}
-  #saveDef.saved{color:var(--accent);border-color:var(--accent)}
+  #saveDef.saved{color:var(--accent-text);border-color:var(--accent)}
   .linkish{background:none;border:0;color:var(--muted);text-decoration:underline;padding:7px 4px}
   .linkish:hover{color:var(--text)}
   #showHidden{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:700;
     font-size:14px;padding:10px 18px;border-radius:10px;box-shadow:0 0 0 0 rgba(var(--accent-rgb),.6);
     animation:pulse 1.6s ease-out 3}
   #showHidden:hover{filter:brightness(1.08)}
-  #emptyMsg.warn{color:var(--accent);font-weight:600}
+  #emptyMsg.warn{color:var(--accent-text);font-weight:600}
   @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(var(--accent-rgb),.6)}100%{box-shadow:0 0 0 14px rgba(var(--accent-rgb),0)}}
   .empty{padding:40px;text-align:center;color:var(--muted)}
   .note{color:var(--muted);font-size:12px;margin-top:14px}
@@ -147,11 +169,11 @@
   .gear:hover{border-color:var(--hdr-accent);color:var(--hdr-accent)}
   .gear svg{display:block}
   body.compact td{padding-top:5px;padding-bottom:5px}
-  .scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:40;opacity:0;transition:opacity .18s}
+  .scrim{position:fixed;inset:0;background:var(--overlay);z-index:40;opacity:0;transition:opacity .18s}
   .scrim.open{opacity:1}
   .drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100vw);z-index:41;background:var(--bg);
     border-left:1px solid var(--line);display:flex;flex-direction:column;transform:translateX(100%);
-    transition:transform .2s ease;box-shadow:-12px 0 30px rgba(0,0,0,.35)}
+    transition:transform .2s ease;box-shadow:var(--drawer-shadow)}
   .drawer.open{transform:none}
   .dhead{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--line)}
   .dhead h2{margin:0;font-size:15px;letter-spacing:2px;text-transform:uppercase}
@@ -159,11 +181,11 @@
   .dtabs{display:flex;gap:4px;padding:10px 18px 0;border-bottom:1px solid var(--line)}
   .dtabs button{border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:var(--muted);
     padding:8px 10px;font-weight:600}
-  .dtabs button.on{color:var(--accent);border-bottom-color:var(--accent)}
+  .dtabs button.on{color:var(--accent-text);border-bottom-color:var(--accent)}
   .dbody{overflow:auto;padding:4px 18px 30px;flex:1}
   .sec{padding:16px 0;border-bottom:1px solid var(--line)}
   .sec:last-child{border-bottom:0}
-  .sec h3{margin:0 0 10px;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent)}
+  .sec h3{margin:0 0 10px;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--label)}
   .sec p{margin:0 0 10px;color:var(--muted)}
   .sec p b,.sec li b{color:var(--text)}
   .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 0}
@@ -196,9 +218,9 @@
     padding:1px 6px;background:var(--panel);color:var(--text)}
   .about-name{font-size:16px;font-weight:700}
   .builtby{display:inline-flex;align-items:center;gap:6px;margin:8px 0 12px;font-weight:700;letter-spacing:1.4px;
-    text-transform:uppercase;font-size:12px;color:var(--accent);text-decoration:none}
+    text-transform:uppercase;font-size:12px;color:var(--accent-text);text-decoration:none}
   .builtby:hover{text-decoration:underline}
-  .hint-gear{color:var(--accent);background:none;border:0;padding:0;font-size:12px;text-decoration:underline;cursor:pointer}
+  .hint-gear{color:var(--accent-text);background:none;border:0;padding:0;font-size:12px;text-decoration:underline;cursor:pointer}
   @media (max-width:760px){
     header,main{padding-left:12px;padding-right:12px}
     .meta{margin-left:0;text-align:left}
@@ -209,7 +231,19 @@
 <script>
 /* ---------- Brands ----------
    The main page is MountyTech's. kt/ and le/ are generated copies (scripts/build_brands.py)
-   that set window.BRAND_ID before this runs. Colors match the MT Economic Calendar brands. */
+   that set window.BRAND_ID before this runs. Colors match the MT Economic Calendar brands.
+   They keep their own look: no MountyTech themes and no theme picker. */
+window.BRAND_BASE = {   // starting colors for kt and le; each brand's vars go on top
+  "--star-off": "#4a5566", "--surface": "transparent", "--field": "var(--panel)", "--row-hover": "var(--panel)",
+  "--accent-text": "var(--accent)", "--seg-on": "var(--panel2)", "--label": "var(--accent)",
+  "--long": "#2ecc71", "--long-bg": "rgba(46,204,113,.12)", "--inv": "#ff5c5c", "--inv-bg": "rgba(255,92,92,.12)",
+  "--liq-high": "#2ecc71", "--liq-good": "#7ec8ff", "--liq-thin": "#f5b83d", "--liq-ill": "#ff5c5c",
+  "--liq-high-bg": "color-mix(in srgb,var(--liq-high) 13%,transparent)",
+  "--liq-good-bg": "color-mix(in srgb,var(--liq-good) 13%,transparent)",
+  "--liq-thin-bg": "color-mix(in srgb,var(--liq-thin) 13%,transparent)",
+  "--liq-ill-bg": "color-mix(in srgb,var(--liq-ill) 13%,transparent)",
+  "--overlay": "rgba(0,0,0,.45)", "--drawer-shadow": "-12px 0 30px rgba(0,0,0,.35)"
+};
 window.BRANDS = {
   mt: { name: "Leverage Scout" },
   kt: {
@@ -249,7 +283,9 @@ window.BRANDS = {
   var id = window.BRAND_ID && window.BRANDS[window.BRAND_ID] ? window.BRAND_ID : "mt";
   var B = window.BRAND = window.BRANDS[id]; B.id = id;
   var st = document.documentElement.style;
-  if (B.vars) Object.keys(B.vars).forEach(function(k){ st.setProperty(k, B.vars[k]); });
+  if (id !== "mt") [window.BRAND_BASE, B.vars].forEach(function(v){
+    Object.keys(v).forEach(function(k){ st.setProperty(k, v[k]); });
+  });
   if (B.scheme) document.documentElement.style.colorScheme = B.scheme;
   if (id === "mt") return;
   document.addEventListener("DOMContentLoaded", function(){
@@ -267,11 +303,7 @@ window.BRANDS = {
 <body>
 <header>
   <div class="brand">
-    <div class="logo" id="logo" aria-hidden="true">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f5b83d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/><path d="M7.5 12l2-2.5 1.5 1.5 2.5-3.5"/>
-      </svg>
-    </div>
+    <div class="logo img" id="logo" aria-hidden="true"><img src="icons/logo-128.png" alt="" width="46" height="46"></div>
     <div>
       <h1 id="brandTitle">Leverage <span>Scout</span></h1>
       <div class="tag" id="brandTag">Every leveraged and inverse ETF, searchable by company, ticker, sector and industry</div>
@@ -307,6 +339,9 @@ window.BRANDS = {
     <div data-pane="settings">
       <div class="sec">
         <h3>Display</h3>
+        <label class="row" id="themeRow" hidden><span>Theme<small>Shared with other MountyTech apps in this browser</small></span>
+          <select id="setTheme"></select>
+        </label>
         <label class="row"><span>Compact rows<small>Fit more funds on screen</small></span><input type="checkbox" class="tog" id="setCompact"></label>
         <div class="row"><span>Ticker links open<small>Where clicking an ETF ticker takes you</small></span>
           <select id="setLink">
@@ -337,7 +372,7 @@ window.BRANDS = {
       </div>
       <div class="sec">
         <h3>Reset</h3>
-        <p>Clears your favorites, saved default view and these settings.</p>
+        <p>Clears your favorites, saved default view and these settings.<span id="themeKept" hidden> Your theme stays, since other apps share it.</span></p>
         <button id="factory">Reset to factory</button>
       </div>
     </div>
@@ -1039,6 +1074,14 @@ window.BRANDS = {
     if (!LOCKED.includes(state.sortK) && prefs.hidden.includes(state.sortK)) { state.sortK = "t"; state.sortAsc = true; }
   }
   $("setCompact").addEventListener("change", e => { prefs.compact = e.target.checked; savePrefs(); applyPrefs(); });
+  if (window.MTTheme) {   // main site only: kt and le keep their own colors
+    $("themeRow").hidden = $("themeKept").hidden = false;
+    $("setTheme").innerHTML = MTTheme.list.map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join("");
+    const syncTheme = () => { $("setTheme").value = MTTheme.get(); };
+    syncTheme();
+    $("setTheme").addEventListener("change", e => MTTheme.set(e.target.value));
+    document.addEventListener("mt-theme-change", syncTheme);
+  }
   $("setLink").addEventListener("change", e => { prefs.link = e.target.value; savePrefs(); render(); });
   $("setCols").addEventListener("change", e => {
     const k = e.target.dataset.k; if (!k) return;
@@ -1160,7 +1203,7 @@ window.BRANDS = {
   applyPrefs();
   const upd = DATA.updated ? new Date(DATA.updated) : null;
   $("meta").innerHTML = `${DATA.count || ALL.length} funds &middot; ${esc(DATA.source || "")}<br>Updated ${upd ? upd.toLocaleString() : "never"}`
-    + (HAS_VOL ? "" : `<br><span style="color:var(--accent)">Run a refresh to load volume data</span>`);
+    + (HAS_VOL ? "" : `<br><span style="color:var(--accent-text)">Run a refresh to load volume data</span>`);
   populate();
   if (!readHash()) loadDefault();
   syncControls();

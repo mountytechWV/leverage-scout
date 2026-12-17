@@ -1,0 +1,87 @@
+/* =====================================================================
+   MountyTech shared themes: Denarii Forged (dark) + Harbor Light (light)
+   Same names and values as Denarii's docs/theme-token-spec.md.
+   Use in any MountyTech app:
+     <link rel="stylesheet" href="mt-themes.css">
+     <script src="mt-theme.js"></script>   (in <head>, before your CSS paints)
+   Then style with the tokens below, e.g. background: var(--bg-primary).
+   ===================================================================== */
+
+:root, :root[data-theme="denarii-forged"] {
+  color-scheme: dark;
+  /* Core tokens (Denarii spec) */
+  --bg-primary:    #0B0B0C;   /* app background */
+  --bg-secondary:  #121212;   /* panels, table headers */
+  --bg-card:       #171719;   /* cards, rows */
+  --bg-tertiary:   #232326;   /* deeper surfaces, hover */
+  --text-primary:  #F5F5F5;
+  --text-secondary:#A1A1AA;
+  --border:        #2E2A26;   /* warm-tinted */
+  --primary:       #E67E22;   /* Forged orange: buttons, active states, links */
+  --success:       #22C55E;
+  --danger:        #EF4444;
+  --warning:       #FFD27A;   /* gold */
+  --primary-hover: #C96C1A;   /* button hover (Denarii) */
+  --on-primary:    #111111;   /* text on --primary buttons */
+  --on-primary-hover: #111111;
+
+  /* Derived (written out, not color-mix, so screenshots/exports render them) */
+  --text-muted:    #787880;
+  --border-strong: #565454;
+  --field-bg:      #171719;
+  --primary-soft:  rgba(230,126,34,.12);
+  --primary-text:  #F0A35E;
+  --success-soft:  rgba(34,197,94,.12);   --success-text: #76D89A;
+  --danger-soft:   rgba(239,68,68,.12);   --danger-text:  #F18B8B;
+  --warning-soft:  rgba(255,210,122,.10); --warning-text: #FAE2B1;
+  --up: #22C55E;  --down: #EF4444;       /* price/P&L text */
+  --topbar-bg:     rgba(18,18,18,.86);
+  --overlay:       rgba(0,0,0,.5);
+
+  /* Sidebar */
+  --sidebar-bg:          linear-gradient(180deg,#121212 0%,#0F0F10 100%);
+  --sidebar-text:        #B7AEA6;
+  --sidebar-text-active: #FFF5E9;
+  --sidebar-text-muted:  rgba(255,210,122,.42);   /* gold labels: Forged brand exception */
+  --sidebar-hover-bg:    rgba(255,106,0,.08);
+  --sidebar-active-bg:   linear-gradient(135deg,rgba(255,106,0,.18),rgba(255,210,122,.06));
+  --sidebar-indicator:   #E67E22;
+}
+
+:root[data-theme="harbor-light"] {
+  color-scheme: light;
+  --bg-primary:    #C9D2DC;   /* blue-gray page (what Denarii renders) */
+  --bg-secondary:  #CCD4DE;
+  --bg-card:       #D9DFE8;   /* gray-blue cards; white only inside inputs */
+  --bg-tertiary:   #C0CAD5;
+  --text-primary:  #2C3E50;   /* dark slate */
+  --text-secondary:#435465;
+  --border:        #A8B5C1;
+  --primary:       #4A8B9F;   /* teal-steel */
+  --success:       #26644F;
+  --danger:        #9C3933;
+  --warning:       #D4976A;
+  --primary-hover: #3F7888;   /* button hover (Denarii) */
+  --on-primary:    #111111;   /* text on --primary buttons */
+  --on-primary-hover: #FFFFFF;
+
+  --text-muted:    #566676;   /* darkened so it stays readable (4.4:1) on the darker cards */
+  --border-strong: #8FA6B5;
+  --field-bg:      #FFFFFF;
+  --primary-soft:  rgba(74,139,159,.14);  --primary-text: #2D5A69;
+  --success-soft:  rgba(38,100,79,.14);   --success-text: #26644F;
+  --danger-soft:   rgba(156,57,51,.13);   --danger-text:  #9C3933;
+  --warning-soft:  rgba(212,151,106,.16); --warning-text: #7A5230;
+  --up: #26644F;  --down: #9C3933;       /* 4.5:1+ on the cards */
+  --topbar-bg:     #D9DFE8;
+  --overlay:       rgba(44,62,80,.45);
+
+  /* Sidebar: steel blue with dark slate text (never white) */
+  --sidebar-bg:          linear-gradient(180deg,#8FA6B5 0%,#97AEBB 100%);
+  --sidebar-text:        #2C3E50;
+  --sidebar-text-active: #1E3344;
+  --sidebar-text-muted:  #4A6275;
+  --sidebar-hover-bg:    rgba(255,255,255,.14);
+  --sidebar-active-bg:   rgba(30,51,68,.22);
+  --sidebar-indicator:   #1E3344;
+}

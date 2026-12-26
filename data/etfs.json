@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T07:58:11+00:00",
+ "updated": "2026-12-26T07:36:47+00:00",
  "source": "Massive + Financial Modeling Prep",
- "count": 779,
+ "count": 773,
  "etfs": [
   {
    "t": "SOXL",
@@ -9122,8 +9122,8 @@
    "sec": "Crypto",
    "ind": "Bitcoin",
    "er": null,
-   "aum": null,
-   "inc": "",
+   "aum": 6940083,
+   "inc": "2026-12-10",
    "px": 46.27,
    "lv": 68545,
    "av": 29603,
@@ -9131,7 +9131,7 @@
    "adr": 9.21,
    "nd": 11,
    "opt": "No",
-   "new": "2026-12-11"
+   "new": "2026-12-10"
   },
   {
    "t": "AVXX",
@@ -9809,8 +9809,8 @@
    "sec": "Crypto",
    "ind": "Ether",
    "er": null,
-   "aum": null,
-   "inc": "",
+   "aum": 6597050,
+   "inc": "2026-12-10",
    "px": 54.98,
    "lv": 25718,
    "av": 18437,
@@ -9818,7 +9818,7 @@
    "adr": 8.49,
    "nd": 11,
    "opt": "No",
-   "new": "2026-12-11"
+   "new": "2026-12-10"
   },
   {
    "t": "BIB",
@@ -12515,33 +12515,6 @@
    "opt": "Yes"
   },
   {
-   "t": "AMKL",
-   "n": "Defiance Daily Target 2X Long AMKR ETF",
-   "iss": "Defiance",
-   "dir": "Long",
-   "lev": 2,
-   "type": "ETF",
-   "ex": "CBOE",
-   "rst": "Daily",
-   "u": "AMKR",
-   "kind": "Single Stock",
-   "un": "Amkor Technology, Inc.",
-   "sec": "Technology",
-   "ind": "Semiconductors",
-   "er": null,
-   "aum": 1602745,
-   "inc": "2026-05-05",
-   "px": 1.76,
-   "lv": 95636,
-   "av": 142302,
-   "adv": 310913,
-   "adr": 8.86,
-   "nd": 19,
-   "uadr": 4.62,
-   "uadv": 101816165,
-   "opt": "No"
-  },
-  {
    "t": "COIA",
    "n": "ProShares Ultra COIN",
    "iss": "ProShares",
@@ -12885,33 +12858,6 @@
    "uadr": 7.51,
    "uadv": 68141054,
    "opt": "Yes"
-  },
-  {
-   "t": "ASTY",
-   "n": "Defiance Daily Target 2X Long ASTS ETF",
-   "iss": "Defiance",
-   "dir": "Long",
-   "lev": 2,
-   "type": "ETF",
-   "ex": "CBOE",
-   "rst": "Daily",
-   "u": "ASTS",
-   "kind": "Single Stock",
-   "un": "AST SpaceMobile, Inc.",
-   "sec": "Communication Services",
-   "ind": "Telecommunications Services",
-   "er": null,
-   "aum": 1005822,
-   "inc": "2026-05-21",
-   "px": 0.83,
-   "lv": 390688,
-   "av": 294576,
-   "adv": 263095,
-   "adr": 17.38,
-   "nd": 19,
-   "uadr": 8.65,
-   "uadv": 464510581,
-   "opt": "No"
   },
   {
    "t": "UPW",
@@ -14329,33 +14275,6 @@
    "opt": "No"
   },
   {
-   "t": "AMPU",
-   "n": "Defiance Daily Target 2X Long AMPX ETF",
-   "iss": "Defiance",
-   "dir": "Long",
-   "lev": 2,
-   "type": "ETF",
-   "ex": "CBOE",
-   "rst": "Daily",
-   "u": "AMPX",
-   "kind": "Single Stock",
-   "un": "Amprius Technologies, Inc.",
-   "sec": "Industrials",
-   "ind": "Electrical Equipment & Parts",
-   "er": null,
-   "aum": 1265318,
-   "inc": "2026-05-06",
-   "px": 0.99,
-   "lv": 215283,
-   "av": 157067,
-   "adv": 157403,
-   "adr": 13.12,
-   "nd": 19,
-   "uadr": 7.45,
-   "uadv": 38397176,
-   "opt": "No"
-  },
-  {
    "t": "MEMT",
    "n": "Tradr Triple Threat 2X Long Memory Daily ETF",
    "iss": "Tradr",
@@ -14433,33 +14352,6 @@
    "nd": 20,
    "uadr": 5.93,
    "uadv": 869642605,
-   "opt": "No"
-  },
-  {
-   "t": "WYFL",
-   "n": "Defiance Daily Target 2X Long WYFI ETF",
-   "iss": "Defiance",
-   "dir": "Long",
-   "lev": 2,
-   "type": "ETF",
-   "ex": "CBOE",
-   "rst": "Daily",
-   "u": "WYFI",
-   "kind": "Single Stock",
-   "un": "WhiteFiber, Inc. Ordinary Shares",
-   "sec": "Technology",
-   "ind": "Information Technology Services",
-   "er": null,
-   "aum": 316483,
-   "inc": "2026-06-04",
-   "px": 0.56,
-   "lv": 179885,
-   "av": 247234,
-   "adv": 156051,
-   "adr": 24.45,
-   "nd": 19,
-   "uadr": 13.19,
-   "uadv": 15846414,
    "opt": "No"
   },
   {
@@ -14718,8 +14610,8 @@
    "sec": "Commodities",
    "ind": "Gold",
    "er": null,
-   "aum": null,
-   "inc": "",
+   "aum": 4290613,
+   "inc": "2026-12-10",
    "px": 42.91,
    "lv": 9244,
    "av": 3028,
@@ -14729,7 +14621,7 @@
    "uadr": 1.43,
    "uadv": 2890222784,
    "opt": "No",
-   "new": "2026-12-11"
+   "new": "2026-12-10"
   },
   {
    "t": "MPWX",
@@ -15041,8 +14933,8 @@
    "sec": "Commodities",
    "ind": "Crude Oil",
    "er": null,
-   "aum": 6367169040,
-   "inc": "2008-01-29",
+   "aum": 6149732,
+   "inc": "2026-12-10",
    "px": 47.31,
    "lv": 232,
    "av": 2457,
@@ -15051,7 +14943,8 @@
    "nd": 11,
    "uadr": 1.79,
    "uadv": 325734180,
-   "opt": "No"
+   "opt": "No",
+   "new": "2026-12-10"
   },
   {
    "t": "SKHQ",
@@ -15202,8 +15095,8 @@
    "sec": "Commodities",
    "ind": "Silver",
    "er": null,
-   "aum": null,
-   "inc": "",
+   "aum": 3848768,
+   "inc": "2026-12-10",
    "px": 38.49,
    "lv": 2334,
    "av": 2994,
@@ -15213,7 +15106,7 @@
    "uadr": 2.41,
    "uadv": 772512585,
    "opt": "No",
-   "new": "2026-12-11"
+   "new": "2026-12-10"
   },
   {
    "t": "ALA",
@@ -15440,8 +15333,8 @@
    "sec": "Commodities",
    "ind": "Natural Gas",
    "er": null,
-   "aum": null,
-   "inc": "",
+   "aum": 5139106,
+   "inc": "2026-12-10",
    "px": 46.72,
    "lv": 134,
    "av": 1753,
@@ -15451,7 +15344,7 @@
    "uadr": 2.88,
    "uadv": 204291110,
    "opt": "No",
-   "new": "2026-12-11"
+   "new": "2026-12-10"
   },
   {
    "t": "BRZD",
@@ -18098,33 +17991,6 @@
    "opt": "No"
   },
   {
-   "t": "VELL",
-   "n": "Defiance Daily Target 2X Long VELO ETF",
-   "iss": "Defiance",
-   "dir": "Long",
-   "lev": 2,
-   "type": "ETF",
-   "ex": "CBOE",
-   "rst": "Daily",
-   "u": "VELO",
-   "kind": "Single Stock",
-   "un": "Velo3D, Inc.",
-   "sec": "Industrials",
-   "ind": "Industrial - Machinery",
-   "er": null,
-   "aum": null,
-   "inc": "2026-06-05",
-   "px": 0.09,
-   "lv": 23815,
-   "av": 220567,
-   "adv": 24779,
-   "adr": 28.13,
-   "nd": 19,
-   "uadr": 11.92,
-   "uadv": 4849062,
-   "opt": "No"
-  },
-  {
    "t": "MSTC",
    "n": "Corgi MSTR 2x Daily ETF",
    "iss": "Other",
@@ -19018,33 +18884,6 @@
    "nd": 20,
    "uadr": 6.2,
    "uadv": 493924050,
-   "opt": "No"
-  },
-  {
-   "t": "OSSL",
-   "n": "Defiance Daily Target 2X Long OSS ETF",
-   "iss": "Defiance",
-   "dir": "Long",
-   "lev": 2,
-   "type": "ETF",
-   "ex": "CBOE",
-   "rst": "Daily",
-   "u": "OSS",
-   "kind": "Single Stock",
-   "un": "One Stop Systems, Inc.",
-   "sec": "Technology",
-   "ind": "Computer Hardware",
-   "er": null,
-   "aum": null,
-   "inc": "2026-05-27",
-   "px": 1.18,
-   "lv": 597,
-   "av": 11492,
-   "adv": 11670,
-   "adr": 7.43,
-   "nd": 19,
-   "uadr": 7.98,
-   "uadv": 5741069,
    "opt": "No"
   },
   {
@@ -20755,6 +20594,66 @@
   }
  ],
  "closed": [
+  {
+   "t": "WYFL",
+   "n": "Defiance Daily Target 2X Long WYFI ETF",
+   "dir": "Long",
+   "lev": 2,
+   "u": "WYFI",
+   "iss": "Defiance",
+   "date": "2026-12-24",
+   "to": ""
+  },
+  {
+   "t": "VELL",
+   "n": "Defiance Daily Target 2X Long VELO ETF",
+   "dir": "Long",
+   "lev": 2,
+   "u": "VELO",
+   "iss": "Defiance",
+   "date": "2026-12-24",
+   "to": ""
+  },
+  {
+   "t": "OSSL",
+   "n": "Defiance Daily Target 2X Long OSS ETF",
+   "dir": "Long",
+   "lev": 2,
+   "u": "OSS",
+   "iss": "Defiance",
+   "date": "2026-12-24",
+   "to": ""
+  },
+  {
+   "t": "ASTY",
+   "n": "Defiance Daily Target 2X Long ASTS ETF",
+   "dir": "Long",
+   "lev": 2,
+   "u": "ASTS",
+   "iss": "Defiance",
+   "date": "2026-12-24",
+   "to": ""
+  },
+  {
+   "t": "AMPU",
+   "n": "Defiance Daily Target 2X Long AMPX ETF",
+   "dir": "Long",
+   "lev": 2,
+   "u": "AMPX",
+   "iss": "Defiance",
+   "date": "2026-12-24",
+   "to": ""
+  },
+  {
+   "t": "AMKL",
+   "n": "Defiance Daily Target 2X Long AMKR ETF",
+   "dir": "Long",
+   "lev": 2,
+   "u": "AMKR",
+   "iss": "Defiance",
+   "date": "2026-12-24",
+   "to": ""
+  },
   {
    "t": "MVRL",
    "n": "ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN",
